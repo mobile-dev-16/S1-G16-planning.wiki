@@ -82,7 +82,7 @@
 ### Interview 2: Food Waste in Bogota
 - Interviewer: Mario Alejandro Ruiz
 - Interviewed: Luz Marina Campo
-- [Audio File](../tree/main/sprint-1/ms2/interviewluzma.mp3)
+- [Audio File](../tree/main/sprint-1/ms2/interviewluzma.m4a)
 ### Interview 3: University gastronomic offer
 - Interviewer: Abel Arismendy
 - Interviewee: Juan José Sierra
