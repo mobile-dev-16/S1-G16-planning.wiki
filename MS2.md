@@ -163,8 +163,6 @@
 
 ## 6. **Brainstorming Process**
 
-- Describe the brainstorming process and solutions derived from it.
-
 ![team-11-brainstorm](https://github.com/user-attachments/assets/5d748fe5-bf34-47a7-b61c-87b1844d71f7)
 
 On Wednesday at 8:30 AM, our team, consisting of Mario, Luimarco, Raul, and Abel, convened for a focused 15-minute brainstorming session aimed at addressing the issue of food waste in Bogotá. The session began with a brief exploration of the problem, where we discussed the economic, environmental, and social implications of food waste in the city. We quickly transitioned into a dynamic brainstorming phase, generating a variety of ideas that were captured on sticky notes. These ideas were then categorized into four main groups: Rational, Delight, Darling, and Long Shot. Rational ideas included concepts like auctioning food and providing ratings and reviews for establishments, while Darling ideas focused on more innovative solutions such as creating a map to show nearby restaurants and establishing partnerships with local farms. Long Shot ideas, like donating food and organizing food rescue missions, were also explored, along with Delight ideas like loyalty rewards systems and weekly challenges to reduce waste. The session concluded with a quick discussion to refine and prioritize these ideas, setting the stage for the development of practical solutions that could make a significant impact on reducing food waste in Bogotá.
