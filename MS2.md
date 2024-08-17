@@ -73,7 +73,14 @@
 
 ## 3. **Interview Summary**
    - A single audio summary with relevant segments, max 5 minutes long.
+
+- [Audio File](../tree/main/sprint-1/ms2/resume_interviews_general.mp3)
+
    - Link complete audio files/transcripts for each interview.
+
+[resume interviews general.pdf](https://github.com/user-attachments/files/16642840/resume.interviews.general.pdf)
+
+
 
 ### Interview 1: Food Waste in Bogota
 - Interviewer: Raul Santiago Rincon Corba
