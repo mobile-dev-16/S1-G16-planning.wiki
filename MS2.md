@@ -84,9 +84,7 @@
 
    - Link complete audio files/transcripts for each interview.
 
-[resume interviews general.pdf](https://github.com/user-attachments/files/16642840/resume.interviews.general.pdf)
-
-
+[transcript.pdf](https://github.com/user-attachments/files/16643136/transcript.pdf)
 
 ### Interview 1: Food Waste in Bogota
 - Interviewer: Raul Santiago Rincon Corba
