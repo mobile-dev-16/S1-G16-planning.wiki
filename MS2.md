@@ -31,10 +31,10 @@
 
 | **Question**                                                                 | **Purpose**                                                             |
 |------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| 1. How is your routine for having lunch at university campus? |
-| 2. do you think the food available at campus is not healthy and why? |  |
-| 3. would you like to have more food options ? |  |
-| 4. Do you consider there is a lack of education in health care ? |  |
+| 1. How is your routine for having lunch at university campus? | understanding what she does to spot places that are potentially profitable for food business success
+| 2. do you think the food available at campus is not healthy and why? | view what prejudices my clients have to persuade them otherwise |
+| 3. would you like to have more food options ? | opening a gap for innovation and this would invite her to change her routine on food habits |
+| 4. Do you consider there is a lack of education in health care ? | Discover what her previous knowledge on the subject is  |
 ### Interview structure for Food Waste in Bogota
 - Interviewer: Raul Santiago Rincon Corba
 - Interviewed: Lina Ojeda
