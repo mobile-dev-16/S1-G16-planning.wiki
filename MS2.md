@@ -28,6 +28,12 @@
    - The structure should cover all questions asked and their purposes.
    - **Interview Requirements:**
      - 4 interviews for groups of 4 members
+| **Question**                                                                 | **Purpose**                                                             |
+|------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 1. How is your routine for having lunch at university campus? |
+| 2. do you think the food available at campus is not healthy and why? |  |
+| 3. would you like to have more food options ? |  |
+| 4. Do you consider there is a lack of education in health care ? |  |
 ### Interview structure for Food Waste in Bogota
 - Interviewer: Raul Santiago Rincon Corba
 - Interviewed: Lina Ojeda
