@@ -184,5 +184,5 @@ On Wednesday at 8:30 AM, our team, consisting of Mario, Luimarco, Raul, and Abel
 
 
 ## 7. **Prototype Video**
-   - Build a video of the solution prototype (blueprint).
-   - Provide evidence of contribution from all team members.
+ 
+[Prototype Video](https://youtu.be/5U0A-AdcrcQ?si=LgKCty-PQhHurE0G)
