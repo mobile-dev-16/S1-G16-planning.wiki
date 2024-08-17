@@ -24,10 +24,6 @@
       In this way, visibility is given to all initiatives, and these student groups can grow.
 
 ## 2. **Interview Structure**
-   - Include the interview structure used for each interview.
-   - The structure should cover all questions asked and their purposes.
-   - **Interview Requirements:**
-     - 4 interviews for groups of 4 members
 
 | **Question**                                                                 | **Purpose**                                                             |
 |------------------------------------------------------------------------------|--------------------------------------------------------------------------|
@@ -79,13 +75,9 @@
 | 7. If you had a food business near the university, what tools or platforms would help you attract more students? | To explore the interviewee’s perspective as a potential food business owner. |
 
 ## 3. **Interview Summary**
-   - A single audio summary with relevant segments, max 5 minutes long.
+   - A single audio summary with relevant segments, max 5 minutes long:
 
-- [Audio File](../tree/main/sprint-1/ms2/resume_interviews_general.mp3)
-
-   - Link complete audio files/transcripts for each interview.
-
-[transcript.pdf](https://github.com/user-attachments/files/16643136/transcript.pdf)
+- [Audio File](../tree/main/sprint-1/ms2/resume_interviews_general.mp3) | [transcript.pdf](https://github.com/user-attachments/files/16643136/transcript.pdf)
 
 ### Interview 1: Food Waste in Bogota
 - Interviewer: Raul Santiago Rincon Corba
