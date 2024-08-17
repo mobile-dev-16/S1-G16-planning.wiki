@@ -144,6 +144,14 @@
 | **3**                     | The interviewee discusses the challenge of finding places that are open early for breakfast.                                                                 | They express concern about the lack of early morning options, indicating this impacts their daily routine. | The interviewee has an early class schedule, making it difficult to find breakfast before their day begins.                                                   | A student with early classes needing convenient breakfast options. |
 | **4**                     | The interviewee expresses interest in an app that lists all dining options, including detailed menus and prices.                                             | They show enthusiasm for the idea, highlighting the convenience it would offer in choosing where to eat. | The interviewee values detailed information that can help them make informed decisions about where to dine.                                                    | A tech-savvy student who values convenience and information.     |
 
+### Situational Analysis for University gastronomic offer
+
+- Interviewer: Luimarco
+- Interviewee: lorena
+
+| **Situation**                       | **What?**                                                                                                                                                   | **How?**                                                                                           | **Why?**                                                                                                                                                  | **Who?**                                              |
+|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+| **1**                     | The interviewee talks about fast food at uniandes                                               | The interviewee does not seem to care about the bad consequences on her health              |She just wants to have affordable food and not to waste her time                                          |she just walks away the campus 20 minutes away  |
 
 ## 5. **Journey Maps**
 
