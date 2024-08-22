@@ -1,4 +1,6 @@
 # SPRINT 1
 
 ## [Micro Sprint 2 – Design Thinking Process Practice](./MS2)
+## [MicroSprint 3 – Defining a solution: problem, solution, empathy maps,and personas](./MS3)
+
 
