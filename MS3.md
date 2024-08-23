@@ -29,6 +29,10 @@ The session began with a brief exploration of the problem, where we discussed th
 
 [Max 3 points] You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. Remember that if you have questions, each TA and Professor has 2 hours of attention a week; please use them and ask if any topic is unclear.
 
+(AGREGAR UNA VERSION MAS CLARA DIGITAL, PASAR LO DE LA IMAGEN A LUCID)
+![WhatsApp Image 2024-08-22 at 13 12 10](https://github.com/user-attachments/assets/0adcb729-9b66-4893-a57d-5b2e47c14612)
+
+
 ## 5. Solution
 
 [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
