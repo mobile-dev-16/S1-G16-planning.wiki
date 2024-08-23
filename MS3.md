@@ -13,6 +13,8 @@
 
 ![image](https://github.com/user-attachments/assets/ea9369f4-2804-4bfb-aa88-3259523cc863)
 
+The session began with a brief exploration of the problem, where we discussed the economic, environmental, and social implications of food waste in the city. We quickly transitioned into a dynamic brainstorming phase, generating a variety of ideas that were captured on sticky notes. These ideas were then categorized into four main groups: Rational, Delight, Darling, and Long Shot. Rational ideas included concepts like auctioning food and providing ratings and reviews for establishments, while Darling ideas focused on more innovative solutions such as creating a map to show nearby restaurants and establishing partnerships with local farms. Long Shot ideas, like donating food and organizing food rescue missions, were also explored, along with Delight ideas like loyalty rewards systems and weekly challenges to reduce waste. The session concluded with a quick discussion to refine and prioritize these ideas, setting the stage for the development of practical solutions that could make a significant impact on reducing food waste in Bogotá. Based on the feedback we received, we've decided not to make any further changes to our brainstorming process, as it’s already well-structured. Instead, we focused on refining and expanding certain ideas to enhance the features and continue progressing with the project.
+
 ## 2. Decision Process
 
 [Max 1 point] You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class.
