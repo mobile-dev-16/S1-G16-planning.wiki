@@ -1,4 +1,4 @@
-# MicroSprint 3–Defining a solution: problem, solution, empathy maps,and personas
+# MicroSprint 3 – Defining a solution
 
 ## Deadline
 
@@ -8,6 +8,10 @@
 # Deliverables
 
 1. [Max 1 point] You must deliver  a thorough  explanation  and  evidence  of  your brainstorming  process. You  must  describe  your  process  and  list  the  ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class.
+
+
+
+![image](https://github.com/user-attachments/assets/ea9369f4-2804-4bfb-aa88-3259523cc863)
 
 2.[Max 1 points] You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class.
 
