@@ -23,6 +23,8 @@ The session began with a brief exploration of the problem, where we discussed th
 
 [Max 2 points] You must deliver XY empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
+![Mapa de empatía](https://github.com/user-attachments/assets/e2f74770-e194-4fd4-8b3a-5c12cd2872f1)
+
 ## 4. Personas
 
 [Max 3 points] You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. Remember that if you have questions, each TA and Professor has 2 hours of attention a week; please use them and ask if any topic is unclear.
