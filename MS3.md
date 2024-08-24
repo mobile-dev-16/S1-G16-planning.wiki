@@ -30,7 +30,8 @@ Following the voting, the team entered the convergence phase, where the ideas th
 
 ### Empathy Map 3
 
-![Empathy Map 3](https://github.com/user-attachments/assets/9c6018f0-01f3-4a54-814d-23eb64c89190)
+
+[micro sprint 3.pdf](https://github.com/user-attachments/files/16735377/micro.sprint.3.pdf)
 
 
 ## 4. Personas
