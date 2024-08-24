@@ -28,6 +28,10 @@ Following the voting, the team entered the convergence phase, where the ideas th
 
 ![Empathy map 2](https://github.com/user-attachments/assets/a97a4ac3-cbd8-4189-aedb-ce432a82c4db)
 
+### Empathy Map 3
+
+![Empathy Map 3](https://github.com/user-attachments/assets/9c6018f0-01f3-4a54-814d-23eb64c89190)
+
 
 ## 4. Personas
 
