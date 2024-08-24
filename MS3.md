@@ -39,8 +39,6 @@ Following the voting, the team entered the convergence phase, where the ideas th
 
 ## 5. Solution
 
-[Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
-
 The solution we have chosen to implement is an application that allows users to find and reserve surplus food from local businesses. The application aims to reduce food waste by connecting consumers with restaurants, cafes, and other food establishments that have excess food inventory nearing its expiration or left over at the end of the day. Users can search for available deals, reserve food items at a discounted price, and pick them up from the store. This approach not only helps reduce the environmental impact of food waste but also provides users with access to affordable, high-quality food.
 
 The application is designed to be simple and intuitive, featuring a main page with a search bar, filter options, and essential tabs for navigation. Users can filter their searches based on distance, type of food, and other preferences, making it easy to find surplus food that meets their needs. Each food item listed on the app includes a short description, price, and an image, allowing users to make informed decisions. Additionally, the app integrates a cart system where users can add selected items, review their choices, and proceed to checkout. Once the reservation is confirmed, users can visit the respective store to pick up their food.
