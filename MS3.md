@@ -24,6 +24,11 @@ Following the voting, the team entered the convergence phase, where the ideas th
 ### Empathy Map 1
 ![Mapa de empatía](https://github.com/user-attachments/assets/e2f74770-e194-4fd4-8b3a-5c12cd2872f1)
 
+### Empathy Map 2
+
+![Empathy map 2](https://github.com/user-attachments/assets/a97a4ac3-cbd8-4189-aedb-ce432a82c4db)
+
+
 ## 4. Personas
 
 ### Persona 1: Restaurant Owner
