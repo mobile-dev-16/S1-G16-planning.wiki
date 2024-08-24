@@ -31,7 +31,7 @@ Following the voting, the team entered the convergence phase, where the ideas th
 |------------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | ![persona1 (1)](https://github.com/user-attachments/assets/1c3162b7-ab5a-49e0-b9ac-4043f44f8ec2)| ![WhatsApp Image 2024-08-22 at 13 12 10](https://github.com/user-attachments/assets/0adcb729-9b66-4893-a57d-5b2e47c14612) |
 
-**[View Persona1](https://[raw.githubusercontent.com/mobile-dev-16/S1-G16-planning/main/sprint-1/ms3/persona1.svg](https://raw.githubusercontent.com/mobile-dev-16/S1-G16-planning/main/sprint-1/ms3/persona1.svg))**
+**[View Persona1](https://raw.githubusercontent.com/mobile-dev-16/S1-G16-planning/main/sprint-1/ms3/persona1.svg)**
 
 ### Persona 2: College Student
 ![persona2](https://github.com/user-attachments/assets/70f1772e-05a8-452a-9d26-d27c72e69fab)
