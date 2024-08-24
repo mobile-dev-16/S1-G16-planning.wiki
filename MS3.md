@@ -32,6 +32,7 @@ Raul Rincon
 
 ![WhatsApp Image 2024-08-22 at 13 12 10](https://github.com/user-attachments/assets/0adcb729-9b66-4893-a57d-5b2e47c14612)
 ![persona1 (1)](https://github.com/user-attachments/assets/1c3162b7-ab5a-49e0-b9ac-4043f44f8ec2)
+![persona2](https://github.com/user-attachments/assets/70f1772e-05a8-452a-9d26-d27c72e69fab)
 
 
 ## 5. Solution
