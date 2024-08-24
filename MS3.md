@@ -30,8 +30,7 @@ The session began with a brief exploration of the problem, where we discussed th
 [Max 3 points] You must identify YX personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course. Remember that if you have questions, each TA and Professor has 2 hours of attention a week; please use them and ask if any topic is unclear.
 
 ![WhatsApp Image 2024-08-22 at 13 12 10](https://github.com/user-attachments/assets/0adcb729-9b66-4893-a57d-5b2e47c14612)
-![persona1](https://github.com/user-attachments/assets/15dd4fa7-d169-420e-8241-c6d1efec2557)
-
+![persona1 (1)](https://github.com/user-attachments/assets/1c3162b7-ab5a-49e0-b9ac-4043f44f8ec2)
 
 
 ## 5. Solution
