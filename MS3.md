@@ -23,6 +23,7 @@ The session began with a brief exploration of the problem, where we discussed th
 
 [Max 2 points] You must deliver XY empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course.
 
+Raul Rincon
 ![Mapa de empatía](https://github.com/user-attachments/assets/e2f74770-e194-4fd4-8b3a-5c12cd2872f1)
 
 ## 4. Personas
