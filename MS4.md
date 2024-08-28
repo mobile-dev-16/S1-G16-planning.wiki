@@ -27,7 +27,9 @@
 # Business Questions
 [Max 3points] You have todeliver 10business questions.
 
-**Type 2:** what is the amount of colors the user should see in order to have a clean/neat user interface (UI)? /n
+**Type 2:** what is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
+***
+
 **Type 2:** how long is it going to take to display a page?
 
 # VD Map
