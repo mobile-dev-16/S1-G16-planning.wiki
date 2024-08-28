@@ -10,6 +10,8 @@
 # Persona
 [Max 1 points] You  have  to  add 1 extra persona (It must be  ananalytics persona) for the problem. Ananalytic persona is different from a perspective user. “The Persona must follow the guide lines specified on chapter 3 of the book.”
 
+![analytic_person](https://github.com/user-attachments/assets/d1e7b728-9171-4b33-84a4-d71de43cf8bc)
+
 # Problems Alternative Solutions (PAS)
 [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report.
 
