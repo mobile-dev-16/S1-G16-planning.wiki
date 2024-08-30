@@ -35,8 +35,8 @@ Type 1: App's Telemetry
 - What is the distribution of platforms where our app is installed?
 ***
 Type 2: User experience 
-- What is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
-- How long is it going to take to display a page?
+- How many taps does it take the user to create a order?
+- 
 ***
 Type 3: Feature Analysis
 ***
