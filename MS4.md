@@ -42,6 +42,7 @@ Type 3: Feature Analysis
 ***
 Type 4: Benefit from Data
 - 
+***
 
 # VD Map
 [Max  1  points]You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available.
