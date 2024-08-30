@@ -22,7 +22,7 @@
 
 
 # Context Canvas
-[Max 3points] You  have  to provideaContext  Canvasfor  the  selected problem. “The contentof the CCis specified in class/slides/book.”
+[Max 3points] You have  to provide a Context Canvas for the selected problem. “The content of the CCis specified in class/slides/book.”
 
 # Business Questions
 Type 1: App's Telemetry
