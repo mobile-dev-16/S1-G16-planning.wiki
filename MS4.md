@@ -32,8 +32,9 @@
 
 **Type 2:** how long is it going to take to display a page?
 ***
+**Type 1:** What percentage of the users in the app can declare to be satisfied?
 ***
-***
+**Type 4:** What is the annual revenue we can get through this business?
 ***
 ***
 ***
