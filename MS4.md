@@ -36,7 +36,8 @@ Type 1: App's Telemetry
 ***
 Type 2: User experience 
 - How many taps does it take the user to create an order?
-- How frequently are users using the distance filter?  
+- How frequently are users using the distance filter?
+- How often do users engage with the "Recommended Deals" section?
 ***
 Type 3: Feature Analysis
 ***
