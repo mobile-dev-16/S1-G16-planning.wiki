@@ -41,7 +41,7 @@ Type 2: User experience
 Type 3: Feature Analysis
 ***
 Type 4: Benefit from Data
-- What is the annual revenue we can get through this business?
+- what is the user profile that purchases our app? 
 
 # VD Map
 [Max  1  points]You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available.
