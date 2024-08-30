@@ -31,10 +31,10 @@ Type 2: user experience
 Type 3: Feature Analysis
 Type 4: Benefit from Data
 
-**Type 2:** what is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
+**Type 2:** What is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
 ***
 
-**Type 2:** how long is it going to take to display a page?
+**Type 2:** How long is it going to take to display a page?
 ***
 **Type 1:** What percentage of the users in the app can declare to be satisfied?
 ***
