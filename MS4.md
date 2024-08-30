@@ -35,7 +35,7 @@ Type 1: App's Telemetry
 - What is the distribution of platforms where our app is installed?
 ***
 Type 2: User experience 
-- How many taps does it take the user to create a order?
+- How many taps does it take the user to create an order?
 - 
 ***
 Type 3: Feature Analysis
