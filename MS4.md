@@ -7,6 +7,12 @@
 
 ## Solution
 
+The solution we have chosen to implement is an application that allows users to find and reserve surplus food from local businesses. The application aims to reduce food waste by connecting consumers with restaurants, cafes, and other food establishments that have excess food inventory nearing its expiration or left over at the end of the day. Users can search for available deals, reserve food items at a discounted price, and pick them up from the store. This approach not only helps reduce the environmental impact of food waste but also provides users with access to affordable, high-quality food.
+
+The application is designed to be simple and intuitive, featuring a main page with a search bar, filter options, and essential tabs for navigation. Users can filter their searches based on distance, type of food, and other preferences, making it easy to find surplus food that meets their needs. Each food item listed on the app includes a short description, price, and an image, allowing users to make informed decisions. Additionally, the app integrates a cart system where users can add selected items, review their choices, and proceed to checkout. Once the reservation is confirmed, users can visit the respective store to pick up their food.
+
+To ensure a seamless user experience, the app also includes a profile section where users can manage their personal information, payment methods, and order history. Preferences such as dietary restrictions and notification settings can be customized to enhance the user experience. By providing a practical solution to food waste, our application has the potential to make a significant impact on both consumers and businesses, fostering a more sustainable food ecosystem in Bogotá.
+
 # Persona
 [Max 1 points] You  have  to  add 1 extra persona (It must be  ananalytics persona) for the problem. Ananalytic persona is different from a perspective user. “The Persona must follow the guide lines specified on chapter 3 of the book.”
 
