@@ -32,7 +32,7 @@ To ensure a seamless user experience, the app also includes a profile section wh
 
 # Business Questions
 Type 1: App's Telemetry
-- What percentage of the users in the app can declare to be satisfied?
+- What is the distribution of platforms where our app is installed?
 ***
 Type 2: User experience 
 - What is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
