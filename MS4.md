@@ -40,7 +40,7 @@ Type 2: User experience
 - How often do users engage with the "Recommended Deals" section?
 ***
 Type 3: Feature Analysis
--- how many times per week does the user tap to buy food in a restaurant ?
+- how many times per week does the user tap to buy food in a restaurant ?
 ***
 Type 4: Benefit from Data
 - Which types of food deals are most likely to be reserved by users?
