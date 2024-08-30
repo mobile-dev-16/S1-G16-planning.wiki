@@ -25,35 +25,17 @@
 [Max 3points] You  have  to provideaContext  Canvasfor  the  selected problem. “The contentof the CCis specified in class/slides/book.”
 
 # Business Questions
-[Max 3points] You have todeliver 10business questions.
 Type 1: App's Telemetry
-Type 2: user experience 
+- What percentage of the users in the app can declare to be satisfied?
+***
+Type 2: User experience 
+- What is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
+- How long is it going to take to display a page?
+***
 Type 3: Feature Analysis
+***
 Type 4: Benefit from Data
-
-**Type 2:** What is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
-***
-
-**Type 2:** How long is it going to take to display a page?
-***
-**Type 1:** What percentage of the users in the app can declare to be satisfied?
-***
-**Type 4:** What is the annual revenue we can get through this business?
-***
-***
-***
-***
-***
-
-***
-
-
-
-
-
-
-
-
+- What is the annual revenue we can get through this business?
 
 # VD Map
 [Max  1  points]You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available.
