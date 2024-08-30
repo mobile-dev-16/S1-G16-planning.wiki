@@ -44,6 +44,8 @@ Type 3: Feature Analysis
 Type 4: Benefit from Data
 - Which types of food deals are most likely to be reserved by users?
 ***
+Type 5: Multi-type
+- How does the app's performance (loading times, crash rates) correlate with user retention rates?
 # VD Map
 [Max  1  points]You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available.
 
