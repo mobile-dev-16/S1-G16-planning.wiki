@@ -26,6 +26,10 @@
 
 # Business Questions
 [Max 3points] You have todeliver 10business questions.
+Type 1: App's Telemetry
+Type 2: user experience 
+Type 3: Feature Analysis
+Type 4: Benefit from Data
 
 **Type 2:** what is the amount of colors the user should see in order to have a clean/neat user interface (UI)? 
 ***
