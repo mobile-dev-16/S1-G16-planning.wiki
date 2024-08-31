@@ -52,6 +52,5 @@ Type 5: Multi-type
 
 # VD Map
 
-[Max  1  points]You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  Thedata  sources  used must  be obtainable through the designedsolution or must bepublicly available.
+![vdmap drawio](https://github.com/user-attachments/assets/7fa36784-c94f-4000-92df-8d660083ae1e)
 
-***
