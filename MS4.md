@@ -25,7 +25,6 @@ To ensure a seamless user experience, the app also includes a profile section wh
 
 
 # Context Canvas
-[Max 3points] You have  to provide a Context Canvas for the selected problem. “The content of the CCis specified in class/slides/book.”
 
 ![contextcanvas](https://github.com/user-attachments/assets/52c2faad-3476-45e8-9ebc-2c4bc0a11bca)
 
