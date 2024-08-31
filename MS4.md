@@ -3,7 +3,7 @@
 # Problem and Solution
 
 ## Problem
-Food waste is a major problem and one of the main sources of waste. Businesses in the food industry often produce more than they need to meet customer demand. To address this issue, there are two solutions that can be implemented. One is to change the business model to one where food is only prepared once an order is placed. The other solution is to sell or give away excess food. An app can be used to connect nearby consumers with businesses that have leftover food. This allows customers to "rescue" the food and prevents it from going to waste. The app can also help users find nearby shops, such as restaurants, cafes, and bakeries. While there may not be discounts on the food, the service is still developing and the concept of rescuing food is still meaningful.
+Food waste is a significant issue that affects both businesses and consumers. Many businesses in the food industry, such as restaurants, cafes, and bakeries, often produce more food than is needed to meet customer demand, resulting in surplus food that may go unsold. This excess food typically goes to waste, leading to financial losses for businesses and contributing to environmental issues such as increased carbon emissions and landfill use. On the consumer side, people often miss out on opportunities to purchase high-quality food at discounted prices due to a lack of awareness about where these deals are available.
 
 ## Solution
 
