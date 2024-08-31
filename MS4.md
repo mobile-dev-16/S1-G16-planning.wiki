@@ -3,7 +3,7 @@
 # Problem and Solution
 
 ## Problem
-[Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution. “If  you  do  not  deliver  this, your  deliverable  will not  begraded. These  two descriptions must be at the beginning of the MS4 page.”
+Food waste is a major problem and one of the main sources of waste. Businesses in the food industry often produce more than they need to meet customer demand. To address this issue, there are two solutions that can be implemented. One is to change the business model to one where food is only prepared once an order is placed. The other solution is to sell or give away excess food. An app can be used to connect nearby consumers with businesses that have leftover food. This allows customers to "rescue" the food and prevents it from going to waste. The app can also help users find nearby shops, such as restaurants, cafes, and bakeries. While there may not be discounts on the food, the service is still developing and the concept of rescuing food is still meaningful.
 
 ## Solution
 
@@ -14,13 +14,9 @@ The application is designed to be simple and intuitive, featuring a main page wi
 To ensure a seamless user experience, the app also includes a profile section where users can manage their personal information, payment methods, and order history. Preferences such as dietary restrictions and notification settings can be customized to enhance the user experience. By providing a practical solution to food waste, our application has the potential to make a significant impact on both consumers and businesses, fostering a more sustainable food ecosystem in Bogotá.
 
 # Persona
-[Max 1 points] You  have  to  add 1 extra persona (It must be  ananalytics persona) for the problem. Ananalytic persona is different from a perspective user. “The Persona must follow the guide lines specified on chapter 3 of the book.”
-
 ![analytic_person](https://github.com/user-attachments/assets/d1e7b728-9171-4b33-84a4-d71de43cf8bc)
 
 # Problems Alternative Solutions (PAS)
-[Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report.
-
 | Problem                                                                                  | Alternative                                                         | Solution                                                                                                                      |
 |------------------------------------------------------------------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
 | Many businesses struggle with selling food that is nearing its expiration date, leading to significant food waste and financial losses. | Discounting the items in-store or offering last-minute deals to regular customers. | The Food Waste app allows businesses to list these near-expiration items in real-time, reaching a larger audience interested in purchasing discounted food, thus reducing waste and recouping some of the costs. |
