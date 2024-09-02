@@ -37,25 +37,38 @@ To ensure a seamless user experience, the app also includes a profile section wh
 ![contextcanvas](https://github.com/user-attachments/assets/52c2faad-3476-45e8-9ebc-2c4bc0a11bca)
 
 # Business Questions
-Type 1: App's Telemetry
-- What is the distribution of platforms where our app is installed?
+
+### Type 1: App's Telemetry
+- What is the distribution of platforms where our app is installed (iOS vs. Android)?
+- What percentage of users access the app during peak hours (e.g., lunch and dinner times) compared to off-peak times?
+
 ***
-Type 2: User experience 
-- How many taps does it take the user to create an order?
-- How frequently are users using the distance filter?
-- How often do users engage with the "Recommended Deals" section?
-- What percentage of users abandon their order process after selecting items but before completing the purchase?
+
+### Type 2: User Experience
+- How many taps does it take the user to create an order from the moment they start searching to the moment they confirm?
+- How frequently are users utilizing the distance filter to find nearby food deals?
+- How often do users engage with the "Recommended Deals" section, and does it correlate with a higher likelihood of completing a purchase?
+- What percentage of users abandon their order process after adding items to their cart but before completing the purchase?
+
 ***
-Type 3: Feature Analysis
-- How many times per week does the user tap to buy food in a restaurant ?
-- Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
-- How often do users use the "Order Again" feature to repeat previous purchases?
+
+### Type 3: Feature Analysis
+- How many times per week does the user tap to purchase food from a restaurant?
+- Which filter options (e.g., price, cuisine type, distance) are the most frequently used by users when searching for food deals?
+- How often do users use the "Order Again" feature to reorder previous purchases, and is it leading to an increase in retention?
+- What percentage of users who start the checkout process successfully complete it, and how does this vary between first-time users and repeat users?
+
 ***
-Type 4: Benefit from Data
-- Which types of food deals are most likely to be reserved by users?
+
+### Type 4: Benefits from Data
+- Which types of food deals (e.g., bakery items, full meals, desserts) are most likely to be reserved by users across different times of the day?
+- Are users more likely to reserve food deals from businesses that consistently offer surplus food or from those that offer deals occasionally?
+
 ***
-Type 5: Multi-type
-- How does the app's performance (loading times, crash rates) correlate with user retention rates?
+
+### Type 5: Multi-type
+- How does app performance (e.g., loading times, crash rates) affect user retention and app abandonment rates?
+- What is the correlation between the frequency of push notifications and the user’s engagement with the app (measured in completed orders)?
 
 # VD Map
 
