@@ -103,7 +103,7 @@ Type 5: Multi-type
 
 # VD  Map
 
-![vdmap drawio](https://github.com/user-attachments/assets/7fa36784-c94f-4000-92df-8d660083ae1e)
+![vd drawio](https://github.com/user-attachments/assets/df2737cd-7131-4fc3-b285-c53c8c3898ed)
 
 
 # 8 functional scenarios for the group of 4
