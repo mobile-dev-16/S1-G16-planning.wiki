@@ -67,6 +67,7 @@ Businesses could pay to have their surplus food items featured more prominently 
 
 Type 1: App's Telemetry
 - What is the distribution of platforms where our app is installed?
+- What percentage of users access the app during peak hours (e.g., lunch and dinner times) compared to off-peak times?
 ***
 Type 2: User experience 
 - How many taps does it take the user to create an order?
@@ -78,12 +79,15 @@ Type 3: Feature Analysis
 - How many times per week does the user tap to buy food in a restaurant ?
 - Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
 - How often do users use the "Order Again" feature to repeat previous purchases?
+- What percentage of users who start the checkout process successfully complete it, and how does this vary between first-time users and repeat users?
 ***
 Type 4: Benefit from Data
 - Which types of food deals are most likely to be reserved by users?
+- Are users more likely to reserve food deals from businesses that consistently offer surplus food or from those that offer deals occasionally?
 ***
 Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
+- What is the correlation between the frequency of push notifications and the user’s engagement with the app (measured in completed orders)?
 
 # VD  Map
 
