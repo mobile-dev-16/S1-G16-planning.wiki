@@ -148,60 +148,61 @@ Type 5: Multi-type
 - **System Response:** The app adjusts future search results to prioritize gluten-free food deals.
 - **Execution Context:** Ana is at a café using public Wi-Fi.
 
-# 8 quality scenarios for the group of 4
+# Quality Scenarios
 
-**QS1: Low Battery Scenario**
-- **Scenario Name:** App Behavior with Low Battery
-- **Quality Attributes:** Usability, Performance
-- **App Status and Context:** The app is running while the user's phone battery is critically low (below 10%).
-- **Changes in the Context:** Carlos receives a low battery warning while browsing food deals.
-- **System Reaction:** The app optimizes performance by reducing background processes and switches to a low-power mode to minimize battery consumption.
+| **Scenario Name**               | App Behavior During Background Operations                                        |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Performance, Resilience                                                         |
+| **App Status and Context**      | The app is running in the background while the user is using other apps.         |
+| **Changes in the Context**      | The user receives a notification while the app is in the background.             |
+| **System Reaction**             | The app processes the notification in the background and ensures that when the user returns to the app, the relevant information is readily available without relaunching the app. |
 
-**QS2: Limited Connectivity Scenario**
-- **Scenario Name:** App Usage with Limited Connectivity
-- **Quality Attributes:** Resilience, Availability
-- **App Status and Context:** The app is being used with intermittent mobile data connectivity.
-- **Changes in the Context:** Luis is on a bus with spotty mobile data while trying to reserve a food deal.
-- **System Reaction:** The app caches data locally and retries network requests to ensure the reservation process completes once the connection is stable.
+| **Scenario Name**               | App Usage with Limited Connectivity                                              |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Resilience, Availability                                                         |
+| **App Status and Context**      | The app is being used with intermittent mobile data connectivity.                |
+| **Changes in the Context**      | The user is on a bus with spotty mobile data while trying to reserve a food deal. |
+| **System Reaction**             | The app caches data locally and retries network requests to ensure the reservation process completes once the connection is stable. |
 
-**QS3: High Traffic Load Scenario**
-- **Scenario Name:** Handling High Traffic Loads
-- **Quality Attributes:** Scalability, Performance
-- **App Status and Context:** The app is experiencing a sudden spike in user activity during a promotional event.
-- **Changes in the Context:** The server load increases significantly as multiple users attempt to reserve food deals simultaneously.
-- **System Reaction:** The app uses load balancing and scales server resources dynamically to maintain performance and prevent crashes.
+| **Scenario Name**               | App Security During Payment Processing                                           |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Security, Data Integrity                                                         |
+| **App Status and Context**      | The app is processing a payment for a reserved food deal.                        |
+| **Changes in the Context**      | The user’s device encounters a security warning or potential threat during payment. |
+| **System Reaction**             | The app immediately halts the payment process, displays a security alert to the user, and prompts them to verify their payment method. The app also logs the incident for further investigation. |
 
-**QS4: Accessibility for Visually Impaired Users**
-- **Scenario Name:** App Usage by Visually Impaired Users
-- **Quality Attributes:** Accessibility, Usability
-- **App Status and Context:** The app is being used by a visually impaired user with screen reader software enabled.
-- **Changes in the Context:** Beatriz, who is visually impaired, navigates the app to find and reserve a food deal.
-- **System Reaction:** The app provides clear, descriptive text for all UI elements and ensures full compatibility with screen readers.
+| **Scenario Name**               | Handling High Traffic Loads                                                      |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Scalability, Performance                                                         |
+| **App Status and Context**      | The app is experiencing a sudden spike in user activity during a promotional event. |
+| **Changes in the Context**      | The server load increases significantly as multiple users attempt to reserve food deals simultaneously. |
+| **System Reaction**             | The app uses load balancing and scales server resources dynamically to maintain performance and prevent crashes. |
 
-**QS5: App Running Out of Memory**
-- **Scenario Name:** App Handling of Low Memory Conditions
-- **Quality Attributes:** Resilience, Performance
-- **App Status and Context:** The app is running on a device with low available memory.
-- **Changes in the Context:** The device starts running out of memory while Ana is browsing multiple food deal images.
-- **System Reaction:** The app clears non-essential cache and reduces the resolution of images being loaded to conserve memory and prevent crashes.
+| **Scenario Name**               | App Usage by Visually Impaired Users                                             |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Accessibility, Usability                                                         |
+| **App Status and Context**      | The app is being used by a visually impaired user with screen reader software enabled. |
+| **Changes in the Context**      | The user, who is visually impaired, navigates the app to find and reserve a food deal. |
+| **System Reaction**             | The app provides clear, descriptive text for all UI elements and ensures full compatibility with screen readers. |
 
-**QS6: Screen Brightness Adjustment**
-- **Scenario Name:** App Behavior in Low Light Conditions
-- **Quality Attributes:** Usability, Accessibility
-- **App Status and Context:** The app is being used in a dimly lit environment.
-- **Changes in the Context:** Maria uses the app in a dark room with her device’s brightness automatically lowered.
-- **System Reaction:** The app adjusts its UI contrast to ensure readability and offers a toggle for dark mode.
+| **Scenario Name**               | App Handling of Network Timeouts                                                 |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Resilience, Availability                                                         |
+| **App Status and Context**      | The app is attempting to connect to the server to reserve a food deal.           |
+| **Changes in the Context**      | The network connection is unstable, leading to repeated timeouts.                |
+| **System Reaction**             | The app retries the connection with exponential backoff and provides the user with a progress update, eventually caching the request locally if the connection fails consistently. |
 
-**QS7: Data Synchronization after Offline Usage**
-- **Scenario Name:** Synchronization After Offline Usage
-- **Quality Attributes:** Eventual Connectivity, Data Integrity
-- **App Status and Context:** The app was used offline to browse and add items to the cart.
-- **Changes in the Context:** David comes back online after being offline and attempts to complete his reservation.
-- **System Reaction:** The app synchronizes the offline data with the server, merges any conflicting information, and prompts David to confirm his reservation.
+| **Scenario Name**               | Synchronization After Offline Usage                                              |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Eventual Connectivity, Data Integrity                                            |
+| **App Status and Context**      | The app was used offline to browse and add items to the cart.                    |
+| **Changes in the Context**      | The user comes back online after being offline and attempts to complete their reservation. |
+| **System Reaction**             | The app synchronizes the offline data with the server, merges any conflicting information, and prompts the user to confirm their reservation. |
 
-**QS8: Handling Large Data Uploads**
-- **Scenario Name:** Managing Large Data Uploads
-- **Quality Attributes:** Performance, Resilience
-- **App Status and Context:** The app is used by a business owner to upload a large batch of new food deals.
-- **Changes in the Context:** The business owner uploads multiple high-resolution images and detailed descriptions simultaneously.
-- **System Reaction:** The app queues the uploads, compresses the images on the client-side, and uploads the data in manageable chunks to prevent timeouts or failures.
+| **Scenario Name**               | Multilingual Support for Diverse User Base                                       |
+|---------------------------------|----------------------------------------------------------------------------------|
+| **Quality Attributes**          | Accessibility, Usability                                                         |
+| **App Status and Context**      | The app is being used by a diverse user base, including non-native speakers.     |
+| **Changes in the Context**      | Users with different language preferences are trying to navigate the app and reserve food deals. |
+| **System Reaction**             | The app detects the user's preferred language and automatically provides localized content, including instructions, notifications, and user interface elements, in multiple languages to ensure an inclusive and seamless experience. |
+
