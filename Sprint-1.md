@@ -46,8 +46,6 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 | Consumers are concerned about the quality of food that is nearing its expiration date.   | Avoid purchasing such food, leading to increased waste.             | The Food Waste app includes detailed descriptions and images of surplus items, helping consumers make informed choices about the quality of the food they are purchasing. |
 | Businesses may face reputational risk if they are seen as selling 'leftover' or 'low-quality' food. | Avoid selling surplus food, resulting in increased waste.           | The Food Waste app positions the sale of surplus food as a positive, eco-friendly action, helping to improve the business's image while reducing waste. |
 | Consumers may forget to pick up their reserved food, leading to further waste.           | Charge a penalty fee for missed pickups.                            | The Food Waste app sends timely reminders and notifications to users to ensure they pick up their reserved items, reducing the likelihood of missed pickups. |
-| lack of stakeholders | Getting donations to support the cause | participating in entrepreneurial events with high quality elevator pitches |
-
 
 # Context  Canvas
 
