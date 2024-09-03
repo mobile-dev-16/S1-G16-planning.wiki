@@ -37,139 +37,27 @@ To ensure a seamless user experience, the app also includes a profile section wh
 ![contextcanvas](https://github.com/user-attachments/assets/52c2faad-3476-45e8-9ebc-2c4bc0a11bca)
 
 # Business Questions
-
-### Type 1: App's Telemetry
-- What is the distribution of platforms where our app is installed (iOS vs. Android)?
-- What percentage of users access the app during peak hours (e.g., lunch and dinner times) compared to off-peak times?
-
+Type 1: App's Telemetry
+- What is the distribution of platforms where our app is installed?
 ***
-
-### Type 2: User Experience
-- How many taps does it take the user to create an order from the moment they start searching to the moment they confirm?
-- How frequently are users utilizing the distance filter to find nearby food deals?
-- How often do users engage with the "Recommended Deals" section, and does it correlate with a higher likelihood of completing a purchase?
-- What percentage of users abandon their order process after adding items to their cart but before completing the purchase?
-
+Type 2: User experience 
+- How many taps does it take the user to create an order?
+- How frequently are users using the distance filter?
+- How often do users engage with the "Recommended Deals" section?
+- What percentage of users abandon their order process after selecting items but before completing the purchase?
 ***
-
-### Type 3: Feature Analysis
-- How many times per week does the user tap to purchase food from a restaurant?
-- Which filter options (e.g., price, cuisine type, distance) are the most frequently used by users when searching for food deals?
-- How often do users use the "Order Again" feature to reorder previous purchases, and is it leading to an increase in retention?
-- What percentage of users who start the checkout process successfully complete it, and how does this vary between first-time users and repeat users?
-
+Type 3: Feature Analysis
+- How many times per week does the user tap to buy food in a restaurant ?
+- Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
+- How often do users use the "Order Again" feature to repeat previous purchases?
 ***
-
-### Type 4: Benefits from Data
-- Which types of food deals (e.g., bakery items, full meals, desserts) are most likely to be reserved by users across different times of the day?
-- Are users more likely to reserve food deals from businesses that consistently offer surplus food or from those that offer deals occasionally?
-
+Type 4: Benefit from Data
+- Which types of food deals are most likely to be reserved by users?
 ***
-
-### Type 5: Multi-type
-- How does app performance (e.g., loading times, crash rates) affect user retention and app abandonment rates?
-- What is the correlation between the frequency of push notifications and the user’s engagement with the app (measured in completed orders)?
+Type 5: Multi-type
+- How does the app's performance (loading times, crash rates) correlate with user retention rates?
 
 # VD Map
 
 ![vdmap drawio](https://github.com/user-attachments/assets/7fa36784-c94f-4000-92df-8d660083ae1e)
 
-# Functional Scenarios (FS)
-
-**FS1: Searching for Nearby Deals**
-- **User Action:** Maria opens the app and searches for nearby food deals using the distance filter.
-- **System Response:** The app displays a list of available food deals within a 2-kilometer radius, sorted by distance.
-- **Execution Context:** Maria is at home with a stable Wi-Fi connection and location services enabled.
-
-**FS2: Filtering by Cuisine Type**
-- **User Action:** Carlos wants to find Italian food deals, so he applies the cuisine type filter to search for Italian restaurants.
-- **System Response:** The app refreshes the list to show only Italian food deals available in the vicinity.
-- **Execution Context:** Carlos is at work with a moderate internet connection.
-
-**FS3: Reserving a Food Item**
-- **User Action:** Ana selects a food deal from a nearby bakery and proceeds to reserve it.
-- **System Response:** The app confirms the reservation, adds the item to Ana's cart, and deducts the corresponding amount from her selected payment method.
-- **Execution Context:** Ana is in a café with public Wi-Fi.
-
-**FS4: Using the "Order Again" Feature**
-- **User Action:** Luis opens his order history and uses the "Order Again" feature to repurchase a previous order from a nearby restaurant.
-- **System Response:** The app adds the previously ordered items to Luis's cart and prompts him to confirm the purchase.
-- **Execution Context:** Luis is commuting on a bus with a fluctuating mobile data connection.
-
-**FS5: Customizing Notifications**
-- **User Action:** Beatriz goes to the profile section to customize her notification settings, enabling notifications for new deals from favorite restaurants.
-- **System Response:** The app saves her preferences and confirms that notifications will be sent according to her settings.
-- **Execution Context:** Beatriz is at home using a tablet connected to Wi-Fi.
-
-**FS6: Checking Out**
-- **User Action:** David reviews his cart and proceeds to checkout to confirm his reservation for a food deal.
-- **System Response:** The app processes the payment, confirms the order, and provides pickup details.
-- **Execution Context:** David is in a shopping mall with a strong Wi-Fi connection.
-
-**FS7: Viewing Recommended Deals**
-- **User Action:** Maria opens the "Recommended Deals" section to browse suggested food deals based on her previous purchases.
-- **System Response:** The app displays a curated list of deals that match Maria's preferences and past orders.
-- **Execution Context:** Maria is at home with a stable Wi-Fi connection.
-
-**FS8: Managing Dietary Preferences**
-- **User Action:** Ana updates her profile to indicate a gluten-free dietary preference.
-- **System Response:** The app adjusts future search results to prioritize gluten-free food deals.
-- **Execution Context:** Ana is at a café using public Wi-Fi.
-
-# Quality Scenarios (QS)
-
-**QS1: Low Battery Scenario**
-- **Scenario Name:** App Behavior with Low Battery
-- **Quality Attributes:** Usability, Performance
-- **App Status and Context:** The app is running while the user's phone battery is critically low (below 10%).
-- **Changes in the Context:** Carlos receives a low battery warning while browsing food deals.
-- **System Reaction:** The app optimizes performance by reducing background processes and switches to a low-power mode to minimize battery consumption.
-
-**QS2: Limited Connectivity Scenario**
-- **Scenario Name:** App Usage with Limited Connectivity
-- **Quality Attributes:** Resilience, Availability
-- **App Status and Context:** The app is being used with intermittent mobile data connectivity.
-- **Changes in the Context:** Luis is on a bus with spotty mobile data while trying to reserve a food deal.
-- **System Reaction:** The app caches data locally and retries network requests to ensure the reservation process completes once the connection is stable.
-
-**QS3: High Traffic Load Scenario**
-- **Scenario Name:** Handling High Traffic Loads
-- **Quality Attributes:** Scalability, Performance
-- **App Status and Context:** The app is experiencing a sudden spike in user activity during a promotional event.
-- **Changes in the Context:** The server load increases significantly as multiple users attempt to reserve food deals simultaneously.
-- **System Reaction:** The app uses load balancing and scales server resources dynamically to maintain performance and prevent crashes.
-
-**QS4: Accessibility for Visually Impaired Users**
-- **Scenario Name:** App Usage by Visually Impaired Users
-- **Quality Attributes:** Accessibility, Usability
-- **App Status and Context:** The app is being used by a visually impaired user with screen reader software enabled.
-- **Changes in the Context:** Beatriz, who is visually impaired, navigates the app to find and reserve a food deal.
-- **System Reaction:** The app provides clear, descriptive text for all UI elements and ensures full compatibility with screen readers.
-
-**QS5: App Running Out of Memory**
-- **Scenario Name:** App Handling of Low Memory Conditions
-- **Quality Attributes:** Resilience, Performance
-- **App Status and Context:** The app is running on a device with low available memory.
-- **Changes in the Context:** The device starts running out of memory while Ana is browsing multiple food deal images.
-- **System Reaction:** The app clears non-essential cache and reduces the resolution of images being loaded to conserve memory and prevent crashes.
-
-**QS6: Screen Brightness Adjustment**
-- **Scenario Name:** App Behavior in Low Light Conditions
-- **Quality Attributes:** Usability, Accessibility
-- **App Status and Context:** The app is being used in a dimly lit environment.
-- **Changes in the Context:** Maria uses the app in a dark room with her device’s brightness automatically lowered.
-- **System Reaction:** The app adjusts its UI contrast to ensure readability and offers a toggle for dark mode.
-
-**QS7: Data Synchronization after Offline Usage**
-- **Scenario Name:** Synchronization After Offline Usage
-- **Quality Attributes:** Eventual Connectivity, Data Integrity
-- **App Status and Context:** The app was used offline to browse and add items to the cart.
-- **Changes in the Context:** David comes back online after being offline and attempts to complete his reservation.
-- **System Reaction:** The app synchronizes the offline data with the server, merges any conflicting information, and prompts David to confirm his reservation.
-
-**QS8: Handling Large Data Uploads**
-- **Scenario Name:** Managing Large Data Uploads
-- **Quality Attributes:** Performance, Resilience
-- **App Status and Context:** The app is used by a business owner to upload a large batch of new food deals.
-- **Changes in the Context:** The business owner uploads multiple high-resolution images and detailed descriptions simultaneously.
-- **System Reaction:** The app queues the uploads, compresses the images on the client-side, and uploads the data in manageable chunks to prevent timeouts or failures.
