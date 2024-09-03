@@ -23,9 +23,16 @@ The subscription model involves offering premium features to users for a monthly
 ### Advertisement Model:
 Businesses could pay to have their surplus food items featured more prominently within the app, or third-party companies might advertise related products and services.
 
-## Value proposal:
+## Value proposal
 
-Lorem Ipsum ...
+### For Businesses
+The app provides a platform to reduce food waste, allowing businesses to recover some of their costs on unsold inventory while also enhancing their sustainability image. By offering real-time promotions on surplus food, businesses can reach a broader audience and turn potential waste into revenue.
+
+### For Consumers
+The app offers consumers access to high-quality food at discounted prices, making it easier for them to find affordable meals while contributing to environmental sustainability. The app's convenience, personalized features, and cost savings make it a valuable tool for budget-conscious and eco-friendly consumers.
+
+### For Society
+By reducing food waste, the app contributes to lowering environmental impacts, such as carbon emissions and landfill use, promoting a more sustainable food ecosystem in Bogotá and potentially beyond.
 
 # 8 PAS for the group of 4
 
