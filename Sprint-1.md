@@ -94,7 +94,8 @@ Type 3: Feature Analysis
 ***
 Type 4: Benefit from Data
 - Which types of food deals are most likely to be reserved by users?
-- Are users more likely to reserve food deals from businesses that consistently offer surplus food or from those that offer deals occasionally?
+- In which geographical areas are users most concentrated when reserving food deals?
+
 ***
 Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
