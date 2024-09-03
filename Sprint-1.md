@@ -104,45 +104,29 @@ Type 5: Multi-type
 
 # Functional Scenarios
 
-**FS1: Searching for Nearby Deals**
-- **User Action:** Maria opens the app and searches for nearby food deals using the distance filter.
-- **System Response:** The app displays a list of available food deals within a 2-kilometer radius, sorted by distance.
-- **Execution Context:** Maria is at home with a stable Wi-Fi connection and location services enabled.
+## FS1: Searching for Nearby Deals
+- **As a User,** I want to find food deals near me so that I can choose the closest options. *(Swiping through the list of deals)*
 
-**FS2: Filtering by Cuisine Type**
-- **User Action:** Carlos wants to find Italian food deals, so he applies the cuisine type filter to search for Italian restaurants.
-- **System Response:** The app refreshes the list to show only Italian food deals available in the vicinity.
-- **Execution Context:** Carlos is at work with a moderate internet connection.
+## FS2: Filtering by Cuisine Type
+- **As a User,** I want to filter food deals by cuisine type so that I can easily find Italian restaurants. *(Tapping the cuisine filter and selecting "Italian")*
 
-**FS3: Reserving a Food Item**
-- **User Action:** Ana selects a food deal from a nearby bakery and proceeds to reserve it.
-- **System Response:** The app confirms the reservation, adds the item to Ana's cart, and deducts the corresponding amount from her selected payment method.
-- **Execution Context:** Ana is in a café with public Wi-Fi.
+## FS3: Reserving a Food Item
+- **As a User,** I want to reserve a specific food deal so that I can ensure it's available when I arrive. *(Tapping on the deal and selecting "Reserve")*
 
-**FS4: Using the "Order Again" Feature**
-- **User Action:** Luis opens his order history and uses the "Order Again" feature to repurchase a previous order from a nearby restaurant.
-- **System Response:** The app adds the previously ordered items to Luis's cart and prompts him to confirm the purchase.
-- **Execution Context:** Luis is commuting on a bus with a fluctuating mobile data connection.
+## FS4: Using the "Order Again" Feature
+- **As a User,** I want to reorder from my history so that I can quickly purchase my favorite items again. *(Tapping on the "Order Again" button in my order history)*
 
-**FS5: Customizing Notifications**
-- **User Action:** Beatriz goes to the profile section to customize her notification settings, enabling notifications for new deals from favorite restaurants.
-- **System Response:** The app saves her preferences and confirms that notifications will be sent according to her settings.
-- **Execution Context:** Beatriz is at home using a tablet connected to Wi-Fi.
+## FS5: Customizing Notifications
+- **As a User,** I want to customize my notification settings so that I can receive alerts for new deals from my favorite restaurants. *(Tapping on the profile icon and selecting notification settings)*
 
-**FS6: Checking Out**
-- **User Action:** David reviews his cart and proceeds to checkout to confirm his reservation for a food deal.
-- **System Response:** The app processes the payment, confirms the order, and provides pickup details.
-- **Execution Context:** David is in a shopping mall with a strong Wi-Fi connection.
+## FS6: Viewing Recommended Deals
+- **As a User,** I want to view recommended deals so that I can discover new food options that match my preferences. *(Swiping through the "Recommended Deals" section)*
 
-**FS7: Viewing Recommended Deals**
-- **User Action:** Maria opens the "Recommended Deals" section to browse suggested food deals based on her previous purchases.
-- **System Response:** The app displays a curated list of deals that match Maria's preferences and past orders.
-- **Execution Context:** Maria is at home with a stable Wi-Fi connection.
+## FS7: Receiving Notifications About Discounted Food
+- **As a User,** I want to receive notifications about nearby discounted food items so that I can purchase high-quality food at lower prices. *(Receiving and interacting with notifications)*
 
-**FS8: Managing Dietary Preferences**
-- **User Action:** Ana updates her profile to indicate a gluten-free dietary preference.
-- **System Response:** The app adjusts future search results to prioritize gluten-free food deals.
-- **Execution Context:** Ana is at a café using public Wi-Fi.
+## FS8: Listing Near-Expiration Food Items
+- **As a Business Owner,** I want to list near-expiration food items on the app so that I can sell all of my inventory before it expires. *(Adding and managing food listings)*
 
 # Quality Scenarios
 
