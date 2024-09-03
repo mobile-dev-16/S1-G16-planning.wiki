@@ -23,6 +23,10 @@ The subscription model involves offering premium features to users for a monthly
 ### Advertisement Model:
 Businesses could pay to have their surplus food items featured more prominently within the app, or third-party companies might advertise related products and services.
 
+## Value proposal:
+
+Lorem Ipsum ...
+
 # 8 PAS for the group of 4
 
 | Problem                                                                                  | Alternative                                                         | Solution                                                                                                                      |
