@@ -1,5 +1,3 @@
-# Describe  the selected  problem, the  proposed  solution, its revenue modeland the value proposal of the proposed solution
-
 ## Selected Problem
 
 Food waste is a significant issue that affects both businesses and consumers. Many businesses in the food industry, such as restaurants, cafes, and bakeries, often produce more food than is needed to meet customer demand, resulting in surplus food that may go unsold. This excess food typically goes to waste, leading to financial losses for businesses and contributing to environmental issues such as increased carbon emissions and landfill use. On the consumer side, people often miss out on opportunities to purchase high-quality food at discounted prices due to a lack of awareness about where these deals are available.
@@ -34,7 +32,7 @@ The app offers consumers access to high-quality food at discounted prices, makin
 ### For Society
 By reducing food waste, the app contributes to lowering environmental impacts, such as carbon emissions and landfill use, promoting a more sustainable food ecosystem in Bogotá and potentially beyond.
 
-# 8 PAS for the group of 4
+# Problems Alternative Solutions (PAS)
 
 | Problem                                                                                  | Alternative                                                         | Solution                                                                                                                      |
 |------------------------------------------------------------------------------------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -55,7 +53,7 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 
 ![contextcanvas](https://github.com/user-attachments/assets/52c2faad-3476-45e8-9ebc-2c4bc0a11bca)
 
-# 2 prospective personas and an Analytics
+# Personas
 
 ### Prospective 1
 ![persona1 (1)](https://github.com/user-attachments/assets/1c3162b7-ab5a-49e0-b9ac-4043f44f8ec2)
@@ -66,7 +64,7 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 ### Analytics 1
 ![analytic_person](https://github.com/user-attachments/assets/d1e7b728-9171-4b33-84a4-d71de43cf8bc)
 
-# 3 empathy maps
+# Empathy Maps
 
 ![Mapa de empatía](https://github.com/user-attachments/assets/e2f74770-e194-4fd4-8b3a-5c12cd2872f1)
 
@@ -74,7 +72,7 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/8eb9c8ba-b095-45b9-8cc8-8e4875068f49">
 
-# 14 business question
+# Business Questions
 
 Type 1: App's Telemetry
 - What is the distribution of platforms where our app is installed?
@@ -101,12 +99,12 @@ Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 - What is the correlation between the frequency of push notifications and the user’s engagement with the app (measured in completed orders)?
 
-# VD  Map
+# VD Map
 
 ![vd drawio](https://github.com/user-attachments/assets/df2737cd-7131-4fc3-b285-c53c8c3898ed)
 
 
-# 8 functional scenarios for the group of 4
+# Functional Scenarios
 
 **FS1: Searching for Nearby Deals**
 - **User Action:** Maria opens the app and searches for nearby food deals using the distance filter.
