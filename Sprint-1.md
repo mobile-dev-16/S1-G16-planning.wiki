@@ -90,7 +90,7 @@ Type 3: Feature Analysis
 - How many times per week does the user tap to buy food in a restaurant ?
 - Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
 - How often do users use the "Order Again" feature to repeat previous purchases?
-- What percentage of users who start the checkout process successfully complete it, and how does this vary between first-time users and repeat users?
+- How often do users interact with the "Push Notifications", and what percentage of users choose to disable them?
 ***
 Type 4: Benefit from Data
 - Which types of food deals are most likely to be reserved by users?
