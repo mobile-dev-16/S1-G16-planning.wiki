@@ -61,3 +61,7 @@ Type 5: Multi-type
 
 ![vdmap drawio](https://github.com/user-attachments/assets/7fa36784-c94f-4000-92df-8d660083ae1e)
 
+
+# Ethics
+
+[Ethics Video](https://youtu.be/ADQ7Ov3LdEg)
