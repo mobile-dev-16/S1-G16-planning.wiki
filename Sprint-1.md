@@ -49,7 +49,7 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 
 # Context  Canvas
 
-![contextcanvas](https://github.com/user-attachments/assets/52c2faad-3476-45e8-9ebc-2c4bc0a11bca)
+![contextcanvas](https://github.com/user-attachments/assets/df011df7-6d0c-49d2-8c5e-8df71e213c27)
 
 # Personas
 
