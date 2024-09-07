@@ -186,3 +186,7 @@ Type 5: Multi-type
 | **Changes in the Context**      | Users with different language preferences are trying to navigate the app and reserve food deals. |
 | **System Reaction**             | The app detects the user's preferred language and automatically provides localized content, including instructions, notifications, and user interface elements, in multiple languages to ensure an inclusive and seamless experience. |
 
+
+# Ethics
+
+[Ethics Video](https://youtu.be/ADQ7Ov3LdEg)
