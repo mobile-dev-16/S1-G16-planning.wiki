@@ -83,7 +83,7 @@ Type 2: User experience
 - What percentage of users abandon their order process after selecting items but before completing the purchase?
 ***
 Type 3: Feature Analysis
-- How many times per week does the user tap to buy food in a restaurant ?
+- How frequently do users complete a purchase through the "Buy Now" button in the restaurant section of the app?
 - Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
 - How often do users use the "Order Again" feature to repeat previous purchases?
 - How often do users interact with the "Push Notifications", and what percentage of users choose to disable them?
