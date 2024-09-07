@@ -60,7 +60,8 @@ By reducing food waste, the app contributes to lowering environmental impacts, s
 ![persona2](https://github.com/user-attachments/assets/70f1772e-05a8-452a-9d26-d27c72e69fab)
 
 ### Analytics 1
-![analytic_person](https://github.com/user-attachments/assets/d1e7b728-9171-4b33-84a4-d71de43cf8bc)
+![analytic_person](https://github.com/user-attachments/assets/a738a15c-7f9e-45ac-a386-4ac97bc3a4c6)
+
 
 # Empathy Maps
 
