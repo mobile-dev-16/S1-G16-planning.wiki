@@ -8,6 +8,11 @@ Our mobile application uniquely combats food waste in Bogotá by connecting cons
 
 ## Fonts
 
+ We use Roboto Font. Roboto is a clean, modern sans-serif font that's highly legible on screens of all sizes. It provides a friendly and approachable feel, aligning with the app's user-centric design.
+
+![image](https://github.com/user-attachments/assets/e388c337-9b98-44c9-a41e-443f154c9ea0)
+
+
 ## Icons
 
 ![image](https://github.com/user-attachments/assets/d5e3d365-50f8-4f6a-83b8-acbc59322ce5)
