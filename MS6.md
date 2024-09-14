@@ -6,6 +6,11 @@ Our mobile application uniquely combats food waste in Bogotá by connecting cons
 
 ## Colour palette and its rationale
 
+The color palette of our mobile application is designed to create a visually cohesive and user-friendly experience. We use a vibrant yellow (#F1C40F) as the primary color to highlight key actions and interactive elements, while a complementary turquoise (#1ABC9C) serves as the secondary color, adding balance and variety to the interface. A muted green (#46664B) is employed for tertiary actions, contributing to a calm and harmonious design. The background and surface colors are kept soft and neutral (#FFF8F0), ensuring a clean and uncluttered interface, while a strong red (#BA1A1A) is reserved for error states to immediately draw attention. This thoughtfully chosen palette ensures both aesthetic appeal and functional clarity, enhancing the overall user experience.
+
+![color](https://github.com/user-attachments/assets/d1f281e8-de9d-48fa-ab40-eaca861e2670)
+
+
 ## Fonts
 
  We use Roboto Font. Roboto is a clean, modern sans-serif font that's highly legible on screens of all sizes. It provides a friendly and approachable feel, aligning with the app's user-centric design.
@@ -36,7 +41,4 @@ The philosophy behind using Google Material Icons is to maintain a clear, access
 |----------------|----------------|
 | ![image5](https://github.com/user-attachments/assets/91270f13-60bb-4482-bb4c-19f79478836e) | ![image6](https://github.com/user-attachments/assets/3890bc8e-8e27-4672-9f19-ddb42deacb29) |
 
-
-
-
-## Navigational Patterns.
+# [PROTOTYPE](https://www.figma.com/design/g76niJ4JOgqwfz9mOsrnBo/Food-Waste?node-id=214-1019&t=nxZ1susJTlQ4pCBc-1)
