@@ -1,5 +1,7 @@
 # Value Propostion
 
+Our mobile application uniquely combats food waste in Bogotá by connecting consumers with local businesses offering surplus or near-expiration food, providing a personalized and convenient experience that sets us apart from existing solutions. Unlike other platforms, our app offers advanced filtering options based on distance, cuisine type, dietary restrictions, and price range, coupled with real-time notifications to ensure users never miss out on high-quality, discounted food deals. By facilitating the sale of near-expiration food, we help businesses reduce waste while offering consumers affordable meal options, all through a user-friendly interface that includes accessibility features like screen reader compatibility and multilingual support. Our solution not only reduces food waste but also fosters a more connected and environmentally responsible community, differentiating us significantly from existing alternatives.
+
 # UI/UX design
 
 ## Colour palette and its rationale
