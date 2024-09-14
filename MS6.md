@@ -10,6 +10,10 @@ Our mobile application uniquely combats food waste in Bogotá by connecting cons
 
 ## Icons
 
+![image](https://github.com/user-attachments/assets/d5e3d365-50f8-4f6a-83b8-acbc59322ce5)
+![image](https://github.com/user-attachments/assets/54cff47a-55a2-4054-9f40-9d28e9f5b3f2)
+
+
 ## UI prototype
 
 | Splash | Login |
