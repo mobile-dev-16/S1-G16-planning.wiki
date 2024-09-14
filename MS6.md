@@ -26,7 +26,7 @@ The color palette of our mobile application is designed to create a visually coh
 The philosophy behind using Google Material Icons is to maintain a clear, accessible, and visually consistent user interface. These icons are designed to be universally recognizable and minimalist, making them easy to understand and navigate for users of all technical levels. Google Material Icons follow the principles of Material Design, such as simplicity, functionality, and visual clarity. These icons provide a consistent and reliable user experience across platforms, which is importan in our app EcoBites, where users need to make quick decisions about purchasing and rescuing food, helping to prevent waste with intuitive and fast interactions.
 
 
-## UI prototype
+## [PROTOTYPE](https://www.figma.com/design/g76niJ4JOgqwfz9mOsrnBo/Food-Waste?node-id=214-1019&t=nxZ1susJTlQ4pCBc-1)
 
 | Splash | Login |
 |----------------|----------------|
@@ -40,5 +40,3 @@ The philosophy behind using Google Material Icons is to maintain a clear, access
 | Orders | Profile |
 |----------------|----------------|
 | ![image5](https://github.com/user-attachments/assets/91270f13-60bb-4482-bb4c-19f79478836e) | ![image6](https://github.com/user-attachments/assets/3890bc8e-8e27-4672-9f19-ddb42deacb29) |
-
-# [PROTOTYPE](https://www.figma.com/design/g76niJ4JOgqwfz9mOsrnBo/Food-Waste?node-id=214-1019&t=nxZ1susJTlQ4pCBc-1)
