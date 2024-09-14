@@ -18,6 +18,8 @@ Our mobile application uniquely combats food waste in Bogotá by connecting cons
 ![image](https://github.com/user-attachments/assets/d5e3d365-50f8-4f6a-83b8-acbc59322ce5)
 ![image](https://github.com/user-attachments/assets/54cff47a-55a2-4054-9f40-9d28e9f5b3f2)
 
+The philosophy behind using Google Material Icons is to maintain a clear, accessible, and visually consistent user interface. These icons are designed to be universally recognizable and minimalist, making them easy to understand and navigate for users of all technical levels. Google Material Icons follow the principles of Material Design, such as simplicity, functionality, and visual clarity. These icons provide a consistent and reliable user experience across platforms, which is importan in our app EcoBites, where users need to make quick decisions about purchasing and rescuing food, helping to prevent waste with intuitive and fast interactions.
+
 
 ## UI prototype
 
