@@ -5,13 +5,13 @@ Our mobile application uniquely combats food waste in Bogotá by connecting cons
 ## How do the smart features help me to generate value?
 
 Smart Feature: Food Alerts for Discounted Deals
-How it Generates Value
+
 The Food Alerts for Discounted Deals feature enhances user experience by notifying users about high-quality, discounted food based on their preferences, time of day, and browsing habits. This reduces the time spent searching for deals, making the experience more convenient and efficient. By providing timely alerts for food that’s about to expire or being sold at a discount, the app encourages users to act quickly, driving frequent usage and increasing overall engagement. The sense of urgency also improves conversion rates, contributing to higher customer retention and satisfaction as users feel they're getting valuable deals.
 
 ## How do the CAS features help me to generate value?
 
 Context-Aware System (CAS) Feature: Choosing Location on the Map
-How it Generates Value
+
 The Choosing Location on the Map feature allows users to manually select their preferred area, giving them control over which regions or neighborhoods to browse for available food deals. This flexibility makes the app highly adaptable to the user's needs, whether they are planning ahead or seeking food near a specific destination. By leveraging user-defined location data, the app provides a customized and relevant experience, enhancing usability and convenience. This feature supports repeat interactions by enabling users to find deals wherever they are or plan to be, leading to higher engagement and long-term value creation.
 
 
