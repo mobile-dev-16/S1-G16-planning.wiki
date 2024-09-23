@@ -30,13 +30,31 @@ The philosophy behind using Google Material Icons is to maintain a clear, access
 
 | Splash | Login |
 |----------------|----------------|
-| ![image1](https://github.com/user-attachments/assets/f86ad00f-ed46-4a38-9958-9cbe43909fe2) | ![image2](https://github.com/user-attachments/assets/ef945fa3-3f3e-46e4-b486-9b2d237281c0) |
+| ![Captura de pantalla 2024-09-22 212153](https://github.com/user-attachments/assets/cccccea7-1c01-4889-b99a-a04d8a2de299)
+ | ![Captura de pantalla 2024-09-22 212222](https://github.com/user-attachments/assets/6221c4bb-9caf-403e-9cb3-4fd7436fe4ce)
+ |
 
 
 | Home | Cart |
 |----------------|----------------|
-| ![image3](https://github.com/user-attachments/assets/916b2f3f-28c8-4a8a-9f46-aa74a13d3c2a) | ![image4](https://github.com/user-attachments/assets/3ee177ec-2fe5-44ca-b2da-b961ed8cf456) |
+| 
+![Captura de pantalla 2024-09-22 212249](https://github.com/user-attachments/assets/53942219-9496-4089-8b56-c23a95de92a1)
+
+ |
+![Captura de pantalla 2024-09-22 212317](https://github.com/user-attachments/assets/a9925d18-bc05-4e69-ac99-b8dce6c51c7d)
+ |
 
 | Orders | Profile |
 |----------------|----------------|
-| ![image5](https://github.com/user-attachments/assets/91270f13-60bb-4482-bb4c-19f79478836e) | ![image6](https://github.com/user-attachments/assets/3890bc8e-8e27-4672-9f19-ddb42deacb29) |
+|
+ ![Captura de pantalla 2024-09-22 212338](https://github.com/user-attachments/assets/ec5f2002-0e7d-4efd-959e-9a6fc1e6ef5f)
+ | 
+![image](https://github.com/user-attachments/assets/b8c21df4-e339-466c-aa00-e0cb90af181f)
+ |
+| Register | Order Map |
+|----------------|----------------|
+| 
+![Captura de pantalla 2024-09-22 212435](https://github.com/user-attachments/assets/0a79a112-e278-4dfe-93e7-7878408fbe22)
+| 
+![image](https://github.com/user-attachments/assets/ed17aede-d0f5-4f43-97f1-ee9f112fe884)
+|
