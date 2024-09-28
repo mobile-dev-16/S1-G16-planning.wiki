@@ -23,4 +23,12 @@ Type 5: Multi-type
 ## Architectural design
 ## List of implemented features
 
+## Analytics  pipelin
+## Architectural design
+### Bloc Pattern 
+### Singleton
+### Observer
+### MVC 
+## List of implemented features
+
 # Kotlin App - Luimarco and Mario
