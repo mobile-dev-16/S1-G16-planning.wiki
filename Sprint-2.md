@@ -20,7 +20,7 @@ Type 4: Benefit from Data
 Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 ***
-**Implemented in the app:**
+**Implemented in the app**
 - What is the average loading time of the app from launch to the main page? (Type 1)
 - Which user interface elements receive the most interaction? (Type 2)
 - How does user feel with app notifications during peak times of the day? (Type 2)
