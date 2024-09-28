@@ -45,4 +45,8 @@ Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 ## Analytics  pipelin
 ## Architectural design
+### Bloc Pattern 
+### Singleton
+### Observer
+### MVC 
 ## List of implemented features
