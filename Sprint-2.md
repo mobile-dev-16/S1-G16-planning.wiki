@@ -1,4 +1,5 @@
 # Flutter App - Abel and Raul
+## Business Questions
 ***
 Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
@@ -19,9 +20,6 @@ Type 4: Benefit from Data
 ***
 Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
-## Analytics  pipelin
-## Architectural design
-## List of implemented features
 
 ## Analytics  pipelin
 ## Architectural design
