@@ -35,7 +35,7 @@ Advantages:
 * Maintainability: Changes to the business logic do not directly affect the UI, leading to better modularization.
 
 ***
-### Repository
+### Repository (Abstraction)
 
 The Repository pattern is used to abstract the data layer of the app. Instead of interacting directly with APIs or databases, the app uses repositories that handle data-fetching logic and provide a clean API to the rest of the app.
 
