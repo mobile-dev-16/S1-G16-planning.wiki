@@ -24,7 +24,7 @@ Type 5: Multi-type
 - What is the average loading time of the app from launch to the main page? (Type 1)
 - Which user interface elements receive the most interaction? (Type 2)
 - How does user feel with app notifications during peak times of the day? (Type 2)
-- Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals? (Type 3)
+- Which filter options are most frequently used by users when searching for deals? (Type 3)
 
 ## Analytics  pipelin
 ## Architectural design
