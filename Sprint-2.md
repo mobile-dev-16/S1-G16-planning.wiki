@@ -22,15 +22,13 @@ Type 5: Multi-type
 
 ## Analytics  pipelin
 ## Architectural design
-### Bloc Pattern 
+### Bloc Pattern (Event-Driven Architecture)
 
 The BLoC pattern is at the core of the application's architecture for managing state and business logic. This pattern is crucial for separating UI from business logic in a way that makes the code reusable, scalable, and testable.
 
 The BlocListener listens for different states (like LoginLoading, LoginSuccess, and LoginFailure), and based on the state, performs appropriate actions such as showing the splash screen, navigating to the main screen, or showing error messages.
 
 The LoginBloc handles events and emits states. For example, when a LoginSubmitted event occurs, it triggers the authentication process (business logic) and then emits states such as LoginLoading, LoginSuccess, or LoginFailure. The UI layer listens to the BLoC for updates, while the BLoC handles the business logic and state management. This ensures that the UI remains stateless and focuses on presentation, while the BLoC focuses on logic.
-
-Event-Driven Architecture: User actions (such as login) are represented as events (like LoginSubmitted), and based on these events, different states are emitted (LoginLoading, LoginSuccess, etc.).
 
 Advantages:
 * Testability: The logic is completely decoupled from the UI, making unit testing easier.
