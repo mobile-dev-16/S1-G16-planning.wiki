@@ -30,5 +30,3 @@ Type 5: Multi-type
 ### Observer
 ### MVC 
 ## List of implemented features
-
-# Kotlin App - Luimarco and Mario
