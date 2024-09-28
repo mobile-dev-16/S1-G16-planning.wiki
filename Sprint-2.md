@@ -1,6 +1,5 @@
 # Flutter App - Abel and Raul
 ## Business Questions
-***
 Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
 ***
