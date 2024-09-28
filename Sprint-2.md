@@ -1,5 +1,4 @@
 # Flutter App - Abel and Raul
-***
 ## Business Questions
 ***
 Type 1: App's Telemetry
