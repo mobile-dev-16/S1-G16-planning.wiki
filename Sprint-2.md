@@ -39,7 +39,6 @@ Advantages:
 
 The Repository pattern is used to abstract the data layer of the app. Instead of interacting directly with APIs or databases, the app uses repositories that handle data-fetching logic and provide a clean API to the rest of the app.
 
-**How it's used**
 Repositories like AuthRepository encapsulate the logic to authenticate a user and provide an interface to the Bloc for interaction. The Bloc interacts with the repository, which is responsible for making API calls or database queries. The Repository pattern abstracts the data source, whether it’s a local database or a remote API, and hides the implementation details from the business logic.
 
 **Advantages**
