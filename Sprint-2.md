@@ -1,4 +1,3 @@
-# Flutter App - Abel and Raul
 ## Business Questions
 Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
@@ -29,8 +28,8 @@ Type 5: Multi-type
 ## Analytics pipeline
 
 ## Architectural design
-
-### Bloc Pattern (Event-Driven Architecture)
+### Flutter App - Abel and Raul
+#### Bloc Pattern (Event-Driven Architecture)
 
 The BLoC pattern is at the core of the application's architecture for managing state and business logic. This pattern is crucial for separating UI from business logic in a way that makes the code reusable, scalable, and testable.
 
@@ -43,7 +42,7 @@ Advantages:
 * Maintainability: Changes to the business logic do not directly affect the UI, leading to better modularization.
 
 ***
-### Repository (Abstraction)
+#### Repository (Abstraction)
 
 The Repository pattern is used to abstract the data layer of the app. Instead of interacting directly with APIs or databases, the app uses repositories that handle data-fetching logic and provide a clean API to the rest of the app.
 
@@ -53,8 +52,8 @@ Repositories like AuthRepository encapsulate the logic to authenticate a user an
 * Testability: Repositories can be easily mocked during testing.
 * Separation of Concerns: The Bloc does not need to know how or where the data comes from; it simply interacts with the repository.
 ***
-### Observer
+#### Observer
 ***
-### MVC 
+#### MVC 
 ***
 ## List of implemented features
