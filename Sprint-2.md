@@ -56,4 +56,21 @@ Repositories like AuthRepository encapsulate the logic to authenticate a user an
 ***
 #### MVC 
 ***
+### Kotlin App Mario and Luimarco
+# MVVM Design Pattern Explanation
+
+ we're using the **MVVM (Model-View-ViewModel)** pattern. Here’s why I think this architecture is a good fit for our project:
+
+## Reasons I Identified MVVM:
+1. **UI Components are Well-Organized:**
+   - The folders like `ui`, `screens`, and `components` are a clear indicator that the visual part (View) is properly divided. We have screens like `HomeScreen.kt`, `CartScreen.kt`, and `ProfileScreen.kt`, and in MVVM, these Views should ideally interact with a ViewModel to manage their state and behavior.
+
+2. **Dedicated Navigation Handling:**
+   - The presence of a `navigation` folder (`NavigationHost.kt`) tells me that there’s a focus on managing the app’s screen flow separately, which is a common practice in MVVM to keep the UI logic clean.
+
+3. **Use of Reusable Components:**
+   - Files like `NavBar.kt` suggest that we’re focusing on modularity. In MVVM, this modularity helps make the UI easier to maintain and evolve over time.
+
+4. **Theming is Isolated:**
+   - The `theme` folder (`Color.kt`, `Theme.kt`, `Type.kt`) shows that we’ve separated the styling logic from the core functionality, keeping everything nice and clean.
 ## List of implemented features
