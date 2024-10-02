@@ -1,23 +1,23 @@
-## Business Questions
-Type 1: App's Telemetry
+# Business Questions
+### Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
 ***
-Type 2: User experience 
+### Type 2: User experience 
 - Is there a surplus of your favorite cuisine available today near your location?
 - Are there new surplus food deals available that match the user’s dietary preferences today?
 - Is the user currently located far from their saved address?
 - Are there any new partner businesses offering surplus deals near the user's saved address today?
 
 ***
-Type 3: Feature Analysis
+### Type 3: Feature Analysis
 - How frequently do users use the "Order Again"?
 - Which filter options (e.g., price, cuisine type, distance) are most frequently used by users when searching for deals?
 - Which app features are used less than once per week by active users?
 ***
-Type 4: Benefit from Data
+### Type 4: Benefit from Data
 - At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services?
 ***
-Type 5: Multi-type
+### Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 ***
 **Implemented in the app**
@@ -28,9 +28,10 @@ Type 5: Multi-type
 
 ## Analytics pipeline
 
-## Architectural design
-### Flutter App - Abel and Raul
-#### Bloc Pattern (Event-Driven Architecture)
+# Architectural design
+## Flutter App - Abel and Raul
+
+### Bloc Pattern (Event-Driven Architecture)
 
 The BLoC (Business Logic Component) pattern forms the foundation of the application's state management and business logic handling. In Flutter, this pattern is especially advantageous due to its clear separation between the UI and the business logic, ensuring that the codebase remains modular, reusable, and scalable, which is key for complex apps.
 
@@ -38,8 +39,9 @@ At its core, the BlocListener listens for specific state changes (e.g., LoginLoa
 
 The LoginBloc is responsible for processing events (like LoginSubmitted) and emitting the appropriate states. For instance, upon receiving a LoginSubmitted event, the BLoC initiates the authentication process and emits states such as LoginLoading while the request is ongoing, LoginSuccess when authentication succeeds, or LoginFailure if an error occurs. The UI listens passively to these state changes and updates accordingly, maintaining a stateless approach.
 
-Why Use Bloc in Flutter?
 In Flutter, the reactive programming model aligns perfectly with the BLoC pattern. It leverages streams, enabling a reactive, event-driven architecture that fits seamlessly into Flutter's widget tree. This allows developers to build scalable applications where the UI remains stateless, focused only on rendering, while all business logic, side effects, and state transitions are managed within the BLoC.
+
+
 ![image](https://github.com/user-attachments/assets/2a1d3dc4-5555-43dc-a6ce-ace01aba0125)
 
 
