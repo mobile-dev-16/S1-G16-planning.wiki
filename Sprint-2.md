@@ -105,10 +105,7 @@ Advantages:
 * **Testability**: Repositories can be easily mocked during unit testing since they provide a clean interface for fetching data. This makes it easier to test business logic in isolation, without the need to worry about the actual data source.
 * **Separation of Concerns**: The Bloc does not need to concern itself with how or where data comes from. It simply interacts with the repository, which in turn manages the underlying data retrieval. This ensures that the logic for fetching data is encapsulated in one place, enhancing code modularity and readability.
   
-***
-#### Observer
-***
-#### MVC 
+* List of implementedfeatures (IF
 ***
 # Kotlin App Mario and Luimarco
 ## MVVM Design Pattern Explanation
