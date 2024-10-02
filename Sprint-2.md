@@ -40,6 +40,8 @@ The LoginBloc is responsible for processing events (like LoginSubmitted) and emi
 
 Why Use Bloc in Flutter?
 In Flutter, the reactive programming model aligns perfectly with the BLoC pattern. It leverages streams, enabling a reactive, event-driven architecture that fits seamlessly into Flutter's widget tree. This allows developers to build scalable applications where the UI remains stateless, focused only on rendering, while all business logic, side effects, and state transitions are managed within the BLoC.
+![image](https://github.com/user-attachments/assets/2a1d3dc4-5555-43dc-a6ce-ace01aba0125)
+
 
 Advantages:
 
