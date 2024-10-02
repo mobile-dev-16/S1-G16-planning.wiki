@@ -56,8 +56,8 @@ Repositories like AuthRepository encapsulate the logic to authenticate a user an
 ***
 #### MVC 
 ***
-## Kotlin App Mario and Luimarco
-# MVVM Design Pattern Explanation
+# Kotlin App Mario and Luimarco
+## MVVM Design Pattern Explanation
 
  we're using the **MVVM (Model-View-ViewModel)** pattern. Here’s why I think this architecture is a good fit for our project:
 
