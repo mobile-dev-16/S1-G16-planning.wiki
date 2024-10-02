@@ -3,10 +3,11 @@ Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
 ***
 Type 2: User experience 
-- Do users engage more with image-based listings or text-based listings?
-- Which user interface elements receive the most interaction?
-- How does user feel with app notifications during peak times of the day?
-- How many days have passed since each user’s last buy, and should we send personalized notifications to encourage re-engagement?
+- Is there a surplus of your favorite cuisine available today near your location?
+- Are there new surplus food deals available that match the user’s dietary preferences today?
+- Is the user currently located far from their saved address?
+- Are there any new partner businesses offering surplus deals near the user's saved address today?
+
 ***
 Type 3: Feature Analysis
 - How frequently do users use the "Order Again"?
