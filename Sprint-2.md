@@ -22,8 +22,8 @@ Type 5: Multi-type
 ***
 **Implemented in the app**
 - What is the average loading time of the app from launch to the main page? **(Type 1)**
-- Which user interface elements receive the most interaction? **(Type 2)**
-- Do users engage more with image-based listings or text-based listings? **(Type 2))**
+- Is there a surplus of your favorite cuisine available today near your location? **(Type 2)**
+- Is the user currently located far from their saved address? **(Type 2))**
 - Which filter options are most frequently used by users when searching for deals? **(Type 3)**
 
 ## Analytics pipeline
