@@ -64,6 +64,10 @@ In the structure shown in the image, you can see the following repositories:
   
 The repository abstracts the underlying data sources (whether APIs or databases), keeping the implementation details hidden from the business logic (Bloc).
 
+
+![image](https://github.com/user-attachments/assets/77bb1824-5545-4ab9-8e00-1890e04abbf1)
+
+
 Advantages:
 
 * **Testability**: Repositories can be easily mocked during unit testing since they provide a clean interface for fetching data. This makes it easier to test business logic in isolation, without the need to worry about the actual data source.
