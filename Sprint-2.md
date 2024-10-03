@@ -164,3 +164,7 @@ The **Repository Pattern** is utilized to abstract the data source and manage co
 # Ethics Video 
 
 [Ethics Video (CLICK HERE)](https://youtu.be/ef5ibfWvgEY)
+
+# Kanban 
+
+[Backlog, Issues And Pull Request (Kanban CLICK HERE)](https://github.com/orgs/mobile-dev-16/projects/1)
