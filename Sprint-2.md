@@ -1,4 +1,7 @@
 # Business Questions (BQ)
+
+The business questions were modified from Sprint 1, due to direct feedback from the professor regarding the need to correct them and do them again.
+
 ### Type 1: App's Telemetry
 - What is the average loading time of the app from launch to the main page?
 ***
