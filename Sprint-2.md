@@ -21,7 +21,7 @@
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
 ***
 **Implemented in the app**
-- What is the average loading time of the app from launch to the main page? **(Type 1)**
+- What is the average loading time of the app from launch to the main page? **(Type 1)** **( Raul )**
 - Is there a surplus of your favorite cuisine available today near your location? **(Type 2)** **( Abel )**
 - Is the user currently located far from their saved address? **(Type 2)** **( Raul )**
 - Which filter options are most frequently used by users when searching for deals? **(Type 3)**
