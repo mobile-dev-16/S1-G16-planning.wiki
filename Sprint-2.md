@@ -109,11 +109,11 @@ Advantages:
   
 # List of implemented features (IF)
 
-* 1
-* 2
-* 3
-* 4
-* 5
+* User Authentication (Google and Email Sign-In)
+* Address Management with GPS and Google Maps API
+* 
+* Add and delete cart items
+* Scrollable order items
 
 ***
 # Kotlin App Mario and Luimarco
