@@ -62,6 +62,9 @@ Using Firebase, we ensure that data flows smoothly from raw collection to real-t
 # Architectural design (AD)
 ## Flutter App - Abel and Raul
 
+![image](https://github.com/user-attachments/assets/f0e13e3d-dbe0-4674-bb7e-38a35b5bee99)
+
+
 ### Bloc Pattern (Event-Driven Architecture)
 
 The BLoC (Business Logic Component) pattern forms the foundation of the application's state management and business logic handling. In Flutter, this pattern is especially advantageous due to its clear separation between the UI and the business logic, ensuring that the codebase remains modular, reusable, and scalable, which is key for complex apps.
