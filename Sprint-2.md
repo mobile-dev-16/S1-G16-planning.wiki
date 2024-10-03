@@ -159,6 +159,8 @@ The **View** layer represents the user interface (UI) of the application. This l
 This separation of concerns, facilitated by the MVVM architecture, ensures that each part of the app remains modular and easy to maintain, allowing independent updates to UI components, business logic, and data access layers.
 
 ### **Repository Pattern**
+![image](https://github.com/user-attachments/assets/33630798-3f48-4106-b49f-4041d7496e1a)
+
 The **Repository Pattern** is utilized to abstract the data source and manage communication between the ViewModel and the data layers (Supabase). This abstraction ensures that the ViewModel is decoupled from the specifics of data retrieval and storage.
 
 - **AuthRepository**: Provides an interface to authenticate users, utilizing Supabase’s authentication services.
