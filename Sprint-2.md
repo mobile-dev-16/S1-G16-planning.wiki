@@ -12,11 +12,7 @@ The business questions were modified from Sprint 1, due to direct feedback from 
 - Are there new surplus food deals available that match the user’s dietary preferences today?
 - Is the user currently located far from their saved address?
 - Are there any new partner businesses offering surplus deals near the user's saved address today?
-> Alignment with Type 2: These questions aim to enhance the user's daily experience by providing personalized, relevant information.
-User-Specific Context: They utilize the user's preferences and location to deliver tailored content.
-Objective Data: The questions are based on measurable data such as cuisine types, available deals, and geographic distance.
-Direct Presentation to User: The insights are used to inform the user through app notifications or personalized recommendations.
-Privacy Considerations: They respect user privacy by using data appropriately and ensuring consent is obtained as per the app's terms and conditions.
+> These questions aim to enhance the user's daily experience by providing personalized, relevant information. They utilize the user's preferences and location to deliver tailored content. Also The questions are based on measurable data such as cuisine types, available deals, and geographic distance. The insights are used to inform the user through app notifications or personalized recommendations and respect user privacy by using data appropriately and ensuring consent is obtained as per the app's terms and conditions.
 ***
 ### Type 3: Feature Analysis
 - How frequently do users use the "Order Again"?
@@ -26,9 +22,7 @@ Privacy Considerations: They respect user privacy by using data appropriately an
 ***
 ### Type 4: Benefit from Data
 - At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services?
-> Aggregated Data Use: It involves sharing non-personal, aggregated data to protect user privacy.
-External Influence: Considers market trends and external partnerships to generate profit.
-Ethical Compliance: Ensures that data sharing complies with privacy laws and that users are informed per the app's terms and conditions.
+> It involves sharing non-personal, aggregated data to protect user privacy. Considers market trends and external partnerships to generate profit.And finally, ensures that data sharing complies with privacy laws and that users are informed per the app's terms and conditions.
 ***
 ### Type 5: Multi-type
 - How does the app's performance (loading times, crash rates) correlate with user retention rates?
