@@ -152,9 +152,9 @@ The **Repository Pattern** is utilized to abstract the data source and manage co
 
 # List of implemented features (IF)
 
-* User Authentication (Google and Email Sign-In)
-* Address Management with GPS and Google Maps API
-* 
-* Add and delete cart items
-* Scrollable order items
+* User Authentication (Google and Email Sign-In).
+* Address Management with GPS and Google Maps API.
+* Calculate loading time of the app from launch to the main page and loading with splash. 
+* Add and delete cart items.
+* Scrollable order items.
 
