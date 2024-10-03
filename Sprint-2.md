@@ -109,7 +109,6 @@ Advantages:
   
 ## Kotlin App Mario and Luimarco
 
-## Architectural Design (AD)
 
 ### **MVVM Design Pattern Explanation**
 The **Model-View-ViewModel (MVVM)** architecture is implemented within this project, ensuring a clear separation of concerns between the business logic, the UI, and the underlying data. This architectural approach aligns well with Kotlin and Jetpack Compose, providing a highly modular and testable structure.
