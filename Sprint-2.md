@@ -197,9 +197,6 @@ The **Repository Pattern** is utilized to abstract the data source and manage co
 # List of Implemented Features (IF)
 - **User Authentication (Email and Password)**: Implemented through Supabase authentication. Users can log in or sign up using their email and password.
 - **Google Maps Integration**: Allows users to view nearby deals based on their GPS location, as well as interact with the saved address.
-- **Food Surplus Deals Filtering**: Users can filter deals by various parameters, such as cuisine type, price, and distance, improving the user experience.
-- **Real-time Notifications**: The app provides users with real-time notifications on new deals or available surplus food items.
 - **Order History Management**: Users can view their previous orders and reorder items via the "Order Again" feature.
 - **Profile Management**: Users can manage their personal details and update preferences like dietary restrictions or address information.
 - **Add and Remove Cart Items**: Allows users to manage their cart, adding or removing items as they shop.
-- **Scrollable Order Items**: Displays a scrollable list of available deals and previous orders, making navigation intuitive and user-friendly.
