@@ -99,7 +99,7 @@ In the structure shown in the image, you can see the following repositories:
 The repository abstracts the underlying data sources (whether APIs or databases), keeping the implementation details hidden from the business logic (Bloc).
 
 ![image](https://github.com/user-attachments/assets/83748004-28ed-4102-a3f7-d533c7b6b3a8)
-![image](https://github.com/user-attachments/assets/d7f9d199-9eb0-45f9-a54a-18bb8cf68e3c)
+![image](https://github.com/user-attachments/assets/9ee1c11f-5628-4fd3-b1cd-488f63331911)
 
 
 Advantages:
