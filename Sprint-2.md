@@ -117,20 +117,89 @@ Advantages:
 
 ***
 # Kotlin App Mario and Luimarco
-## MVVM Design Pattern Explanation
+# Analytics Pipeline (AP)
 
- we're using the **MVVM (Model-View-ViewModel)** pattern. Here’s why I think this architecture is a good fit for our project:
+**Data Source Layer**:
+- **Supabase Database**: The primary data source, storing structured data such as user profiles, authentication records, and order histories.
+- **Logs from Supabase**: Raw logs collected from user interactions with the app, including errors, crashes, and feature usage.
+- **User Devices**: User data such as location (GPS), actions (e.g., button clicks, form submissions), and device telemetry data, which is captured to enhance user experience.
+- **Google Maps API**: Provides geographic data to map user locations and optimize deal offerings and delivery options near users' saved addresses.
 
-### Reasons I Identified MVVM:
-1. **UI Components are Well-Organized:**
-   - The folders like `ui`, `screens`, and `components` are a clear indicator that the visual part (View) is properly divided. We have screens like `HomeScreen.kt`, `CartScreen.kt`, and `ProfileScreen.kt`, and in MVVM, these Views should ideally interact with a ViewModel to manage their state and behavior.
+This layer ensures that data from multiple sources, including the app and third-party services like Google Maps, are captured and made available for further processing.
 
-2. **Dedicated Navigation Handling:**
-   - The presence of a `navigation` folder (`NavigationHost.kt`) tells me that there’s a focus on managing the app’s screen flow separately, which is a common practice in MVVM to keep the UI logic clean.
+**Ingestion and Integration Layer**:
+- **Supabase Edge Functions**: Acts as the connector that ingests raw data from the source layer and processes it into the structured database within Supabase. Edge Functions handle data collection and transformation efficiently in real-time.
+- **Supabase REST API**: Integrates data from external services (e.g., Google Maps API), standardizing it for storage and further use within the Supabase database.
 
-3. **Use of Reusable Components:**
-   - Files like `NavBar.kt` suggest that we’re focusing on modularity. In MVVM, this modularity helps make the UI easier to maintain and evolve over time.
+This layer ensures that raw data is seamlessly collected and ingested from different sources, formatted consistently, and integrated into the storage systems.
 
-4. **Theming is Isolated:**
-   - The `theme` folder (`Color.kt`, `Theme.kt`, `Type.kt`) shows that we’ve separated the styling logic from the core functionality, keeping everything nice and clean.
-## List of implemented features
+**Storage Layer**:
+- **Supabase Postgres Database**: The core data storage solution for structured and semi-structured data like user profiles, order histories, preferences, and real-time event logs.
+- **Supabase Storage**: Stores media files (e.g., user-uploaded images, restaurant logos), ensuring easy access and retrieval in real-time.
+
+The storage layer ensures all user-related data and events are stored securely and are readily available for further processing or querying.
+
+**Processing/Computing Layer**:
+- **Supabase Functions**: Handles event-driven processing, such as computing user distances from saved addresses or running real-time notifications based on surplus food deals.
+- **Supabase Analytics**: Aggregates data related to app usage, feature interactions, and user behavior, processing the data to provide insights.
+- **Supabase Auth Logs**: Analyzes authentication and login events, processing data to understand user engagement, login attempts, and session durations.
+
+This layer focuses on analyzing and processing data to gain insights into app performance and user engagement while also facilitating real-time actions like notifications.
+
+**Presentation Layer**:
+- **Supabase Realtime Notifications**: Sends push notifications or email alerts to users based on their preferences or new deals.
+- **Supabase Dashboard**: Provides real-time visual analytics for app administrators, showing metrics such as active users, feature usage, and system performance.
+- **Supabase SQL Insights**: Offers powerful SQL-based querying for analyzing business KPIs, such as order frequency and time-of-day user activity.
+
+The presentation layer ensures the processed data is accessible and actionable for both end-users and administrators, enabling data-driven decisions and improvements in user experience.
+
+By leveraging **Supabase** as the backend platform, this pipeline ensures a smooth flow from raw data collection to real-time insights, all while maintaining scalability and security.
+
+# Architectural Design (AD)
+
+## **MVVM Design Pattern Explanation**
+The **Model-View-ViewModel (MVVM)** architecture is implemented within this project, ensuring a clear separation of concerns between the business logic, the UI, and the underlying data. This architectural approach aligns well with Kotlin and Jetpack Compose, providing a highly modular and testable structure.
+
+### **Model Layer**:
+The **Model** layer represents the data and logic of the application. It includes the data sources, such as Supabase, where user data, orders, and preferences are stored. This layer is responsible for handling communication with the database via repository classes that abstract the data source.
+
+- **Supabase Repository**: Handles all interactions with the Supabase backend, including authentication, CRUD operations, and querying the database.
+  - **AuthRepository**: Manages user authentication (login, sign-up, session management).
+  - **OrderRepository**: Manages order-related data such as order history, available deals, and user-specific preferences.
+
+### **ViewModel Layer**:
+The **ViewModel** holds the business logic for the UI and serves as an intermediary between the Model and the View. It maintains the UI-related data and ensures it survives configuration changes.
+
+- **LoginViewModel**: Manages the login and authentication logic. It observes user input from the `LoginScreen` and updates the UI state accordingly based on authentication success or failure.
+- **OrderViewModel**: Handles the user's orders and deal interactions. It fetches available surplus food deals from Supabase and manages user-specific filters like dietary preferences.
+
+The ViewModel communicates with the repository to fetch or manipulate data. It then prepares that data to be displayed in the UI, exposing live data objects to the View.
+
+### **View Layer**:
+The **View** layer represents the user interface (UI) of the application. This layer is built using **Jetpack Compose**, which provides declarative UI components that update automatically when the underlying state in the ViewModel changes.
+
+- **LoginScreen**: The UI for user login and sign-up, directly interacting with the `LoginViewModel` for login status and error handling.
+- **MainScreen**: The main interface for the app, showing available deals, user preferences, and other features. It interacts with `OrderViewModel` to display user-specific deals and food options.
+
+This separation of concerns, facilitated by the MVVM architecture, ensures that each part of the app remains modular and easy to maintain, allowing independent updates to UI components, business logic, and data access layers.
+
+### **Repository Pattern**
+The **Repository Pattern** is utilized to abstract the data source and manage communication between the ViewModel and the data layers (Supabase). This abstraction ensures that the ViewModel is decoupled from the specifics of data retrieval and storage.
+
+- **AuthRepository**: Provides an interface to authenticate users, utilizing Supabase’s authentication services.
+- **OrderRepository**: Handles querying and filtering of available deals from Supabase, including applying user preferences like dietary restrictions or location-based filters.
+
+#### Advantages:
+- **Testability**: With a clear separation between the UI, ViewModel, and data, unit testing becomes much simpler. The ViewModel can be tested independently from the data source.
+- **Maintainability**: This architecture ensures a clean separation of concerns. Any changes in the backend (Supabase) or business logic (ViewModel) do not affect the UI and vice versa.
+- **Scalability**: MVVM and the repository pattern allow the app to scale easily as new features are added. Since the architecture enforces modularity, adding new ViewModels or repositories is straightforward.
+
+# List of Implemented Features (IF)
+- **User Authentication (Email and Password)**: Implemented through Supabase authentication. Users can log in or sign up using their email and password.
+- **Google Maps Integration**: Allows users to view nearby deals based on their GPS location, as well as interact with the saved address.
+- **Food Surplus Deals Filtering**: Users can filter deals by various parameters, such as cuisine type, price, and distance, improving the user experience.
+- **Real-time Notifications**: The app provides users with real-time notifications on new deals or available surplus food items.
+- **Order History Management**: Users can view their previous orders and reorder items via the "Order Again" feature.
+- **Profile Management**: Users can manage their personal details and update preferences like dietary restrictions or address information.
+- **Add and Remove Cart Items**: Allows users to manage their cart, adding or removing items as they shop.
+- **Scrollable Order Items**: Displays a scrollable list of available deals and previous orders, making navigation intuitive and user-friendly.
