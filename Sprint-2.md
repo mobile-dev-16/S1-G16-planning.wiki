@@ -107,30 +107,21 @@ Advantages:
 * **Testability**: Repositories can be easily mocked during unit testing since they provide a clean interface for fetching data. This makes it easier to test business logic in isolation, without the need to worry about the actual data source.
 * **Separation of Concerns**: The Bloc does not need to concern itself with how or where data comes from. It simply interacts with the repository, which in turn manages the underlying data retrieval. This ensures that the logic for fetching data is encapsulated in one place, enhancing code modularity and readability.
   
-# List of implemented features (IF)
+## Kotlin App Mario and Luimarco
 
-* User Authentication (Google and Email Sign-In)
-* Address Management with GPS and Google Maps API
-* 
-* Add and delete cart items
-* Scrollable order items
+## Architectural Design (AD)
 
-***
-# Kotlin App Mario and Luimarco
-
-# Architectural Design (AD)
-
-## **MVVM Design Pattern Explanation**
+### **MVVM Design Pattern Explanation**
 The **Model-View-ViewModel (MVVM)** architecture is implemented within this project, ensuring a clear separation of concerns between the business logic, the UI, and the underlying data. This architectural approach aligns well with Kotlin and Jetpack Compose, providing a highly modular and testable structure.
 
-### **Model Layer**:
+#### **Model Layer**:
 The **Model** layer represents the data and logic of the application. It includes the data sources, such as Supabase, where user data, orders, and preferences are stored. This layer is responsible for handling communication with the database via repository classes that abstract the data source.
 
 - **Supabase Repository**: Handles all interactions with the Supabase backend, including authentication, CRUD operations, and querying the database.
   - **AuthRepository**: Manages user authentication (login, sign-up, session management).
   - **OrderRepository**: Manages order-related data such as order history, available deals, and user-specific preferences.
 
-### **ViewModel Layer**:
+#### **ViewModel Layer**:
 The **ViewModel** holds the business logic for the UI and serves as an intermediary between the Model and the View. It maintains the UI-related data and ensures it survives configuration changes.
 
 - **LoginViewModel**: Manages the login and authentication logic. It observes user input from the `LoginScreen` and updates the UI state accordingly based on authentication success or failure.
@@ -138,7 +129,7 @@ The **ViewModel** holds the business logic for the UI and serves as an intermedi
 
 The ViewModel communicates with the repository to fetch or manipulate data. It then prepares that data to be displayed in the UI, exposing live data objects to the View.
 
-### **View Layer**:
+#### **View Layer**:
 The **View** layer represents the user interface (UI) of the application. This layer is built using **Jetpack Compose**, which provides declarative UI components that update automatically when the underlying state in the ViewModel changes.
 
 - **LoginScreen**: The UI for user login and sign-up, directly interacting with the `LoginViewModel` for login status and error handling.
@@ -157,9 +148,12 @@ The **Repository Pattern** is utilized to abstract the data source and manage co
 - **Maintainability**: This architecture ensures a clean separation of concerns. Any changes in the backend (Supabase) or business logic (ViewModel) do not affect the UI and vice versa.
 - **Scalability**: MVVM and the repository pattern allow the app to scale easily as new features are added. Since the architecture enforces modularity, adding new ViewModels or repositories is straightforward.
 
-# List of Implemented Features (IF)
-- **User Authentication (Email and Password)**: Implemented through Supabase authentication. Users can log in or sign up using their email and password.
-- **Google Maps Integration**: Allows users to view nearby deals based on their GPS location, as well as interact with the saved address.
-- **Order History Management**: Users can view their previous orders and reorder items via the "Order Again" feature.
-- **Profile Management**: Users can manage their personal details and update preferences like dietary restrictions or address information.
-- **Add and Remove Cart Items**: Allows users to manage their cart, adding or removing items as they shop.
+
+# List of implemented features (IF)
+
+* User Authentication (Google and Email Sign-In)
+* Address Management with GPS and Google Maps API
+* 
+* Add and delete cart items
+* Scrollable order items
+
