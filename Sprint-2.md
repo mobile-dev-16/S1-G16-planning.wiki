@@ -28,18 +28,17 @@
 
 # Analytics pipeline (AP)
 
-![image](https://github.com/user-attachments/assets/67441f8b-f3d0-4f48-9f60-31e0b36c5861)
+![image](https://github.com/user-attachments/assets/21d52d6c-fc8f-40a2-ad8a-705d7e8771fb)
 
 * **Data Source Layer**:
 Logs: Collects raw logs from the app to capture every interaction, error, or event.
 User Devices: Obtains data from mobile devices, such as GPS location, interaction events, or sensor data.
 Google Maps API: Provides geographic data, allowing the app to map and geocode user addresses.
-Firebase Services: Firebase Firestore and Realtime Database are used to gather structured data, including user preferences, addresses, and orders.
+Firebase Services: Firebase Firestore and Supabase Realtime Database are used to gather structured data, including user preferences, addresses, and orders.
 This layer is essential for gathering all relevant raw data from various sources, ensuring the pipeline has comprehensive input from which insights can be drawn.
 
 * **Ingestion and Integration Layer**:
-Firebase REST API: Serves as the connector that ingests raw data from the source layer into Firebase for further processing. This ensures that data from mobile devices, logs, and external APIs like Google Maps are seamlessly integrated into the Firebase ecosystem.
-The ingestion layer enables data from different sources to be standardized and formatted so that the subsequent layers can interpret and act on it efficiently.
+Firebase / Supabase REST API: Serves as the connector that ingests raw data from the source layer into Firebase or Supabase for further processing. This ensures that data from mobile devices, logs, and external APIs like Google Maps are seamlessly integrated into the Firebase ecosystem or Supabase ecosystem. The ingestion layer enables data from different sources to be standardized and formatted so that the subsequent layers can interpret and act on it efficiently.
 
 * **Storage Layer**:
 Firestore: Stores user data such as addresses and order history in a structured format.
