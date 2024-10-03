@@ -75,8 +75,6 @@ The business questions were modified from Sprint 1, due to direct feedback from 
    The presentation layer ensures insights are visualized and accessible to both end-users (through notifications) and app administrators (through dashboards and Power BI), improving decision-making and enhancing the user experience.
 
 
-Using Firebase, we ensure that data flows smoothly from raw collection to real-time processing, making it ideal for user-interactive applications that need instant feedback (e.g., address updates, notifications). The integration of Google Maps ensures accurate geolocation data, while the use of Firebase services guarantees scalability, real-time processing, and secure data storage. Additionally, the real-time dashboard and Power BI visualizations allow business stakeholders to continuously monitor user engagement and system performance, so this pipeline ensures a seamless flow of data from collection to actionable insights, helping optimize the app’s performance and user experience.
-
 Using both **Firebase** and **Supabase**, we ensure that data flows smoothly from raw collection to real-time processing. This dual-system approach allows for flexibility, scalability, and secure data handling. Additionally, the integration of Google Maps ensures accurate geolocation data, and the real-time dashboard and Power BI visualizations enable continuous monitoring of user engagement and system performance, optimizing the app’s efficiency and user experience.
 
 # Architectural design (AD)
