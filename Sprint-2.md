@@ -75,6 +75,8 @@ In Flutter, the reactive programming model aligns perfectly with the BLoC patter
 
 
 ![image](https://github.com/user-attachments/assets/2a1d3dc4-5555-43dc-a6ce-ace01aba0125)
+![image](https://github.com/user-attachments/assets/5757e8eb-f6ee-45fc-8981-f5344c7b3654)
+![image](https://github.com/user-attachments/assets/d4083952-4006-4552-8102-2b06abd054f1)
 
 
 Advantages:
@@ -98,6 +100,7 @@ The repository abstracts the underlying data sources (whether APIs or databases)
 
 
 ![image](https://github.com/user-attachments/assets/77bb1824-5545-4ab9-8e00-1890e04abbf1)
+![image](https://github.com/user-attachments/assets/d7f9d199-9eb0-45f9-a54a-18bb8cf68e3c)
 
 
 Advantages:
