@@ -163,4 +163,4 @@ The **Repository Pattern** is utilized to abstract the data source and manage co
 
 # Ethics Video 
 
-[https://youtu.be/ef5ibfWvgEY](Ethics Video (CLICK HERE))
+[Ethics Video (CLICK HERE)](https://youtu.be/ef5ibfWvgEY)
