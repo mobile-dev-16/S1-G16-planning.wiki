@@ -131,6 +131,8 @@ Advantages:
 
 
 ### **MVVM Design Pattern Explanation**
+![image](https://github.com/user-attachments/assets/3a36c637-7043-4519-a617-e89f1cf3413e)
+
 The **Model-View-ViewModel (MVVM)** architecture is implemented within this project, ensuring a clear separation of concerns between the business logic, the UI, and the underlying data. This architectural approach aligns well with Kotlin and Jetpack Compose, providing a highly modular and testable structure.
 
 #### **Model Layer**:
