@@ -117,43 +117,6 @@ Advantages:
 
 ***
 # Kotlin App Mario and Luimarco
-# Analytics Pipeline (AP)
-
-**Data Source Layer**:
-- **Supabase Database**: The primary data source, storing structured data such as user profiles, authentication records, and order histories.
-- **Logs from Supabase**: Raw logs collected from user interactions with the app, including errors, crashes, and feature usage.
-- **User Devices**: User data such as location (GPS), actions (e.g., button clicks, form submissions), and device telemetry data, which is captured to enhance user experience.
-- **Google Maps API**: Provides geographic data to map user locations and optimize deal offerings and delivery options near users' saved addresses.
-
-This layer ensures that data from multiple sources, including the app and third-party services like Google Maps, are captured and made available for further processing.
-
-**Ingestion and Integration Layer**:
-- **Supabase Edge Functions**: Acts as the connector that ingests raw data from the source layer and processes it into the structured database within Supabase. Edge Functions handle data collection and transformation efficiently in real-time.
-- **Supabase REST API**: Integrates data from external services (e.g., Google Maps API), standardizing it for storage and further use within the Supabase database.
-
-This layer ensures that raw data is seamlessly collected and ingested from different sources, formatted consistently, and integrated into the storage systems.
-
-**Storage Layer**:
-- **Supabase Postgres Database**: The core data storage solution for structured and semi-structured data like user profiles, order histories, preferences, and real-time event logs.
-- **Supabase Storage**: Stores media files (e.g., user-uploaded images, restaurant logos), ensuring easy access and retrieval in real-time.
-
-The storage layer ensures all user-related data and events are stored securely and are readily available for further processing or querying.
-
-**Processing/Computing Layer**:
-- **Supabase Functions**: Handles event-driven processing, such as computing user distances from saved addresses or running real-time notifications based on surplus food deals.
-- **Supabase Analytics**: Aggregates data related to app usage, feature interactions, and user behavior, processing the data to provide insights.
-- **Supabase Auth Logs**: Analyzes authentication and login events, processing data to understand user engagement, login attempts, and session durations.
-
-This layer focuses on analyzing and processing data to gain insights into app performance and user engagement while also facilitating real-time actions like notifications.
-
-**Presentation Layer**:
-- **Supabase Realtime Notifications**: Sends push notifications or email alerts to users based on their preferences or new deals.
-- **Supabase Dashboard**: Provides real-time visual analytics for app administrators, showing metrics such as active users, feature usage, and system performance.
-- **Supabase SQL Insights**: Offers powerful SQL-based querying for analyzing business KPIs, such as order frequency and time-of-day user activity.
-
-The presentation layer ensures the processed data is accessible and actionable for both end-users and administrators, enabling data-driven decisions and improvements in user experience.
-
-By leveraging **Supabase** as the backend platform, this pipeline ensures a smooth flow from raw data collection to real-time insights, all while maintaining scalability and security.
 
 # Architectural Design (AD)
 
