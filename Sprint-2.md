@@ -34,33 +34,50 @@ The business questions were modified from Sprint 1, due to direct feedback from 
 ![image](https://github.com/user-attachments/assets/21d52d6c-fc8f-40a2-ad8a-705d7e8771fb)
 
 * **Data Source Layer**:
-Logs: Collects raw logs from the app to capture every interaction, error, or event.
-User Devices: Obtains data from mobile devices, such as GPS location, interaction events, or sensor data.
-Google Maps API: Provides geographic data, allowing the app to map and geocode user addresses.
-Firebase Services: Firebase Firestore and Supabase Realtime Database are used to gather structured data, including user preferences, addresses, and orders.
-This layer is essential for gathering all relevant raw data from various sources, ensuring the pipeline has comprehensive input from which insights can be drawn.
+   - **Logs**: Collects raw logs from the app to capture every interaction, error, or event.
+   - **User Devices**: Obtains data from mobile devices, such as GPS location, interaction events, or sensor data.
+   - **Google Maps API**: Provides geographic data, allowing the app to map and geocode user addresses.
+   - **Firebase Services**: Firebase Firestore and **Supabase Realtime Database** are used to gather structured data, including user preferences, addresses, and orders.
+   - **Supabase Auth**: Handles user authentication and session management, ensuring secure login and access control.
+   
+   This layer is essential for gathering all relevant raw data from various sources, ensuring the pipeline has comprehensive input from which insights can be drawn.
 
 * **Ingestion and Integration Layer**:
-Firebase / Supabase REST API: Serves as the connector that ingests raw data from the source layer into Firebase or Supabase for further processing. This ensures that data from mobile devices, logs, and external APIs like Google Maps are seamlessly integrated into the Firebase ecosystem or Supabase ecosystem. The ingestion layer enables data from different sources to be standardized and formatted so that the subsequent layers can interpret and act on it efficiently.
+   - **Firebase / Supabase REST API**: Serves as the connector that ingests raw data from the source layer into Firebase or Supabase for further processing. This ensures that data from mobile devices, logs, and external APIs like Google Maps are seamlessly integrated into the Firebase or Supabase ecosystem.
+   - **Supabase Edge Functions**: Supabase's server-side functions process and transform incoming data as it's ingested.
+   
+   The ingestion layer enables data from different sources to be standardized and formatted so that the subsequent layers can interpret and act on it efficiently.
 
 * **Storage Layer**:
-Firestore: Stores user data such as addresses and order history in a structured format.
-Firebase Realtime Database: Ensures real-time syncing of data, particularly useful for live updates like order tracking or address changes.
-Firebase Analytics Storage: Houses all the behavioral and event-based data collected from Firebase Analytics, allowing for historical analysis.
-The storage layer ensures that all processed and raw data is safely stored and easily retrievable, either for further processing or direct consumption by other services.
+   - **Firestore**: Stores user data such as addresses and order history in a structured format.
+   - **Firebase Realtime Database**: Ensures real-time syncing of data, particularly useful for live updates like order tracking or address changes.
+   - **Supabase Postgres Database**: Stores structured data such as user profiles, order history, and other application data.
+   - **Firebase Analytics Storage**: Houses all the behavioral and event-based data collected from Firebase Analytics, allowing for historical analysis.
+   - **Supabase Storage**: Used for storing media files such as user-uploaded images or restaurant logos.
+
+   The storage layer ensures that all processed and raw data is safely stored and easily retrievable, either for further processing or direct consumption by other services.
 
 * **Processing/Computing Layer**:
-Cloud Functions: These serverless functions process real-time events like address validation, push notifications, and real-time user actions, ensuring a scalable backend that can respond to user input instantly.
-Firebase Crashlytics: Analyzes app crashes and performance issues to provide insights into app stability.
-This layer performs calculations, aggregates data, and pre-processes information for visualization or real-time actions like push notifications. By leveraging Cloud Functions, you ensure a cost-efficient and scalable processing environment.
+   - **Cloud Functions**: These serverless functions process real-time events like address validation, push notifications, and real-time user actions, ensuring a scalable backend that can respond to user input instantly.
+   - **Supabase Functions**: Supabase's server-side functions handle real-time updates, event processing (e.g., user location changes), and notifications.
+   - **Firebase Crashlytics**: Analyzes app crashes and performance issues to provide insights into app stability.
+   - **Supabase Analytics**: Processes and aggregates data related to app usage, session duration, and feature engagement.
+
+   This layer performs calculations, aggregates data, and pre-processes information for visualization or real-time actions like push notifications. By leveraging Cloud Functions and Supabase Functions, you ensure a cost-efficient and scalable processing environment.
 
 * **Presentation Layer**:
-Firebase Notifications: Pushes messages and notifications based on user behavior or app events.
-Power BI: Provides detailed dashboards and visualizations for app administrators to monitor business KPIs, such as user behavior and orders.
-Realtime Dashboard: Displays live updates on user interactions, location data, and crash reports, offering immediate insights for monitoring app performance.
-The presentation layer ensures insights are visualized and accessible to both end-users (through notifications) and app administrators (through dashboards and Power BI), improving decision-making and enhancing the user experience.
+   - **Firebase Notifications**: Pushes messages and notifications based on user behavior or app events.
+   - **Supabase Realtime Notifications**: Sends notifications to users based on new deals, location updates, or user preferences.
+   - **Power BI**: Provides detailed dashboards and visualizations for app administrators to monitor business KPIs, such as user behavior and orders.
+   - **Supabase Dashboard**: Provides real-time insights into app usage and key metrics, allowing administrators to view user activity and system performance.
+   - **Realtime Dashboard**: Displays live updates on user interactions, location data, and crash reports, offering immediate insights for monitoring app performance.
+
+   The presentation layer ensures insights are visualized and accessible to both end-users (through notifications) and app administrators (through dashboards and Power BI), improving decision-making and enhancing the user experience.
+
 
 Using Firebase, we ensure that data flows smoothly from raw collection to real-time processing, making it ideal for user-interactive applications that need instant feedback (e.g., address updates, notifications). The integration of Google Maps ensures accurate geolocation data, while the use of Firebase services guarantees scalability, real-time processing, and secure data storage. Additionally, the real-time dashboard and Power BI visualizations allow business stakeholders to continuously monitor user engagement and system performance, so this pipeline ensures a seamless flow of data from collection to actionable insights, helping optimize the app’s performance and user experience.
+
+Using both **Firebase** and **Supabase**, we ensure that data flows smoothly from raw collection to real-time processing. This dual-system approach allows for flexibility, scalability, and secure data handling. Additionally, the integration of Google Maps ensures accurate geolocation data, and the real-time dashboard and Power BI visualizations enable continuous monitoring of user engagement and system performance, optimizing the app’s efficiency and user experience.
 
 # Architectural design (AD)
 ## Flutter App - Abel and Raul
