@@ -76,9 +76,11 @@ The eventual connectivity solution is implemented and the widgets in the applica
 
 # Implemented Local Storage Strategies
 
-The application uses local storage strategies to persistently save data on the user's device, allowing it to access this information even after being closed and reopened. `SharedPreferences` is a Flutter library that provides a simple way to store key-value pairs of primitive data types (such as strings, integers, and booleans) in persistent storage.
+### How it works
 
-`SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
+The application uses local storage strategies to persistently save data on the user's device, allowing it to access this information even after being closed and reopened. `SharedPreferences` is a Flutter library that provides a simple way to store key-value pairs of primitive data types (such as strings, integers, and booleans) in persistent storage. `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
+
+### Implementation
 
 ![image](https://github.com/user-attachments/assets/436a16bb-36e8-4585-aa15-cec6206522ad)
 
