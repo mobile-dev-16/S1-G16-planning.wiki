@@ -48,6 +48,22 @@ The NetworkInfo class checks the connectivity status and emits events to the Int
 
 ![image](https://github.com/user-attachments/assets/7bbc93d4-b243-4741-b1e9-cdd923bb9305)
 
+How It Works
+Connectivity Detection: The InternetConnectionBloc uses the connectivity_plus library to detect changes in internet connectivity. When there is a change, it emits an event (ConnectedEvent or DisconnectedEvent).
+
+Event Handling: The InternetConnectionBloc handles these events and updates its state (ConnectedInternet or DisconnectedInternet). It also shows a toast message to notify the user about the change in state.
+
+UI Reaction: Widgets that listen to the InternetConnectionBloc can react to these state changes. In the example above, the InternetStatusWidget shows a SnackBar when the internet connection state changes.
+
+Visualization in the Application
+When the application detects a change in internet connectivity, a SnackBar is displayed at the bottom of the screen:
+
+Internet Connection: A green SnackBar with the message "Connected to the internet" is shown.
+No Internet Connection: A red SnackBar with the message "No internet connection. Some information may not be up to date." is shown.
+This provides immediate visual feedback to the user about the internet connection status.
+
+Summary
+The eventual connectivity solution is implemented using InternetConnectionBloc and NetworkInfoImpl, which detect and handle changes in internet connectivity. Widgets in the application can listen to these changes and react accordingly, providing a smooth and responsive user experience.
 
 # Implemented Local Storage Strategies
 # Implemented Multi-Threading Strategies
