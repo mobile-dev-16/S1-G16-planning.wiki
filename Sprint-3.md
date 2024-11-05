@@ -40,6 +40,14 @@ The `InternetConnectionBloc` listens for changes in network connectivity using t
 
 Meanwhile, the `NetworkInfo` class constantly checks the device's connectivity status and collaborates with the `InternetConnectionBloc` to ensure a responsive connection update mechanism. This setup allows widgets within the app to react dynamically to connectivity changes, ensuring users are consistently informed and can make decisions accordingly. For example, in the UI, a `SnackBar` or toast message notifies users whenever there is a change in connection, as illustrated in the example screenshots. This proactive approach to connectivity management helps maintain user trust and smooth app operation.
 
+## How It Works
+
+- **onnectivity Detection:** The InternetConnectionBloc uses the connectivity_plus library to detect changes in internet connectivity. When there is a change, it emits an event (ConnectedEvent or DisconnectedEvent).
+
+- **Event Handling:** The InternetConnectionBloc handles these events and updates its state (ConnectedInternet or DisconnectedInternet). It also shows a toast message to notify the user about the change in state.
+
+- **UI Reaction:** Widgets that listen to the InternetConnectionBloc can react to these state changes. In the example above, the InternetStatusWidget shows a SnackBar when the internet connection state changes.
+
 ### `InternetConnectionBloc`
 
 The InternetConnectionBloc listens for connectivity changes and emits corresponding events
@@ -52,15 +60,7 @@ The NetworkInfo class checks the connectivity status and emits events to the Int
 
 ![image](https://github.com/user-attachments/assets/7bbc93d4-b243-4741-b1e9-cdd923bb9305)
 
-### How It Works
-
-- **onnectivity Detection:** The InternetConnectionBloc uses the connectivity_plus library to detect changes in internet connectivity. When there is a change, it emits an event (ConnectedEvent or DisconnectedEvent).
-
-- **Event Handling:** The InternetConnectionBloc handles these events and updates its state (ConnectedInternet or DisconnectedInternet). It also shows a toast message to notify the user about the change in state.
-
-- **UI Reaction:** Widgets that listen to the InternetConnectionBloc can react to these state changes. In the example above, the InternetStatusWidget shows a SnackBar when the internet connection state changes.
-
-### Visualization in the Application
+## Visualization in the Application
 
 When the application detects a change in internet connectivity, a SnackBar is displayed at the bottom of the screen:
 
