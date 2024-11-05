@@ -40,19 +40,19 @@ The `InternetConnectionBloc` listens for changes in network connectivity using t
 
 Meanwhile, the `NetworkInfo` class constantly checks the device's connectivity status and collaborates with the `InternetConnectionBloc` to ensure a responsive connection update mechanism. This setup allows widgets within the app to react dynamically to connectivity changes, ensuring users are consistently informed and can make decisions accordingly. For example, in the UI, a `SnackBar` or toast message notifies users whenever there is a change in connection, as illustrated in the example screenshots. This proactive approach to connectivity management helps maintain user trust and smooth app operation.
 
-### Offline Data Access and Updates:
+### Offline Data Access and Updates
 
 - **Scenario:** The user is offline and tries to access or update their profile information.
 - **Strategy:** Implement local caching using SharedPreferences to store user data and updates locally. When the user is offline, any updates to the profile are saved in the local cache. Once the connectivity is restored, the cached updates are synchronized with the server.
 - **Behavior:** When the user updates their profile offline, the app saves the changes locally and informs the user that the data will be synchronized once the connection is available. Upon reconnection, the app automatically syncs the cached data with the server.
 
-### Data Synchronization on Reconnection:
+### Data Synchronization on Reconnection
 
 - **Scenario:** The user was offline and made several updates to their profile. The app needs to synchronize these updates once the connection is restored.
 - **Strategy:** Implement a mechanism to detect reconnection and trigger the synchronization of cached data with the server. Use a background service or a periodic check to ensure that the data is synchronized as soon as the connection is available.
 - **Behavior:** When the app detects that the connection is restored, it automatically synchronizes the cached profile updates with the server. The user is notified that their data has been successfully synchronized.
 
-### User Authentication and Session Management:
+### User Authentication and Session Management
 
 - **Scenario:** The user is offline and tries to log in or access restricted features.
 - **Strategy:** Implement offline authentication using cached credentials. Allow the user to access certain features based on the last known authentication state. Once the connection is restored, validate the session with the server.
