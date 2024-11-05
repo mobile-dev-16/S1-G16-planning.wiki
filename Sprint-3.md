@@ -76,23 +76,31 @@ The eventual connectivity solution is implemented and the widgets in the applica
 
 # Implemented Local Storage Strategies
 
-### How it works
+## How it works
 
 The application uses local storage strategies to persistently save data on the user's device, allowing it to access this information even after being closed and reopened. `SharedPreferences` is a Flutter library that provides a simple way to store key-value pairs of primitive data types (such as strings, integers, and booleans) in persistent storage. `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
 
-### Implementation
+## Implementation
+
+### Snipppet 1
 
 ![image](https://github.com/user-attachments/assets/436a16bb-36e8-4585-aa15-cec6206522ad)
 
 The _getUserId function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through FirebaseAuth.instance.currentUser. If a user is logged in, it returns their unique identifier (uid). If no user is logged in, it simply returns null. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.
 
+### Snipppet 2
+
 ![image](https://github.com/user-attachments/assets/5c0e5589-05cd-4579-a651-97f6ac6c4546)
 
 This code attempts to fetch the userId stored in SharedPreferences, which is a local storage tool on mobile devices. If the userId is available, it logs the value and checks if it’s not empty before returning it. If an error occurs during retrieval, the code catches and logs the error, returning null to indicate that the user ID could not be obtained. This error-handling process is essential for ensuring the app’s stability and reliability.
 
+### Snipppet 3
+
 ![image](https://github.com/user-attachments/assets/1c91104b-42d0-40b9-bec2-899655eb1de2)
 
 local data source is implemented that uses SharedPreferences to store and retrieve user data in JSON format. The getCachedUser function tries to retrieve the user data from SharedPreferences in JSON format, converting it to a UserModel object if found. The cacheUser function saves the user data in JSON format to SharedPreferences for quick access in the future. This implementation is useful for keeping user data accessible even when the device has no internet connection.
+
+### Snipppet 4
 
 ![image](https://github.com/user-attachments/assets/cb3ed299-cf96-487f-931e-b7493647edb6)
 
