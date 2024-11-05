@@ -108,6 +108,23 @@ part of the SplashBloc class, which executes when the app starts. The _onAppStar
 
 
 # Implemented Multi-Threading Strategies
+
+Our application implements multi-threading strategies primarily through the use of asynchronous programming with `async` and `await` keywords in Dart. This allows the application to perform non-blocking operations, such as network requests and database queries, without freezing the user interface. Here are some examples:
+
+1. **Fetching Data from Remote Sources**:
+   - In `FoodBusinessRemoteDataSourceImpl` (e.g., `fetchNearbySurplusFoodBusinesses` method), asynchronous operations are used to query Firestore and fetch data without blocking the main thread.
+
+2. **Saving and Retrieving Data Locally**:
+   - In `UserLocalDataSourceImpl` (e.g., `getCachedUser`, `cacheUser` methods), asynchronous operations are used to interact with `SharedPreferences` to save and retrieve data.
+
+3. **Network Connectivity Checks**:
+   - In `NetworkInfoImpl` (e.g., `isConnected` method), asynchronous operations are used to check the network connectivity status.
+
+4. **User Authentication**:
+   - In `UserRemoteDataSourceImpl` (e.g., `signInWithEmailAndPassword`, `signUpWithEmailAndPassword` methods), asynchronous operations are used to interact with Firebase Authentication.
+
+These strategies ensure that the application remains responsive by offloading time-consuming tasks to separate threads, allowing the main thread to handle user interactions smoothly.
+
 # Implemented Caching Strategies
 # Ethics Component
 
