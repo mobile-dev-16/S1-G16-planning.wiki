@@ -151,6 +151,15 @@ These strategies ensure that the application remains responsive by offloading ti
 
 The `UserLocalDataSource` class is responsible for caching user data locally using `SharedPreferences.` It provides methods to store, retrieve, and clear user information and user IDs. The `getCachedUser` method retrieves a JSON string stored under the `StorageKeys.user` key, decodes it, and converts it into a `UserModel` object. If the string is not found, it returns null. The `cacheUser` method takes a `UserModel` object, converts it to a JSON string, and stores it in `SharedPreferences` under the `StorageKeys.user` key. Similarly, `getCachedUserId` and `cacheUserId` methods handle the storage and retrieval of the user ID. The `clearUserCache` and `clearUserId` methods remove the stored user data and user ID, respectively. These operations are asynchronous, allowing them to be performed in the background without blocking the main thread, ensuring a responsive user interface. This caching strategy ensures that user data is persistently available across app sessions and can be accessed quickly without requiring a network call.
 
+![image](https://github.com/user-attachments/assets/c06a70f1-1ced-4e73-9ade-20c1e5594eab)
+
+This function is used to check and save the cached profile data when the Internet connection is re-established. First, it retrieves the cached profile data from SharedPreferences under the cachedProfile key. If there is cached data, it converts it to a UserProfile object and calls the updateUserProfileUseCase use case to update the profile on the server. Then, it removes the cached data from SharedPreferences. If the update is successful, it emits a ProfileLoaded state with the updated profile. If not, it emits a ProfileError state with an error message.
+
+![image](https://github.com/user-attachments/assets/955b1513-3839-4e60-b377-8d1d819e96ba)
+
+This function handles the LoadProfileEvent event, which is fired when the user's profile is loaded. First, the function emits a ProfileLoading status to indicate that loading is in progress. Then, it attempts to get the user's ID. If the user's ID cannot be obtained, it emits a ProfileError status with an error message.
+If the user's ID is obtained, the function calls the fetchUserProfileUseCase use case to retrieve the user's profile from the server. If it is retrieved successfully, it emits a ProfileLoaded status with the user's profile. If not, it emits a ProfileError status with an error message.
+
 # Ethics Component
 
 Detail: 
