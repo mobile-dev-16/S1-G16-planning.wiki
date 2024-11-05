@@ -34,7 +34,11 @@
 
 # Eventual Connectivity Solutions and Scenarios 
 
-Our Connectivity Solutions prioritize keeping users informed about their connection status at all times. This approach prevents anti-patterns by ensuring users are consistently aware of their connectivity state. The app implements eventual connectivity solutions using the InternetConnectionBloc and NetworkInfo classes, and more.
+Our connectivity solution is designed to keep users constantly aware of their internet status, minimizing confusion and enhancing user experience by avoiding common anti-patterns. The solution relies on two main components:` InternetConnectionBloc` and `NetworkInfo`.
+
+The `InternetConnectionBloc` listens for changes in network connectivity using the `connectivity_plus` library. When there’s a change, it emits specific events: `ConnectedEvent` when internet is available and `DisconnectedEvent` when it’s lost. These events trigger state updates in the bloc (`ConnectedInternet` or `DisconnectedInternet`), which are then communicated to the user via toast notifications, keeping them informed in real-time.
+
+Meanwhile, the `NetworkInfo` class constantly checks the device's connectivity status and collaborates with the `InternetConnectionBloc` to ensure a responsive connection update mechanism. This setup allows widgets within the app to react dynamically to connectivity changes, ensuring users are consistently informed and can make decisions accordingly. For example, in the UI, a `SnackBar` or toast message notifies users whenever there is a change in connection, as illustrated in the example screenshots. This proactive approach to connectivity management helps maintain user trust and smooth app operation.
 
 ### `InternetConnectionBloc`
 
