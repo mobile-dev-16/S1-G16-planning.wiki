@@ -80,26 +80,71 @@ The application uses local storage strategies to persistently save data on the u
 
 `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
 
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: #333;
+    color: #fff;
+  }
+
+  .image-cell img {
+    width: 800px; /* Larger image width */
+  }
+
+  .description-cell {
+    max-width: 250px; /* Restrict the width of the description */
+    font-size: 14px;
+    line-height: 1.4;
+  }
+</style>
+
 <table>
   <tr>
     <th>Image</th>
     <th>Description</th>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" width="1000" /></td>
-    <td style="font-size:12px; max-width:200px;">The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it returns null. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.</td>
+    <td class="image-cell">
+      <img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" alt="Code Image 1">
+    </td>
+    <td class="description-cell">
+      The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it returns null.
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" width="1000" /></td>
-    <td style="font-size:12px; max-width:200px;">Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.</td>
+    <td class="image-cell">
+      <img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" alt="Code Image 2">
+    </td>
+    <td class="description-cell">
+      Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9" width="1000" /></td>
-    <td style="font-size:12px; max-width:200px;">Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.</td>
+    <td class="image-cell">
+      <img src="https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9" alt="Code Image 3">
+    </td>
+    <td class="description-cell">
+      Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.
+    </td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6" width="1000" /></td>
-    <td style="font-size:12px; max-width:200px;">Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.</td>
+    <td class="image-cell">
+      <img src="https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6" alt="Code Image 4">
+    </td>
+    <td class="description-cell">
+      Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.
+    </td>
   </tr>
 </table>
 
