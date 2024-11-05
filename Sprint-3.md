@@ -87,19 +87,19 @@ The application uses local storage strategies to persistently save data on the u
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" width="1000" /></td>
-    <td style="font-size:13px; max-width:300px;">The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it returns null. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.</td>
+    <td style="font-size:12px; max-width:200px;">The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it returns null. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" width="1000" /></td>
-    <td style="font-size:13px; max-width:300px;">Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.</td>
+    <td style="font-size:12px; max-width:200px;">Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9" width="1000" /></td>
-    <td style="font-size:13px; max-width:300px;">Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.</td>
+    <td style="font-size:12px; max-width:200px;">Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6" width="1000" /></td>
-    <td style="font-size:13px; max-width:300px;">Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.</td>
+    <td style="font-size:12px; max-width:200px;">Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.</td>
   </tr>
 </table>
 
