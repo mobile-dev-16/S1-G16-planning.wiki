@@ -34,17 +34,15 @@
 
 # Eventual Connectivity Solutions and Scenarios 
 
-Our Connectivity Solutions prioritize keeping users informed about their connection status at all times. This approach prevents anti-patterns by ensuring users are consistently aware of their connectivity state.
+Our Connectivity Solutions prioritize keeping users informed about their connection status at all times. This approach prevents anti-patterns by ensuring users are consistently aware of their connectivity state. The app implements eventual connectivity solutions using the InternetConnectionBloc and NetworkInfo classes, and more.
 
-The app implements eventual connectivity solutions using the InternetConnectionBloc and NetworkInfo classes, and more.
-
-`InternetConnectionBloc`
+### `InternetConnectionBloc`
 
 The InternetConnectionBloc listens for connectivity changes and emits corresponding events
 
 ![image](https://github.com/user-attachments/assets/721384e8-8b3c-4d3e-8233-d941aa78f772)
 
-`NetworkInfo`
+### `NetworkInfo`
 
 The NetworkInfo class checks the connectivity status and emits events to the InternetConnectionBloc.
 
