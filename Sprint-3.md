@@ -16,6 +16,8 @@
 - User information in cache
 - Flutter toast to manage Eventual Connectivity
 - Complete cart items management. 
+- calculate total order and delete it completely
+- List of available restaurants
 
 
 
