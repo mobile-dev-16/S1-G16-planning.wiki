@@ -11,10 +11,10 @@
 **Sprint 3**
 - Profile information registration.
 - Modifiable diet and food type for better user experience
-- "For you" now uses user favorite cuisineType
-- log out option
+- "For you" uses user favorite cuisineType
+- Log out option
 - User information in cache
-- Flutter toast to manage Eventual Connectivity Screens
+- Flutter toast to manage Eventual Connectivity
 - 
 
 
