@@ -180,4 +180,4 @@ If the user's ID is obtained, the function calls the fetchUserProfileUseCase use
 
 # Ethics Component
 
-LINK:
+LINK: https://youtu.be/DALXkn0MGZA
