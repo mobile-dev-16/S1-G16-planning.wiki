@@ -109,8 +109,6 @@ part of the SplashBloc class, which executes when the app starts. The _onAppStar
 
 # Implemented Multi-Threading Strategies
 
-## How It Works
-
 Our application implements multi-threading strategies primarily through the use of asynchronous programming with `async` and `await` keywords in Dart. This allows the application to perform non-blocking operations, such as network requests and database queries, without freezing the user interface. Here are some examples:
 
 1. **Fetching Data from Remote Sources**:
@@ -119,23 +117,31 @@ Our application implements multi-threading strategies primarily through the use 
 
    - In `FoodBusinessRemoteDataSourceImpl` (e.g., `fetchNearbySurplusFoodBusinesses` method), asynchronous operations are used to query Firestore and fetch data without blocking the main thread.
 
+In the `fetchNearbySurplusFoodBusinesses` method of the `FoodBusinessRemoteDataSourceImpl` class, asynchronous programming is used to query Firestore without blocking the main thread. First, a query is built on the foodBusiness collection in Firestore, applying filters based on cuisine type and category if they are present. Then, a `QuerySnapshot` of the matching documents is obtained. For each document, another query is made to the offers subcollection to get available and valid offers. If there are available offers, the distance between the user's location and the food business is calculated. If the distance is within the specified range, the business is added to the result list. All of this is done asynchronously to avoid blocking the user interface.
+
 2. **Saving and Retrieving Data Locally**:
 
 ![image](https://github.com/user-attachments/assets/273e8e32-69a2-4fd2-bfb9-1fd4e02a07bc)
 
    - In `UserLocalDataSourceImpl` (e.g., `getCachedUser`, `cacheUser` methods), asynchronous operations are used to interact with `SharedPreferences` to save and retrieve data.
 
+In the `UserLocalDataSourceImpl` class, the `getCachedUser` and `cacheUser` methods use `SharedPreferences` to persistently store and retrieve user data. The `getCachedUser` method retrieves a JSON string stored under the `StorageKeys.user` key, decodes it, and converts it into a `UserModel` object. If the string is not found, it returns null. The cacheUser method takes a UserModel object, converts it to a JSON string, and stores it in `SharedPreferences` under the `StorageKeys.user` key. Both methods are asynchronous, allowing these read and write operations to be performed in the background without blocking the main thread.
+
 3. **Network Connectivity Checks**:
 
 ![image](https://github.com/user-attachments/assets/2e0a3d27-8a76-41c0-8c26-4180e6c4b7f5)
 
-   - In `NetworkInfoImpl` (e.g., `isConnected` method), asynchronous operations are used to check the network connectivity status.
+   - In `NetworkInfo` (e.g., `isConnected` method), asynchronous operations are used to check the network connectivity status.
+
+In the `NetworkInfo` class, the isConnected method checks the network connectivity status asynchronously. It uses the `connectivity_plus` library to get a list of connectivity results. If there are results and none of them is ConnectivityResult.none, the device is considered to be connected to the Internet. Depending on the connection status, a corresponding event (`ConnectedEvent` or `DisconnectedEvent`) is emitted to the `InternetConnectionBloc`. This approach allows the application to handle network connectivity changes without blocking the main thread.
 
 4. **User Authentication**:
 
 ![image](https://github.com/user-attachments/assets/9b41ce05-2bd0-44b1-885d-77b29eb5bd84)
 
    - In `UserRemoteDataSourceImpl` (e.g., `signInWithEmailAndPassword`, `signUpWithEmailAndPassword` methods), asynchronous operations are used to interact with Firebase Authentication.
+
+In the `UserRemoteDataSourceImpl` class, the `signInWithEmailAndPassword` method uses Firebase Authentication to authenticate a user with their email and password. This method is asynchronous and uses await to wait for Firebase to complete the sign-in operation. If the authentication is successful and a valid `UserCredential` is obtained, it is converted into a `UserModel` object and returned. If the authentication fails, an `AuthException` with an error message is thrown. This approach allows the sign-in operation to be performed in the background, keeping the user interface responsive.
 
 These strategies ensure that the application remains responsive by offloading time-consuming tasks to separate threads, allowing the main thread to handle user interactions smoothly.
 
