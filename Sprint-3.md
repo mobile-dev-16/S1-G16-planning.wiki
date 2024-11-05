@@ -87,7 +87,7 @@ The application uses local storage strategies to persistently save data on the u
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" width="1500" /></td>
-    <td>Retrieves the `userId` from `FirebaseAuth`. Returns the current user ID if available; otherwise, returns null.</td>
+    <td>The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it simply returns `null`. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" width="1500" /></td>
