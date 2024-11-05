@@ -60,10 +60,6 @@ The NetworkInfo class checks the connectivity status and emits events to the Int
 
 - **UI Reaction:** Widgets that listen to the InternetConnectionBloc can react to these state changes. In the example above, the InternetStatusWidget shows a SnackBar when the internet connection state changes.
 
-![image](https://github.com/user-attachments/assets/ccb88e15-09ed-4ff5-9665-4ec329f80977)
-![image](https://github.com/user-attachments/assets/17beca7d-f5ff-4974-b1be-e40bad9d207c)
-
-
 ### Visualization in the Application
 
 When the application detects a change in internet connectivity, a SnackBar is displayed at the bottom of the screen:
@@ -73,6 +69,10 @@ When the application detects a change in internet connectivity, a SnackBar is di
 This provides immediate visual feedback to the user about the internet connection status.
 
 The eventual connectivity solution is implemented and the widgets in the application can listen to these changes and react accordingly, providing a smooth and responsive user experience.
+
+![image](https://github.com/user-attachments/assets/ccb88e15-09ed-4ff5-9665-4ec329f80977)
+![image](https://github.com/user-attachments/assets/17beca7d-f5ff-4974-b1be-e40bad9d207c)
+
 
 # Implemented Local Storage Strategies
 # Implemented Multi-Threading Strategies
