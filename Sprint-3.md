@@ -1,4 +1,17 @@
 # Implemented Business Questions
+
+**Sprint-2**
+
+What is the average loading time of the app from launch to the main page? (Type 1) ( Raul )
+Is there a surplus of your favorite cuisine available today near your location? (Type 2) ( Abel )
+Is the user currently located far from their saved address? (Type 2) ( Raul )
+
+**Sprint-3**
+
+How does the app's performance (loading times, crash rates) correlate with user retention rates? (Type 5) ( Raul )
+Are there any new partner businesses offering surplus deals near the user's saved address today? (Type 2) ( Mario )
+
+
 # List of implemented Functionalities
 
 **Sprint 2**
@@ -18,8 +31,6 @@
 - Complete cart items management. 
 - calculate total order and delete it completely
 - List of available restaurants
-
-
 
 # Eventual Connectivity Solutions and Scenarios 
 # Implemented Local Storage Strategies
