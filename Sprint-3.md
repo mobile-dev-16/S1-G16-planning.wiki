@@ -80,12 +80,29 @@ The application uses local storage strategies to persistently save data on the u
 
 `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
 
-| Image                                       | Description |
-|---------------------------------------------|-------------|
-| ![Image 1](https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b) | Retrieves the `userId` from `FirebaseAuth`. Returns the current user ID if available; otherwise, returns null. |
-| ![Image 2](https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b) | Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval. |
-| ![Image 3](https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9) | Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format. |
-| ![Image 4](https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6) | Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status. |
+<table>
+  <tr>
+    <th>Image</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" width="500" /></td>
+    <td>Retrieves the `userId` from `FirebaseAuth`. Returns the current user ID if available; otherwise, returns null.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" width="500" /></td>
+    <td>Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9" width="500" /></td>
+    <td>Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6" width="500" /></td>
+    <td>Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.</td>
+  </tr>
+</table>
+
 
 
 # Implemented Multi-Threading Strategies
