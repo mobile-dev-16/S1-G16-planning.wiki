@@ -80,75 +80,21 @@ The application uses local storage strategies to persistently save data on the u
 
 `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
 
-<style>
-  table {
-    width: 100%;
-    border-collapse: collapse;
-  }
-  
-  th, td {
-    border: 1px solid #333;
-    padding: 10px;
-    text-align: left;
-    vertical-align: top;
-  }
+![image](https://github.com/user-attachments/assets/436a16bb-36e8-4585-aa15-cec6206522ad)
 
-  th {
-    background-color: #333;
-    color: #fff;
-  }
+The _getUserId function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through FirebaseAuth.instance.currentUser. If a user is logged in, it returns their unique identifier (uid). If no user is logged in, it simply returns null. This function is useful for identifying the user in order to personalize the app experience, retrieve user-specific data, or manage user-specific storage operations, ensuring that actions within the app are tied to the correct user.
 
-  .image-cell img {
-    width: 800px; /* Larger image width */
-  }
+![image](https://github.com/user-attachments/assets/5c0e5589-05cd-4579-a651-97f6ac6c4546)
 
-  .description-cell {
-    max-width: 250px; /* Restrict the width of the description */
-    font-size: 14px;
-    line-height: 1.4;
-  }
-</style>
+This code attempts to fetch the userId stored in SharedPreferences, which is a local storage tool on mobile devices. If the userId is available, it logs the value and checks if it’s not empty before returning it. If an error occurs during retrieval, the code catches and logs the error, returning null to indicate that the user ID could not be obtained. This error-handling process is essential for ensuring the app’s stability and reliability.
 
-<table>
-  <tr>
-    <th>Image</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td class="image-cell">
-      <img src="https://github.com/user-attachments/assets/c09003d1-cb5f-4ff6-9d05-9c59505a293b" alt="Code Image 1">
-    </td>
-    <td class="description-cell">
-      The `_getUserId` function retrieves the unique ID of the currently authenticated user from Firebase Authentication. It first accesses the current user through `FirebaseAuth.instance.currentUser`. If a user is logged in, it returns their unique identifier (`uid`). If no user is logged in, it returns null.
-    </td>
-  </tr>
-  <tr>
-    <td class="image-cell">
-      <img src="https://github.com/user-attachments/assets/ef8a2d50-186a-40a7-92e1-a4ea7085427b" alt="Code Image 2">
-    </td>
-    <td class="description-cell">
-      Fetches the `userId` from `SharedPreferences` with error handling. Logs the `userId` or any errors encountered during retrieval.
-    </td>
-  </tr>
-  <tr>
-    <td class="image-cell">
-      <img src="https://github.com/user-attachments/assets/500b9c86-dbd3-4690-8f36-83ac9e6f90d9" alt="Code Image 3">
-    </td>
-    <td class="description-cell">
-      Implements a local data source that uses `SharedPreferences` to cache and retrieve user data in JSON format.
-    </td>
-  </tr>
-  <tr>
-    <td class="image-cell">
-      <img src="https://github.com/user-attachments/assets/19f755d6-ffbb-44b7-b464-3fd4850712c6" alt="Code Image 4">
-    </td>
-    <td class="description-cell">
-      Initializes `SplashBloc` to load the `userId` from `SharedPreferences` during app startup and emits states based on the authentication status.
-    </td>
-  </tr>
-</table>
+![image](https://github.com/user-attachments/assets/1c91104b-42d0-40b9-bec2-899655eb1de2)
 
+local data source is implemented that uses SharedPreferences to store and retrieve user data in JSON format. The getCachedUser function tries to retrieve the user data from SharedPreferences in JSON format, converting it to a UserModel object if found. The cacheUser function saves the user data in JSON format to SharedPreferences for quick access in the future. This implementation is useful for keeping user data accessible even when the device has no internet connection.
 
+![image](https://github.com/user-attachments/assets/cb3ed299-cf96-487f-931e-b7493647edb6)
+
+part of the SplashBloc class, which executes when the app starts. The _onAppStarted function tries to retrieve the userId from SharedPreferences, using this data to check the user’s authentication status on app startup. Based on the retrieved userId, the SplashBloc emits states indicating whether the user is authenticated. This helps decide which screen to display to the user, facilitating initial navigation and the login experience within the app.
 
 
 # Implemented Multi-Threading Strategies
