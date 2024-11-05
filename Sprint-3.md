@@ -146,6 +146,11 @@ In the `UserRemoteDataSourceImpl` class, the `signInWithEmailAndPassword` method
 These strategies ensure that the application remains responsive by offloading time-consuming tasks to separate threads, allowing the main thread to handle user interactions smoothly.
 
 # Implemented Caching Strategies
+
+![image](https://github.com/user-attachments/assets/51167e87-c029-4a8e-879c-58fb9983afc9)
+
+The `UserLocalDataSource` class is responsible for caching user data locally using `SharedPreferences.` It provides methods to store, retrieve, and clear user information and user IDs. The `getCachedUser` method retrieves a JSON string stored under the `StorageKeys.user` key, decodes it, and converts it into a `UserModel` object. If the string is not found, it returns null. The `cacheUser` method takes a `UserModel` object, converts it to a JSON string, and stores it in `SharedPreferences` under the `StorageKeys.user` key. Similarly, `getCachedUserId` and `cacheUserId` methods handle the storage and retrieval of the user ID. The `clearUserCache` and `clearUserId` methods remove the stored user data and user ID, respectively. These operations are asynchronous, allowing them to be performed in the background without blocking the main thread, ensuring a responsive user interface. This caching strategy ensures that user data is persistently available across app sessions and can be accessed quickly without requiring a network call.
+
 # Ethics Component
 
 Detail: 
