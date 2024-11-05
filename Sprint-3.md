@@ -76,7 +76,7 @@ The eventual connectivity solution is implemented and the widgets in the applica
 
 # Implemented Local Storage Strategies
 
-## How it works
+## How It Works
 
 The application uses local storage strategies to persistently save data on the user's device, allowing it to access this information even after being closed and reopened. `SharedPreferences` is a Flutter library that provides a simple way to store key-value pairs of primitive data types (such as strings, integers, and booleans) in persistent storage. `SharedPreferences` works by saving the data in an XML file in the device's internal storage. When a value is saved, it is associated with a unique key, making it easy to retrieve later. For example, to save a user ID, the application uses `setString('userId', userId)`, and to retrieve it, it uses `getString('userId')`. This technique is useful for storing user settings, session data, and other information that needs to be persistent across application sessions.
 
@@ -109,18 +109,32 @@ part of the SplashBloc class, which executes when the app starts. The _onAppStar
 
 # Implemented Multi-Threading Strategies
 
+## How It Works
+
 Our application implements multi-threading strategies primarily through the use of asynchronous programming with `async` and `await` keywords in Dart. This allows the application to perform non-blocking operations, such as network requests and database queries, without freezing the user interface. Here are some examples:
 
 1. **Fetching Data from Remote Sources**:
+
+![image](https://github.com/user-attachments/assets/4ab43dbe-a832-480c-b5fd-b58f861a9c76)
+
    - In `FoodBusinessRemoteDataSourceImpl` (e.g., `fetchNearbySurplusFoodBusinesses` method), asynchronous operations are used to query Firestore and fetch data without blocking the main thread.
 
 2. **Saving and Retrieving Data Locally**:
+
+![image](https://github.com/user-attachments/assets/273e8e32-69a2-4fd2-bfb9-1fd4e02a07bc)
+
    - In `UserLocalDataSourceImpl` (e.g., `getCachedUser`, `cacheUser` methods), asynchronous operations are used to interact with `SharedPreferences` to save and retrieve data.
 
 3. **Network Connectivity Checks**:
+
+![image](https://github.com/user-attachments/assets/2e0a3d27-8a76-41c0-8c26-4180e6c4b7f5)
+
    - In `NetworkInfoImpl` (e.g., `isConnected` method), asynchronous operations are used to check the network connectivity status.
 
 4. **User Authentication**:
+
+![image](https://github.com/user-attachments/assets/9b41ce05-2bd0-44b1-885d-77b29eb5bd84)
+
    - In `UserRemoteDataSourceImpl` (e.g., `signInWithEmailAndPassword`, `signUpWithEmailAndPassword` methods), asynchronous operations are used to interact with Firebase Authentication.
 
 These strategies ensure that the application remains responsive by offloading time-consuming tasks to separate threads, allowing the main thread to handle user interactions smoothly.
