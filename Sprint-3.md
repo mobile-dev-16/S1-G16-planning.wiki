@@ -15,7 +15,7 @@
 - Log out option
 - User information in cache
 - Flutter toast to manage Eventual Connectivity
-- 
+- Complete cart items management. 
 
 
 
