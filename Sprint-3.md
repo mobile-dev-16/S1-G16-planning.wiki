@@ -1,14 +1,14 @@
 # Implemented Business Questions
 # List of implemented Functionalities
 
-** Sprint 2 **
+**Sprint 2**
 - User Authentication (Google and Email Sign-In, Sign-Up).
 - Address Management with GPS and Google Maps API.
 - Calculate loading time of the app from launch to the main page and loading with splash.
 - Add and delete cart items.
 - Scrollable order items.
 
-** Sprint 3 **
+**Sprint 3**
 - Profile information registration.
 - Modifiable diet and food type for better user experience
 - "For you" now uses user favorite cuisineType
