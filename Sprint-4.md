@@ -106,3 +106,5 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 - How does the app's performance (loading times, crash rates) correlate with user retention rates? (Type 5) ( Raul )
 - Are there any new partner businesses offering surplus deals near the user's saved address today? (Type 2) ( Mario )
 - Are there new surplus food deals available that match the user’s dietary preferences today? (Type 2) ( Abel )
+
+**Sprint 4**
