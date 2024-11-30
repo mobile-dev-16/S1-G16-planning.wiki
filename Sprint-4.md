@@ -24,53 +24,48 @@ Ensures secure access and a seamless onboarding experience, allowing businesses 
 
 * **Address Management with GPS and Google Maps API:**
 
-Simplifies finding nearby surplus food deals, directly enhancing convenience for users. For businesses, it increases the likelihood of local consumers discovering their offers.
+Contribution: Enhances convenience by allowing users to set and manage their location efficiently. This helps them find surplus food deals nearby, directly supporting the promise of accessibility and personalized options.
 
-* **Customizable Notifications:**
+* **Calculate Loading Time of the App:**
 
-Keeps users informed about deals that match their preferences or location, ensuring they don’t miss opportunities. Boosts consumer satisfaction and drives repeat app usage, aligning with the consumer-focused value proposition.
+Contribution: Ensures a smooth and efficient user experience by minimizing waiting time. This supports user retention and satisfaction, critical to maintaining engagement and trust in the app.
 
-* **Search and Filters (Cuisine, Distance, Dietary Preferences):**
+* **Add and Delete Cart Items:**
 
-Provides users with tailored search results, making it easier to find relevant surplus deals. This feature reinforces the app’s promise of convenience and personalization.
+Contribution: Simplifies the process of managing orders, making it easier for users to reserve surplus food. This aligns with the app's goal of convenience and user-friendliness.
 
-* **Listing Surplus Items (For Businesses):**
+* **Scrollable Order Items:**
 
-Empowers businesses to quickly and easily list surplus food, turning potential waste into revenue. Supports the sustainability and economic benefits outlined in the value proposition.
+Contribution: Enhances navigation by allowing users to browse through their orders seamlessly. This improves the overall user experience and encourages repeat usage.
 
-* **"For You" Section (Based on Favorite Cuisine):**
+* **Profile Information Registration:**
 
-Delivers a personalized browsing experience by showcasing deals that align with user preferences, enhancing engagement and satisfaction.
+Contribution: Allows users to create a personalized experience by registering their information. This customization fosters a sense of ownership and relevance, increasing user satisfaction.
 
-* **Eventual Connectivity Solutions (Offline Functionality):**
+* **Modifiable Diet and Food Type for Better User Experience:**
 
-Ensures users can browse and manage data even without a stable internet connection, providing a consistent experience and maintaining trust in the app's reliability.
+Contribution: Tailors the app experience to individual dietary preferences, ensuring users can easily find food options that match their needs, reinforcing the app's value of personalization.
 
-* **Complete Cart Management:**
+* **"For You" Section Using Favorite Cuisine Type:**
 
-Allows users to add, delete, and review items seamlessly, simplifying the purchasing process and ensuring a user-friendly experience. Encourages consumer engagement and repeat usage.
-
-* **Profile Information Registration and Modification:**
-
-Enables users to customize their profiles, dietary preferences, and favorite cuisines, enhancing personalization and reinforcing the consumer value proposition of convenience and relevance.
+Contribution: Offers a curated list of deals based on user preferences, making the experience more engaging and relevant. This highlights the app's promise of personalized and convenient solutions.
 
 * **Log Out Option:**
 
-Provides users with control over their account security, ensuring a trustworthy platform for both businesses and consumers.
-Splash and Loading Times Optimization:
+Contribution: Provides users with control over their accounts, ensuring a secure and trustworthy platform, which is vital for maintaining long-term user engagement.
 
-Improves the user experience by reducing wait times, aligning with the app’s promise of efficiency and convenience, which are key to retention and satisfaction.
+* **User Information in Cache:**
 
-* **Notifications for New Partner Businesses:**
+Contribution: Supports offline functionality by allowing users to access their information even without internet connectivity. This ensures a consistent experience, reinforcing reliability and trust.
 
-Alerts users to new business deals near them, benefiting both consumers (more options) and businesses (increased visibility), directly contributing to the app’s dual value proposition.
-Caching User Data:
+* **Flutter Toast to Manage Eventual Connectivity:**
 
-Enhances user experience by providing access to critical information offline, reinforcing the app’s reliability and ensuring a seamless transition between online and offline modes.
+Contribution: Keeps users informed about their internet connection status in real-time, helping them make informed decisions and improving the overall user experience.
 
-* **Restaurant Listings:**
+* **Complete Cart Items Management:**
 
-Helps users discover nearby food options, driving engagement and supporting the app's promise of affordability and convenience for consumers, while increasing visibility for businesses.
-Dietary Preferences Customization:
+Contribution: Allows users to calculate the total cost, add, delete, or clear items from their cart, simplifying the reservation process. This ensures ease of use and encourages order completion.
 
-Allows users to filter and find food options that align with their dietary needs, increasing satisfaction and ensuring inclusivity for diverse consumer groups.
+* **List of Available Restaurants:**
+
+Contribution: Increases user engagement by providing a comprehensive list of nearby restaurants offering surplus deals. This supports the app's mission to connect users with local businesses and reduce food waste.
