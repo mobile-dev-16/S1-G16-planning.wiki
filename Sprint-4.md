@@ -92,7 +92,8 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 **Sprint 4**
 
-- Support forms
+- Help and support form
+- Restaurant review and ca
 
 
 # Implemented Business Questions
