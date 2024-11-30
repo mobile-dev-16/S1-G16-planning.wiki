@@ -69,3 +69,23 @@ Allows users to calculate the total cost, add, delete, or clear items from their
 * **List of Available Restaurants:**
 
 Increases user engagement by providing a comprehensive list of nearby restaurants offering surplus deals. This supports the app's mission to connect users with local businesses and reduce food waste. Displays nearby restaurants offering surplus food, increasing the visibility of partner businesses and helping users discover new options. This list serves as a centralized hub for surplus food deals, reinforcing the app’s value proposition of connecting users with local businesses to reduce waste. The feature supports both user engagement and business reach, making it easier for users to find and support eco-friendly establishments.
+
+# List of implemented Functionalities
+
+**Sprint 2**
+- User Authentication (Google and Email Sign-In, Sign-Up).
+- Address Management with GPS and Google Maps API.
+- Calculate loading time of the app from launch to the main page and loading with splash.
+- Add and delete cart items.
+- Scrollable order items.
+
+**Sprint 3**
+- Profile information registration.
+- Modifiable diet and food type for better user experience
+- "For you" uses user favorite cuisineType
+- Log out option
+- User information in cache
+- Flutter toast to manage Eventual Connectivity
+- Complete cart items management. 
+- calculate total order and delete it completely
+- List of available restaurants
