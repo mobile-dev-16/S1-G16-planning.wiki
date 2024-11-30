@@ -10,3 +10,10 @@ List all the functionalities and design details that you implemented for this sp
 4. Specify what is your local storage strategy(ies).
 5. Specify what is your multi-threading strategy(ies).
 6. Specify what is your caching strategy(ies)
+
+
+***
+
+Value proposition:
+
+Our app connects consumers and local businesses to reduce food waste by selling surplus food at affordable prices. For businesses, it provides a platform to turn losses into revenue, enhance their sustainable image, and reach a broader audience. For consumers, it offers access to high-quality meals at lower costs, with personalized offers based on preferences and location, even when offline. From a societal perspective, it contributes to sustainability by reducing carbon emissions and promoting responsible consumption. Supported by key features like personalized notifications, advanced filters, and performance analytics, our solution creates economic and environmental value while fostering user trust and engagement, generating revenue through subscription models, transaction fees, and advertising.
