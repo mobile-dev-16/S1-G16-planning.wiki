@@ -20,7 +20,7 @@ Our app connects consumers and local businesses to reduce food waste by selling 
 
 * **User Authentication (Google and Email Sign-In/Sign-Up):**
 
-Ensures secure access and a seamless onboarding experience, allowing businesses and users to interact confidently with the platform. Builds trust, which is critical for fostering user engagement and retention.
+The User Authentication feature ensures that the app is inclusive, secure, and easy to use, aligning with the value proposition of providing a personalized, trusted, and seamless experience. It also supports core functionalities and revenue models by enabling secure user access and engagement.
 
 * **Address Management with GPS and Google Maps API:**
 
