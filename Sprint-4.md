@@ -190,6 +190,16 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 ![image](https://github.com/user-attachments/assets/395d5ed4-f150-4df6-90e2-8ca72b625a48)
 
+Here we demonstrates the use multithreading strategy using Dart’s asynchronous capabilities (async/await) to manage ticket submissions in a non-blocking and user-friendly manner. The _onSubmitTicket function is designed to handle the potentially lengthy process of uploading a ticket to Firestore, ensuring the app remains responsive even when the operation involves network delays or failures.
+
+The function starts by emitting a SupportLoading state, signaling to the UI that a ticket submission is in progress. This is particularly useful for updating the user interface, such as disabling buttons or showing a loading indicator.
+
+Next, the function attempts to submit the ticket to Firestore using an await call. This ensures that the Firestore operation is completed before moving to the next line of code, but without freezing the main thread. If the operation is successful, the function emits a SupportSuccess state, informing the application and the user that the ticket has been submitted successfully.
+
+If the Firestore operation fails (e.g., due to a lack of internet connectivity), the function enters the catch block. Here, it invokes the _cacheTicket method to store the ticket locally using a caching mechanism, such as SharedPreferences. This allows the ticket to be saved temporarily until the device regains connectivity. After caching the ticket, the function emits a SupportCached state, which includes a message to inform the user that their ticket has been saved and will be automatically submitted when the internet connection is restored.
+
+This strategy ensures that the user experience is seamless and robust. Even in offline scenarios, users are reassured that their actions are not lost. By leveraging asynchronous programming, the app handles time-consuming tasks efficiently, avoiding UI freezes or unresponsiveness. Additionally, the use of state management ensures clear communication between the business logic and the UI, enabling the app to provide feedback in real-time, whether the ticket submission succeeds or needs to be deferred.
+
 
 # Ethics Video (Click below)
 [https://youtu.be/biKU7HLSal0](https://youtu.be/biKU7HLSal0)
