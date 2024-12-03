@@ -114,5 +114,5 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 
 
-# Ethics Video (CLICK BELOW)
+# Ethics Video (Click below)
 [https://youtu.be/biKU7HLSal0](https://youtu.be/biKU7HLSal0)
