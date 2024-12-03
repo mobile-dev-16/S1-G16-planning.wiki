@@ -121,6 +121,30 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 - Which types of support tickets are most frequently generated in the application? (Type 3)
 - At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services? (Type 4)
 
+# Micro-optimization strategies
+
+## Overdrawing
+
+![image](https://github.com/user-attachments/assets/2c0a7bbd-0783-4f0e-92cb-c5fd9ee03d92)
+![image](https://github.com/user-attachments/assets/5f5b0559-31d7-4f29-93b9-b66d0b289ce9)
+![image](https://github.com/user-attachments/assets/5f4599e8-69b9-4b79-bc7b-d4ba4e6170aa)
+![image](https://github.com/user-attachments/assets/d93faf46-f65d-4219-b5d5-5807fa7e4a8f)
+![image](https://github.com/user-attachments/assets/f3d0338e-61ba-443e-803b-2eb2cc95c0d0)
+![image](https://github.com/user-attachments/assets/97045200-a42f-4971-baa8-b164e12ef0d5)
+![image](https://github.com/user-attachments/assets/bc8b3e92-75bb-4dd3-84ed-7bc62489be82)
+![image](https://github.com/user-attachments/assets/171b53a3-fca3-48af-99d4-e511971866b2)
+![image](https://github.com/user-attachments/assets/f7330dc5-7aaa-4ab8-bcc4-a915fcac635f)
+![image](https://github.com/user-attachments/assets/091079ba-90f4-4f3f-9ec3-db4c97b948f9)
+![image](https://github.com/user-attachments/assets/9399638d-5067-4ee7-85f4-0e27380d3f56)
+
+
+## UI
+
+## CPU 
+
+## Memory management
+
+
 
 # Eventual Connectivity Solutions
 
