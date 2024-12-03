@@ -116,8 +116,6 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 **Sprint 4**
 
-Type 3:
-
 - Which app features are used less than once per week by active users? (Type 3)
 - How frequently do users use the "Order Again"? (Type 3)
 - Which types of support tickets are most frequently generated in the application? (Type 3)
