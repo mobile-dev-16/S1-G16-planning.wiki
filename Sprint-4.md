@@ -116,6 +116,27 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 **Sprint 4**
 
+# Eventual Connectivity Solutions
+
+![image](https://github.com/user-attachments/assets/4bf33b66-1e87-4514-95a5-0b1054b3c55f)
+![image](https://github.com/user-attachments/assets/474cab34-d8c0-44a4-bb34-12bff97d6b3e)
+![image](https://github.com/user-attachments/assets/342391a3-bc33-47a6-a4b0-f923f77300d3)
+![image](https://github.com/user-attachments/assets/d3628127-3ce8-4daf-a134-b40cacb06686)
+
+
+# Caching Strategies
+
+![image](https://github.com/user-attachments/assets/630e305c-aab7-4c35-bb53-ec1dadfd50b6)
+
+# Local Storage Strategies
+
+![image](https://github.com/user-attachments/assets/ea8bed2a-a70e-47bf-9f79-b271d8a05aaa)
+![image](https://github.com/user-attachments/assets/1c72453c-2727-4367-a46d-d9913ecc0264)
+![image](https://github.com/user-attachments/assets/63832988-50b5-4b06-9248-c0b977640620)
+
+# Multi-Threading Strategies
+
+![image](https://github.com/user-attachments/assets/395d5ed4-f150-4df6-90e2-8ca72b625a48)
 
 
 # Ethics Video (Click below)
