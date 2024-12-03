@@ -121,6 +121,8 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 - Which types of support tickets are most frequently generated in the application? (Type 3)
 - At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services? (Type 4)
 
+# Micro-Optimization stragies
+
 ## Overdrawing
 
 ![image](https://github.com/user-attachments/assets/2c0a7bbd-0783-4f0e-92cb-c5fd9ee03d92)
