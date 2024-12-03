@@ -138,46 +138,46 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 ![image](https://github.com/user-attachments/assets/9399638d-5067-4ee7-85f4-0e27380d3f56)
 
 1. Background and Base Layers
-Issue: Our app uses a consistent purple background across all screens. However, if this background is defined redundantly in multiple Container widgets or overlays, it leads to unnecessary overdraw.
-Optimization:
+* Issue: Our app uses a consistent purple background across all screens. However, if this background is defined redundantly in multiple Container widgets or overlays, it leads to unnecessary overdraw.
+* Optimization:
 Use a single Scaffold with a global backgroundColor property to define the background for all screens instead of wrapping individual widgets with Container or Stack.
 Avoid stacking opaque elements over one another, especially if lower layers are fully covered and not visible to the user.
 
 2. Text Elements and Widgets
-Issue: Text widgets like labels (e.g., "Submit Ticket" and "Choose your address") are potentially being layered over semi-transparent containers. While this creates a design effect, it may also lead to overdraw if multiple parent widgets with background colors are involved.
-Optimization:
+* Issue: Text widgets like labels (e.g., "Submit Ticket" and "Choose your address") are potentially being layered over semi-transparent containers. While this creates a design effect, it may also lead to overdraw if multiple parent widgets with background colors are involved.
+* Optimization:
 Avoid wrapping text inside Container or Card widgets with background properties unless absolutely necessary.
 Instead of using semi-transparent backgrounds for labels, consider using a BoxDecoration with a color and opacity applied directly to the parent container. This eliminates the need for extra widgets.
 
 3. Interactive Elements (Buttons, Rating Sliders, and Dropdowns)
-Issue: Buttons and sliders often include shadows and borders, which can contribute to overdraw. In the "Rate this Restaurant" screen, the slider and text input fields may have unnecessary parent containers or overlapping elements.
-Optimization:
+* Issue: Buttons and sliders often include shadows and borders, which can contribute to overdraw. In the "Rate this Restaurant" screen, the slider and text input fields may have unnecessary parent containers or overlapping elements.
+* Optimization:
 Use Material widgets directly without additional wrapping containers if the design doesn’t require it.
 Turn off elevation for buttons and cards when shadows are not visually important.
 Ensure sliders are rendered directly on the base layer, avoiding unnecessary Padding or Card widgets.
 
 4. Images and Banners
-Issue: On the home screen, the promotional banner ("50% OFF") might be layered over multiple containers or backgrounds. Overdraw could also occur if the image itself is resized repeatedly or wrapped unnecessarily in widgets like Stack or ClipRRect.
-Optimization:
+* Issue: On the home screen, the promotional banner ("50% OFF") might be layered over multiple containers or backgrounds. Overdraw could also occur if the image itself is resized repeatedly or wrapped unnecessarily in widgets like Stack or ClipRRect.
+* Optimization:
 Place images in a single container with minimal nesting. Use BoxFit.cover or BoxFit.contain to scale the image efficiently instead of adding additional SizedBox or Padding layers.
 Avoid wrapping images in Card or Container unless it is visually essential.
 
 5. Address Selection Map
-Issue: The map widget in the "Choose your address" screen can cause significant overdraw because maps are inherently rendered as multiple layers (e.g., base tiles, markers, overlays).
-Optimization:
+* Issue: The map widget in the "Choose your address" screen can cause significant overdraw because maps are inherently rendered as multiple layers (e.g., base tiles, markers, overlays).
+* Optimization:
 Ensure the map widget has a single parent container with no overlapping opaque layers.
 Use lazy loading for map elements such as markers or labels to avoid rendering unnecessary data points.
 If overlays are used (e.g., a semi-transparent panel at the bottom), ensure they are drawn directly over the map without additional nested containers.
 
 6. Profile Screen - Image Picker
-Issue: The image picker in the "Profile" screen may cause overdraw if the overlay or modal dialog is rendered with multiple layers of background colors and shadows.
-Optimization:
+* Issue: The image picker in the "Profile" screen may cause overdraw if the overlay or modal dialog is rendered with multiple layers of background colors and shadows.
+* Optimization:
 Use a lightweight overlay by avoiding shadows and rounded corners in the dialog container.
 Set the background color of the dialog to transparent or minimal to reduce layered rendering.
 
 7. Support Request Screen
-Issue: The support request options are likely rendered as a ListView or Column with Card widgets for each category. Cards with shadows and elevated borders significantly increase overdraw.
-Optimization:
+* Issue: The support request options are likely rendered as a ListView or Column with Card widgets for each category. Cards with shadows and elevated borders significantly increase overdraw.
+* Optimization:
 Use ListTile widgets without a Card or Container unless shadows are necessary.
 Turn off elevation for cards and replace them with Divider widgets to separate list items visually.
 Ensure each tile is drawn directly over the background without intermediate layers.
