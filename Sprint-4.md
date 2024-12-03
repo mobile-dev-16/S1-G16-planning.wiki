@@ -126,15 +126,30 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 ![image](https://github.com/user-attachments/assets/475e8beb-fac3-4137-b94a-9de63915fe1e)
 
+Indexes on Columns (CREATE INDEX): Indexing columns like category and cuisineType in your food_businesses table optimizes query performance. This is especially beneficial for operations like filtering or searching, as the database can quickly locate rows matching the criteria instead of scanning the entire table. The result is faster data retrieval, particularly in scenarios where these columns are heavily queried, such as displaying businesses based on categories or cuisines.
+
 ### Added buildWhen and listenWhen to prevent unnecessary rebuilds
 
 ![image](https://github.com/user-attachments/assets/23396146-ef6b-42b8-a2d8-111fc862cf9d)
 ![image](https://github.com/user-attachments/assets/0101c58d-7660-4f5f-8e94-1d2539a8d7b5)
 
+buildWhen in BlocBuilder: The buildWhen condition ensures the UI rebuilds only when specific changes occur in the state. In this case, the BlocBuilder rebuilds only if the runtimeType of the state changes or if the list of foodBusinesses updates. This reduces unnecessary widget rebuilds, improving rendering performance and avoiding redundant UI updates when unrelated state changes occure.
+
+listenWhen in BlocListener: The listenWhen condition ensures that the BlocListener responds to state changes only when relevant. Here, it listens for transitions into an AddressLoaded state while ignoring other state updates. This approach avoids executing callback logic unnecessarily, improving application responsiveness and resource usage.
+
 ### Added widget recycling with keys
 
 ![image](https://github.com/user-attachments/assets/8cbbcdba-9edc-4a6c-8023-933ec4cf394b)
 ![image](https://github.com/user-attachments/assets/8bfea903-a82a-4b72-96c2-25dca1d2f075)
+
+Keying Widgets with ValueKey: Using a ValueKey for widgets ensures that the framework efficiently differentiates widgets in a list. For example, the key generated from the foodBusiness.id and dietType uniquely identifies each widget, allowing the framework to reuse existing widgets during updates instead of recreating them. This reduces the overhead of rebuilding widgets and enhances scrolling performance in lists. Similarly, we assig ValueKey to OfferCard widgets ensures that updates to the list do not cause the framework to rebuild or recreate the entire widget tree unnecessarily. This approach is particularly useful for large, dynamic lists like offers, where maintaining smooth UI interactions and avoiding unnecessary computations are critical.
+
+![image](https://github.com/user-attachments/assets/25ea18c3-add5-4495-a691-35531432fefa)
+![image](https://github.com/user-attachments/assets/00b2af81-84bf-481f-b139-0332456c6fb2)
+
+In this results we demonstrate significant improvements in both frame rendering and memory management within the app. Frame rendering shows consistent times below the 16ms threshold, ensuring smooth navigation and interactions. The absence of jank (slow frames) indicates optimized layouts and efficient widget rebuilds, leading to a responsive and seamless user interface. These improvements directly enhance user experience by eliminating lag and maintaining steady performance.
+
+In terms of memory usage, the allocated memory is well-managed at 120.81 MB, with efficient garbage collection cycles ensuring no memory bloat or leaks. The stable RSS (393.96 MB) reflects controlled resource usage, reducing strain on devices and improving energy efficiency. These optimizations, achieved through strategies like database indexing, state management (`buildWhen`, `listenWhen`), and efficient widget differentiation using `ValueKey`, contribute to a scalable, resource-efficient, and high-performing application.
 
 ## Overdrawing
 
