@@ -171,20 +171,52 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 # Eventual Connectivity Solutions
 
 ![image](https://github.com/user-attachments/assets/4bf33b66-1e87-4514-95a5-0b1054b3c55f)
+
+This function ensures ticket submission under various connectivity scenarios. When the user submits a ticket, the function attempts to add the ticket data (category, subOption, reason, and description) to Firestore. If the operation succeeds, a SupportSuccess state is emitted. However, if there's a failure—likely due to no internet connectivity—the ticket is cached locally using _cacheTicket for later submission, and a SupportCached state is emitted with a message to notify the user that the ticket will be submitted once the internet connection is restored. This mechanism ensures that users can continue their actions without disruption, even in offline scenarios.
+
 ![image](https://github.com/user-attachments/assets/474cab34-d8c0-44a4-bb34-12bff97d6b3e)
+
+This function handles retrying the submission of tickets that were cached due to connectivity issues. It retrieves cached ticket data from SharedPreferences, iterates over each cached ticket, and attempts to add it to Firestore. If successful, the cached tickets are removed from storage, and a SupportSuccess state is emitted. If any error occurs during the process, a SupportFailure state is triggered with the corresponding error message. This ensures that previously failed submissions are resolved once connectivity is restored, maintaining consistency.
+
 ![image](https://github.com/user-attachments/assets/342391a3-bc33-47a6-a4b0-f923f77300d3)
+
+The getOrders function integrates eventual connectivity by first checking the network status. If online, it fetches orders from the remote data source, caches them locally, and returns them. In case of an authentication exception, it retrieves orders from the local cache as a fallback. If offline, it directly attempts to fetch orders from the cache. If the cache retrieval fails, it emits a network failure state. This layered approach ensures data availability even under network constraints.
+
 ![image](https://github.com/user-attachments/assets/d3628127-3ce8-4daf-a134-b40cacb06686)
 
+The updateOrderStatus function checks connectivity before performing any updates. If online, it updates the order status both in the remote data source and the local cache to maintain synchronization. If offline, it returns a network failure, preventing data inconsistency. By separating the logic for connected and disconnected states, the function ensures that operations remain accurate and reliable regardless of network conditions.
 
 # Caching Strategies
 
 ![image](https://github.com/user-attachments/assets/630e305c-aab7-4c35-bb53-ec1dadfd50b6)
 
+The `_pickImage` method allows the user to select an image from their device's gallery and saves it to a temporary cache directory. First, it requests storage permission using the `Permission.storage` API. If permission is granted, the `ImagePicker` library is used to open the gallery and allow the user to choose an image. Once an image is selected, it updates the state of `_profileImage` with the file path of the chosen image, ensuring the UI reflects this change. Next, it saves the image to a temporary directory using `getTemporaryDirectory` and creates a copy of the image in a predefined path, such as `profile_image.png`. If the storage permission is denied or an error occurs during the image selection or saving process, appropriate messages are printed to the console for debugging purposes. This implementation ensures a smooth user experience while handling necessary permissions and temporary caching of profile images.
+
 # Local Storage Strategies
 
 ![image](https://github.com/user-attachments/assets/ea8bed2a-a70e-47bf-9f79-b271d8a05aaa)
+
+The cacheOrders function is designed to store a list of orders (OrderModel) and their associated items (OrderItem) into a local SQLite database. This approach ensures that the cached data remains up-to-date and consistent with the latest application state. It is particularly useful in offline-first applications, where local storage acts as a fallback when the app cannot connect to a remote server.
+
+The function begins by obtaining an instance of the SQLite database. Once the database instance is retrieved, a transaction is initiated to group all database operations into a single atomic block. This guarantees that either all operations (deleting old data and inserting new data) are executed successfully, or none are applied if an error occurs, ensuring data consistency.
+
+The first step inside the transaction is to clear any existing data from the orders and order_items tables. This is achieved using the txn.delete method, which ensures that the cache only holds the latest data, avoiding any duplication or outdated records. Once the tables are cleared, the function loops through the provided list of orders.
+
+For each order, the function inserts the order's details into the orders table. This includes fields like the order ID, business name, total amount, status, and timestamps (converted to ISO 8601 format for consistency). The ConflictAlgorithm.replace is used to handle cases where an order with the same ID already exists in the database, replacing it with the new data to maintain data integrity.
+
+After storing the order, the function iterates through its associated items and inserts them into the order_items table. Each item includes detailed information such as the item ID, product ID, product name, quantity, and price. Like the orders, the items are also stored using ConflictAlgorithm.replace to avoid duplicate entries and ensure the latest information is preserved.
+
+The entire process is wrapped in a try block to handle any potential errors. If an error occurs during the transaction, it is caught, and appropriate error-handling mechanisms can be applied, such as logging or retrying the operation.
+
+Overall, this function is a robust and efficient method for caching order-related data locally. It ensures the app can operate seamlessly in offline scenarios, provides atomicity through transactions, and uses conflict resolution strategies to maintain data consistency and integrity. This makes it an essential part of an offline-first strategy in modern mobile app development.
+
 ![image](https://github.com/user-attachments/assets/1c72453c-2727-4367-a46d-d9913ecc0264)
+
+This code handles fetching order data, prioritizing remote retrieval while falling back on cached data in case of failures. If an `AuthException` occurs (e.g., authentication-related issues), it logs the error and attempts to retrieve cached orders from the local data source. If no cached data is available, it returns an authentication failure message. Similarly, if a general network issue occurs, the code tries to fetch cached data and, if unsuccessful, returns a network failure message indicating the absence of an internet connection. This design ensures the app remains functional even in offline scenarios by leveraging local data storage as a fallback mechanism.
+
 ![image](https://github.com/user-attachments/assets/63832988-50b5-4b06-9248-c0b977640620)
+
+This code defines a method `_cacheTicket` that saves a support ticket to local storage using `SharedPreferences`. It retrieves the existing list of cached tickets (stored as JSON strings) or initializes an empty list if none exist. The new ticket is encoded as a JSON object with details such as category, sub-option, reason, and description, and is added to the list of cached tickets. Finally, the updated list is stored back into `SharedPreferences` under the key `cachedTickets`. This approach ensures that user-generated tickets are temporarily saved locally when an internet connection is unavailable, allowing them to be resubmitted automatically once the connection is restored.
 
 # Multi-Threading Strategies
 
