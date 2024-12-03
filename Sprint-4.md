@@ -187,29 +187,210 @@ Ensure each tile is drawn directly over the background without intermediate laye
 
 ![image](https://github.com/user-attachments/assets/0c7fea5b-86da-4172-912a-6aba8f8dad1b)
 ![image](https://github.com/user-attachments/assets/fc012860-6644-4d0f-886b-26d0ad2dbc24)
+
+Here showcases a Flutter widget tree structure of the EcoBitesApp, which demonstrates the heavy usage of MultiBlocProvider, BlocProvider, and BlocListener. This setup is indicative of a strongly decoupled architecture where state management is handled at various layers of the application. The highlighted section in the image represents a CarouselView wrapped within a ConstrainedBox. This ConstrainedBox defines the dimensions for the CarouselView, but the absence of additional constraints leads to a potentially unoptimized layout.
+
+The main concern here is unnecessary nesting and overly deep widget hierarchies. The multiple layers of BlocProvider and listeners might increase rendering time and memory usage. Additionally, the CarouselView appears to have an unconstrained height, which might result in improper scaling or layout issues when combined with other widgets. The lack of explicit constraints in the design could lead to redundant rendering passes, which might affect the overall performance of the app. 
+
+The anothehr one focuses on a specific portion of the layout within the HomeScreenContent, particularly showcasing the structure of a Row widget used within a TabBar. Each tab includes an Icon, a SizedBox (for spacing), and a Text widget. The highlighted Row reveals details about the layout parameters for each child, such as their constraints, flex properties, and alignment.
+
+A notable observation is that the SizedBox within the Row has unconstrained horizontal dimensions, resulting in unnecessary use of loose constraints. This might contribute to wasted layout computation or render passes, especially in scenarios with dynamic content or varying screen sizes. Furthermore, the overuse of SizedBox for spacing between Icon and Text could potentially be replaced with padding or margin adjustments to simplify the layout.
+
+Lastly, while the layout ensures alignment and proper spacing for the content, the use of nested rows and columns in a constrained environment may lead to inefficiencies. This inefficiency might manifest as unnecessary overdraws during rendering, especially if these rows are part of a larger ListView or ScrollView. Optimizing this section could reduce layout complexity and improve rendering performance for a smoother user experience.
+
 ![image](https://github.com/user-attachments/assets/b1e96ae9-5cd4-47ef-9ea5-c28e9da3198e)
 ![image](https://github.com/user-attachments/assets/5b589584-7021-45f7-9970-ddb7db930cd3)
+
+The layout in the first image focuses on a Row widget nested within an ExpansionTile that contains multiple child elements such as a CircleAvatar, Text widgets, a Spacer, and TextButton. The Row is centered along the Cross Axis while maintaining loose constraints for the horizontal direction. The key layout elements include:
+
+* Text Widget: The primary Text widget displays labels such as "Bogotá Beer Company" or "Hornitos." The width of the Text widget is dynamically determined based on its content, resulting in variable widths like 192.3 pixels.
+* Padding: Adjacent to the Text widget, the Padding ensures spacing around the Text and other elements.
+* Spacer: A flexible spacer allows for dynamic distribution of remaining space between the text content and the TextButton. This ensures that the TextButton aligns to the far-right of the row.
+* TextButton: Positioned at the end of the row, this button is rendered with a fixed width of 64.0 pixels and height of 48.0 pixels. Its placement ensures visual clarity and interactivity.
+
+The layout is efficient but could benefit from additional constraints to handle edge cases such as extremely long text labels that might truncate or overflow, as indicated by the width is unconstrained warning.
+
+* Nested Rows and Spacers: The Row widget includes a Text and a Spacer, followed by another child (e.g., TextButton). The Spacer dynamically adjusts spacing to align elements symmetrically.
+* Height Discrepancies: A highlighted issue is the combined height of the child elements exceeding the parent’s height constraints (children take 307.3 while the allocated height is 243.4). This could lead to rendering inefficiencies or visual artifacts like clipping or overflow.
+* Main Axis Layout: The layout aligns elements horizontally (Main Axis) while maintaining a flexible arrangement along the Cross Axis. Elements like Padding ensure consistent spacing between the Row and other components.
+
+To optimize the layout, the constraints for parent containers such as the ExpansionTile or Row need to be adjusted. Adding explicit height constraints or utilizing Flexible widgets instead of fixed spacers could help resolve the height mismatch. Additionally, wrapping text in containers with ellipses truncation could handle long content gracefully.
+
 ![image](https://github.com/user-attachments/assets/6444bee6-4b8a-486d-9623-c974382bd584)
 ![image](https://github.com/user-attachments/assets/bff13c40-1975-4806-ae78-325b85618b99)
+
+The first visualization demonstrates the structure of a `Row` widget containing an image, a `SizedBox`, and an expanded section. The layout emphasizes flexibility in allocating horizontal space. The `Expanded` widget dynamically adjusts to fill the remaining width, while the `SizedBox` adds spacing between the image and text. This configuration supports adaptability in different screen sizes but can be optimized further to reduce rendering overhead caused by unconstrained heights and loose fits, which could lead to inefficiencies during layout calculations.
+
+In the second visualization, the `Column` widget contains textual elements styled within containers and padded for spacing. The hierarchical layout is clear, with a structured presentation of order details, like restaurant names and statuses. The `SizedBox` serves as a spacing mechanism, and the `InkWell` provides interactivity for tapping on individual orders. While functional, the layout might benefit from tighter constraints to enhance rendering efficiency and reduce potential overdraw or redundant space allocations.
+
 ![image](https://github.com/user-attachments/assets/05c0e5f5-0fcd-4270-8355-c483ee12ff84)
 ![image](https://github.com/user-attachments/assets/a6c3038a-94fd-4707-8108-99a2891f0482)
+
+In the first layout, the DropdownButtonFormField is displayed as part of a Column within a structured vertical layout. This widget is responsible for letting users select a specific type of cuisine from a predefined list. The DropdownMenuItems for each cuisine type, such as "Local," "Italian," and "Mexican," are rendered dynamically. The layout contains proper Padding elements around the text fields and dropdown, ensuring visual spacing between components. However, the SizedBox within this view introduces unnecessary constraints with a zero width, which could be removed to optimize the rendering. This adjustment would streamline the hierarchy and reduce the layout's complexity.
+
+Additionally, the presence of multiple layers of Padding could be consolidated, as this redundancy may increase overdraw and affect performance. Aligning the DropdownButtonFormField to the full width of the parent container, along with simplifying spacing, would enhance the user experience and application performance.
+
+### First Image Analysis:
+In the first layout, the **DropdownButtonFormField** is displayed as part of a **Column** within a structured vertical layout. This widget is responsible for letting users select a specific type of cuisine from a predefined list. The **DropdownMenuItems** for each cuisine type, such as "Local," "Italian," and "Mexican," are rendered dynamically. The layout contains proper **Padding** elements around the text fields and dropdown, ensuring visual spacing between components. However, the **SizedBox** within this view introduces unnecessary constraints with a zero width, which could be removed to optimize the rendering. This adjustment would streamline the hierarchy and reduce the layout's complexity.
+
+Additionally, the presence of multiple layers of **Padding** could be consolidated, as this redundancy may increase overdraw and affect performance. Aligning the **DropdownButtonFormField** to the full width of the parent container, along with simplifying spacing, would enhance the user experience and application performance.
+
+The second image depicts a **Row** layout within a **Card** widget under a **ListView**. Inside the **Row**, two main **Text** widgets display the status and date of an order, such as "Pending" and "2 Dec." These elements are encapsulated within a **Container**, providing some styling and spacing. The row maintains flexibility by aligning the components horizontally. However, similar to the first layout, a **SizedBox** with zero width introduces redundant layout calculations that can be removed to simplify the widget tree.
+
+The horizontal alignment appears constrained due to fixed widths, such as the **Container** width of 84.1 pixels. Adjusting this to dynamically resize based on available space would make the layout more responsive and visually appealing. Moreover, ensuring the **Text** widgets fit well within their respective containers without clipping or overflow would contribute to a cleaner UI. Lastly, reducing nesting within the **Card** could optimize rendering and improve overall performance.
 
 ## Performance
 
 ![image](https://github.com/user-attachments/assets/93cf814d-6792-4434-8b35-a97d46e667ca)
+
+The performance graph for the **Profile View** in our application indicates multiple "Jank" occurrences (red bars), which signal frames that took longer than the desired 16ms (for 60 FPS) or 11ms (for 90 FPS) to render. This suggests that the UI is experiencing noticeable delays, leading to a less smooth user experience.
+
+The primary contributors to these performance issues likely stem from unnecessary rebuilds or excessive work being performed during the rendering process of this screen. Specifically:
+
+1. **Complex Widget Hierarchy**: The `Profile View` includes several `TextFields`, `DropdownButtons`, and a `ListView`. Each of these widgets involves layout calculations and rendering, which, when combined, can significantly increase the workload during frame updates.
+
+2. **Rebuilding on State Changes**: If the widgets in this screen are being rebuilt unnecessarily, such as when the state updates even slightly, it can increase the rendering time for each frame. For example, a change in the `BlocListener` or a rebuild triggered by input fields might cause a chain reaction that re-renders the entire screen rather than isolated components.
+
+3. **Dynamic Elements**: Widgets such as `DropdownButton` and user-input fields might involve event handling and dynamic rendering that requires re-layout and re-painting, increasing the computational cost of each frame.
+
+4. **Inefficient State Management**: If the state management is not optimized (e.g., updating the entire widget tree instead of specific parts), it can lead to overdraw and additional rendering time.
+
+### Recommendations to Improve Performance:
+1. **Use `const` Widgets**: Where possible, use `const` constructors for widgets that don’t change. This reduces rebuilds and improves efficiency.
+
+2. **Optimize State Management**: Ensure that only widgets that depend on a state update are rebuilt. For instance, use `BlocBuilder` or `Selector` to rebuild specific parts of the UI rather than the entire screen.
+
+3. **Lazy Loading**: Optimize the `ListView` (if present) with `ListView.builder` to prevent all widgets from being initialized and rendered at once.
+
+4. **Profile Widget Simplification**: Minimize the number of nested layouts or unnecessary widgets. For example, avoid multiple nested `Padding` or `SizedBox` widgets that don’t directly contribute to the functionality.
+
+5. **Use Performance Profilers**: Tools like the Flutter DevTools can help identify exactly which widgets or actions are consuming the most resources.
+
 ![image](https://github.com/user-attachments/assets/021ced28-40db-4ced-8d7b-d1694e753a41)
 
+The performance graph for the rest of the application exhibits consistent frame rendering times, primarily represented by blue bars corresponding to the **UI Frame Time** and **Raster Frame Time**. There are no visible "Jank" bars (red), indicating that the application maintains a steady frame rate and provides a smooth user experience across its various screens. The average FPS is 81, which is a positive indication for performance.
 
-## CPU 
+### Key Observations:
+1. **Stable Frame Times**: The frame rendering times remain below the threshold of 16ms (for 60 FPS) or 11ms (for 90 FPS), indicating efficient rendering without significant delays.
+   
+2. **No Shader Compilation Delays**: The absence of red bars related to shader compilation suggests that the application has precompiled shaders effectively or does not introduce heavy graphical changes that require new shader generation.
+
+3. **Consistent UI Updates**: The blue bars reflect minimal variance in frame times, signifying that the application optimally handles UI updates without overloading the rendering pipeline.
+
+4. **Well-Optimized Screens**: Unlike the Profile View, the rest of the application avoids unnecessary rebuilds or heavy computational tasks during the rendering cycle, keeping frame times consistent.
+
+### Likely Causes of This Performance:
+- **Efficient Widget Design**: The use of lightweight widgets and proper management of state across the app reduces unnecessary re-layouts and re-painting.
+- **Optimized State Management**: Techniques such as `BlocBuilder` and efficient dependency injection ensure only necessary parts of the widget tree are rebuilt during state changes.
+- **Minimal Overdraw**: Proper layering and avoidance of excessive overlapping widgets contribute to a cleaner rendering pipeline.
+
+### Recommendations for Further Optimization:
+1. **Preemptive Testing**: Maintain similar practices across all screens, including the Profile View, to ensure uniform performance.
+2. **Performance Monitoring**: Continuously monitor the graph during development to detect potential regressions caused by new features.
+3. **Lazy Rendering**: Implement lazy rendering strategies for lists or dynamic content where applicable to sustain smooth performance.
+
+## Analysis of CPU Usage and Threading in the Application
 
 ![image](https://github.com/user-attachments/assets/b0df4e0c-d87a-41e4-a3e0-7c04cc90f8b6)
 ![image](https://github.com/user-attachments/assets/d77998c1-d6be-46b2-a5ee-eaebbc845e3e)
+
+ **CPU Usage Analysis**
+
+1. **High Frame Rendering Overhead**:
+   - A significant portion of CPU time is consumed by the `SchedulerBinding` methods, such as `handleDrawFrame` and `invokeFrameCallback`. These methods are core Flutter mechanisms for managing the UI pipeline and ensuring frames are rendered within the allocated 16ms per frame to maintain 60 FPS.
+   - The `drawFrame` method alone accounts for a substantial percentage of the CPU usage, indicating that rendering operations are CPU-intensive.
+
+2. **Rendering and Painting Bottlenecks**:
+   - Painting operations, such as `PaintingContext.paintChild` and `RenderObject.paintWithContext`, consume considerable CPU resources. This suggests complex widget structures or excessive widget rebuilding during each frame.
+   - Methods related to compositing (`repaintCompositedChild`) and layout recalculations indicate that the app frequently recalculates widget positions and repainting layers, which is expensive in terms of CPU cycles.
+
+3. **Widget Rebuilding**:
+   - `Element.rebuild` and `ComponentElement.performRebuild` suggest frequent widget tree rebuilds. While necessary for dynamic UI updates, this could indicate inefficient state management or a lack of optimizations in widget rebuild triggers.
+
+**Threading Observations**
+
+1. **Main Thread Saturation**:
+   - Most operations, including frame scheduling, layout calculations, and rendering, are handled on the main thread. This is evident from the consistent CPU usage spikes during `drawFrame` and `handleDrawFrame`.
+   - Since Flutter heavily relies on the main thread for rendering, saturation can lead to dropped frames (jank) if the main thread cannot keep up with the 16ms frame rendering budget.
+
+2. **Absence of Thread Offloading**:
+   - There is limited evidence of offloading CPU-intensive tasks (e.g., painting or layout recalculations) to background threads. Offloading such tasks to isolate threads could alleviate main thread bottlenecks and improve performance.
+
+3. **Rendering and Build Task Overlap**:
+   - The flame chart reveals overlapping tasks in the rendering pipeline. This suggests suboptimal scheduling of tasks where rendering and widget rebuilding compete for CPU resources on the same thread.
+
+**Recommendations**
+
+1. **Optimize Widget Rebuilding**:
+   - Use `const` constructors wherever possible to avoid unnecessary widget rebuilds.
+   - Implement `shouldRebuild` in `CustomPainter` or similar classes to prevent redundant repaints.
+
+2. **Adopt Efficient State Management**:
+   - Ensure that state changes trigger rebuilds only for affected parts of the widget tree.
+   - Consider advanced state management solutions like `Bloc` or `Riverpod` to isolate state changes.
+
+3. **Thread Offloading**:
+   - Leverage `compute` or `Isolate` in Dart to offload expensive calculations, such as data processing or non-UI logic, to background threads.
+
+4. **Reduce Layout Complexity**:
+   - Simplify widget hierarchies and minimize nesting to reduce layout and painting overhead.
+   - Use `RepaintBoundary` to isolate expensive repaint regions and avoid unnecessary repaints in the entire tree.
+
+5. **Profiling and Testing**:
+   - Regularly profile the app using Flutter DevTools to identify and fix bottlenecks.
+   - Test on a variety of devices to ensure consistent performance under different hardware capabilities.
+
+The profiling data highlights a need for optimizations in widget rebuilding, rendering, and threading. By adopting targeted optimizations, such as reducing widget rebuilds, introducing thread offloading, and simplifying the layout structure, the application can significantly improve its CPU efficiency and overall performance.
 
 ## Memory management
 
 ![image](https://github.com/user-attachments/assets/2fc3288f-0cba-4bdb-9ccd-96aa933e47ac)
 ![image](https://github.com/user-attachments/assets/3ca8b228-de8e-480b-991c-1c49aea24e0e)
 ![image](https://github.com/user-attachments/assets/c71ec122-fb8c-4594-bfb1-333c6d817c9a)
+
+**Memory Usage Overview**
+
+1. **Resident Set Size (RSS)**:
+   - RSS is around 392.45 MB, indicating the total memory allocated by the app, including the native heap and Dart/Flutter memory. This is relatively high, suggesting potential optimization opportunities in asset loading, widget management, or background processes.
+
+2. **Allocated Memory**:
+   - The allocated memory is 153.64 MB, which is the live memory managed by Dart/Flutter. A significant portion of this is due to `Dart/Flutter Native` at 132.76 MB and `Dart/Flutter` at 17.23 MB. Native memory usage might stem from operations like image decoding or native libraries.
+
+3. **Garbage Collection (GC)**:
+   - GC events are represented by purple markers in the timeline. The frequent GC operations imply that memory is actively being reclaimed, which can help prevent memory leaks. However, excessive GC could indicate issues like high object churn (e.g., creating too many short-lived objects).
+
+4. **Top Memory Consumers**:
+   - `OfferModel` leads with 28 instances, using 1.8 KB in Dart Heap. This model is likely related to business or UI logic. Its memory usage appears efficient but should be monitored for scaling.
+   - Elements like `_InheritedProviderScopeElement` and `_NestedHookElement` show lower instance counts and memory usage but are critical as they manage state and reactivity.
+
+5. **BlocProviders**:
+   - Several `BlocProviders` and their associated state classes have minimal memory usage, which is a good sign for state management efficiency. However, the total number of providers (10 instances for one provider) suggests that further consolidation might optimize memory.
+
+6. **Garbage Collection Statistics**:
+   - **Latency**: The GC latency is around 8 ms, which is acceptable for smooth performance. However, collections are frequent (e.g., 138 total collections for 15.8 MB capacity), showing that GC is actively managing memory.
+   - **Dart Heap Usage**: Dart heap usage for most classes stays below 1 MB, which is expected for efficient data structures and widget hierarchies.
+
+**Recommendations for Memory Optimization**
+
+1. **Object Pooling**:
+   - To reduce GC pressure, consider reusing objects like `OfferModel` instead of creating new instances frequently.
+
+2. **Lazy Loading**:
+   - Implement lazy loading for heavy data, especially in screens with dynamic content like profiles or lists.
+
+3. **Dispose Unused Widgets**:
+   - Ensure `BlocProviders` and other inherited widgets are disposed of when they are no longer needed to prevent memory leaks.
+
+4. **Analyze Native Memory**:
+   - Investigate the native memory usage (132.76 MB) for potential inefficiencies, particularly if images or heavy assets are not being properly compressed or cached.
+
+5. **Optimize GC**:
+   - Reduce short-lived object allocations by refactoring functions or widgets that repeatedly create new instances unnecessarily.
+
+6. **Profile Large Screens**:
+   - For screens like profiles or lists with dropdowns and images, ensure data is loaded and displayed in chunks to avoid spikes in memory usage.
+
+This analysis demonstrates efficient memory management in most areas but highlights opportunities to reduce RSS and streamline object usage to further optimize app performance.
 
 
 ## Strategies implemented
