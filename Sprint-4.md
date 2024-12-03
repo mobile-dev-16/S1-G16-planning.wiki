@@ -254,17 +254,6 @@ The primary contributors to these performance issues likely stem from unnecessar
 
 4. **Inefficient State Management**: If the state management is not optimized (e.g., updating the entire widget tree instead of specific parts), it can lead to overdraw and additional rendering time.
 
-### Recommendations to Improve Performance:
-1. **Use `const` Widgets**: Where possible, use `const` constructors for widgets that don’t change. This reduces rebuilds and improves efficiency.
-
-2. **Optimize State Management**: Ensure that only widgets that depend on a state update are rebuilt. For instance, use `BlocBuilder` or `Selector` to rebuild specific parts of the UI rather than the entire screen.
-
-3. **Lazy Loading**: Optimize the `ListView` (if present) with `ListView.builder` to prevent all widgets from being initialized and rendered at once.
-
-4. **Profile Widget Simplification**: Minimize the number of nested layouts or unnecessary widgets. For example, avoid multiple nested `Padding` or `SizedBox` widgets that don’t directly contribute to the functionality.
-
-5. **Use Performance Profilers**: Tools like the Flutter DevTools can help identify exactly which widgets or actions are consuming the most resources.
-
 ![image](https://github.com/user-attachments/assets/021ced28-40db-4ced-8d7b-d1694e753a41)
 
 The performance graph for the rest of the application exhibits consistent frame rendering times, primarily represented by blue bars corresponding to the **UI Frame Time** and **Raster Frame Time**. There are no visible "Jank" bars (red), indicating that the application maintains a steady frame rate and provides a smooth user experience across its various screens. The average FPS is 81, which is a positive indication for performance.
@@ -282,11 +271,6 @@ The performance graph for the rest of the application exhibits consistent frame 
 - **Efficient Widget Design**: The use of lightweight widgets and proper management of state across the app reduces unnecessary re-layouts and re-painting.
 - **Optimized State Management**: Techniques such as `BlocBuilder` and efficient dependency injection ensure only necessary parts of the widget tree are rebuilt during state changes.
 - **Minimal Overdraw**: Proper layering and avoidance of excessive overlapping widgets contribute to a cleaner rendering pipeline.
-
-### Recommendations for Further Optimization:
-1. **Preemptive Testing**: Maintain similar practices across all screens, including the Profile View, to ensure uniform performance.
-2. **Performance Monitoring**: Continuously monitor the graph during development to detect potential regressions caused by new features.
-3. **Lazy Rendering**: Implement lazy rendering strategies for lists or dynamic content where applicable to sustain smooth performance.
 
 ## Analysis of CPU Usage and Threading in the Application
 
@@ -318,27 +302,6 @@ The performance graph for the rest of the application exhibits consistent frame 
 3. **Rendering and Build Task Overlap**:
    - The flame chart reveals overlapping tasks in the rendering pipeline. This suggests suboptimal scheduling of tasks where rendering and widget rebuilding compete for CPU resources on the same thread.
 
-**Recommendations**
-
-1. **Optimize Widget Rebuilding**:
-   - Use `const` constructors wherever possible to avoid unnecessary widget rebuilds.
-   - Implement `shouldRebuild` in `CustomPainter` or similar classes to prevent redundant repaints.
-
-2. **Adopt Efficient State Management**:
-   - Ensure that state changes trigger rebuilds only for affected parts of the widget tree.
-   - Consider advanced state management solutions like `Bloc` or `Riverpod` to isolate state changes.
-
-3. **Thread Offloading**:
-   - Leverage `compute` or `Isolate` in Dart to offload expensive calculations, such as data processing or non-UI logic, to background threads.
-
-4. **Reduce Layout Complexity**:
-   - Simplify widget hierarchies and minimize nesting to reduce layout and painting overhead.
-   - Use `RepaintBoundary` to isolate expensive repaint regions and avoid unnecessary repaints in the entire tree.
-
-5. **Profiling and Testing**:
-   - Regularly profile the app using Flutter DevTools to identify and fix bottlenecks.
-   - Test on a variety of devices to ensure consistent performance under different hardware capabilities.
-
 The profiling data highlights a need for optimizations in widget rebuilding, rendering, and threading. By adopting targeted optimizations, such as reducing widget rebuilds, introducing thread offloading, and simplifying the layout structure, the application can significantly improve its CPU efficiency and overall performance.
 
 ## Memory management
@@ -368,26 +331,6 @@ The profiling data highlights a need for optimizations in widget rebuilding, ren
 6. **Garbage Collection Statistics**:
    - **Latency**: The GC latency is around 8 ms, which is acceptable for smooth performance. However, collections are frequent (e.g., 138 total collections for 15.8 MB capacity), showing that GC is actively managing memory.
    - **Dart Heap Usage**: Dart heap usage for most classes stays below 1 MB, which is expected for efficient data structures and widget hierarchies.
-
-**Recommendations for Memory Optimization**
-
-1. **Object Pooling**:
-   - To reduce GC pressure, consider reusing objects like `OfferModel` instead of creating new instances frequently.
-
-2. **Lazy Loading**:
-   - Implement lazy loading for heavy data, especially in screens with dynamic content like profiles or lists.
-
-3. **Dispose Unused Widgets**:
-   - Ensure `BlocProviders` and other inherited widgets are disposed of when they are no longer needed to prevent memory leaks.
-
-4. **Analyze Native Memory**:
-   - Investigate the native memory usage (132.76 MB) for potential inefficiencies, particularly if images or heavy assets are not being properly compressed or cached.
-
-5. **Optimize GC**:
-   - Reduce short-lived object allocations by refactoring functions or widgets that repeatedly create new instances unnecessarily.
-
-6. **Profile Large Screens**:
-   - For screens like profiles or lists with dropdowns and images, ensure data is loaded and displayed in chunks to avoid spikes in memory usage.
 
 ## Strategies implemented
 
