@@ -137,14 +137,36 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 ![image](https://github.com/user-attachments/assets/091079ba-90f4-4f3f-9ec3-db4c97b948f9)
 ![image](https://github.com/user-attachments/assets/9399638d-5067-4ee7-85f4-0e27380d3f56)
 
-
 ## UI
+
+![image](https://github.com/user-attachments/assets/0c7fea5b-86da-4172-912a-6aba8f8dad1b)
+![image](https://github.com/user-attachments/assets/fc012860-6644-4d0f-886b-26d0ad2dbc24)
+![image](https://github.com/user-attachments/assets/b1e96ae9-5cd4-47ef-9ea5-c28e9da3198e)
+![image](https://github.com/user-attachments/assets/5b589584-7021-45f7-9970-ddb7db930cd3)
+![image](https://github.com/user-attachments/assets/6444bee6-4b8a-486d-9623-c974382bd584)
+![image](https://github.com/user-attachments/assets/bff13c40-1975-4806-ae78-325b85618b99)
+![image](https://github.com/user-attachments/assets/05c0e5f5-0fcd-4270-8355-c483ee12ff84)
+![image](https://github.com/user-attachments/assets/a6c3038a-94fd-4707-8108-99a2891f0482)
+
+## Performance
+
+![image](https://github.com/user-attachments/assets/93cf814d-6792-4434-8b35-a97d46e667ca)
+![image](https://github.com/user-attachments/assets/021ced28-40db-4ced-8d7b-d1694e753a41)
+
 
 ## CPU 
 
+![image](https://github.com/user-attachments/assets/b0df4e0c-d87a-41e4-a3e0-7c04cc90f8b6)
+![image](https://github.com/user-attachments/assets/d77998c1-d6be-46b2-a5ee-eaebbc845e3e)
+
 ## Memory management
 
+![image](https://github.com/user-attachments/assets/2fc3288f-0cba-4bdb-9ccd-96aa933e47ac)
+![image](https://github.com/user-attachments/assets/3ca8b228-de8e-480b-991c-1c49aea24e0e)
+![image](https://github.com/user-attachments/assets/c71ec122-fb8c-4594-bfb1-333c6d817c9a)
 
+
+## Strategies implemented
 
 # Eventual Connectivity Solutions
 
