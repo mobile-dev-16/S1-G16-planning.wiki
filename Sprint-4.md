@@ -116,6 +116,14 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 
 **Sprint 4**
 
+Type 3:
+
+- Which app features are used less than once per week by active users? (Type 3)
+- How frequently do users use the "Order Again"? (Type 3)
+- Which types of support tickets are most frequently generated in the application? (Type 3)
+- At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services? (Type 4)
+
+
 # Eventual Connectivity Solutions
 
 ![image](https://github.com/user-attachments/assets/4bf33b66-1e87-4514-95a5-0b1054b3c55f)
