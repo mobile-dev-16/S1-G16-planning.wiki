@@ -122,6 +122,20 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 - At what times do users most frequently buy surplus food, and can we sell this non-personal aggregated data to logistics companies to optimize delivery services? (Type 4)
 
 # Micro-optimization strategies
+### Added database indexes for better query performance in local data source
+
+![image](https://github.com/user-attachments/assets/475e8beb-fac3-4137-b94a-9de63915fe1e)
+
+### Added buildWhen and listenWhen to prevent unnecessary rebuilds
+
+![image](https://github.com/user-attachments/assets/23396146-ef6b-42b8-a2d8-111fc862cf9d)
+![image](https://github.com/user-attachments/assets/0101c58d-7660-4f5f-8e94-1d2539a8d7b5)
+
+### Added widget recycling with keys
+
+![image](https://github.com/user-attachments/assets/8cbbcdba-9edc-4a6c-8023-933ec4cf394b)
+![image](https://github.com/user-attachments/assets/8bfea903-a82a-4b72-96c2-25dca1d2f075)
+
 
 ## Overdrawing
 
