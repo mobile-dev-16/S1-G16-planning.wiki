@@ -111,3 +111,8 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 - Are there new surplus food deals available that match the user’s dietary preferences today? (Type 2) ( Abel )
 
 **Sprint 4**
+
+
+
+# Ethics Video (CLICK BELOW)
+[https://youtu.be/biKU7HLSal0](https://youtu.be/biKU7HLSal0)
