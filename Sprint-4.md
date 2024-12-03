@@ -359,8 +359,6 @@ The profiling data highlights a need for optimizations in widget rebuilding, ren
    - **Latency**: The GC latency is around 8 ms, which is acceptable for smooth performance. However, collections are frequent (e.g., 138 total collections for 15.8 MB capacity), showing that GC is actively managing memory.
    - **Dart Heap Usage**: Dart heap usage for most classes stays below 1 MB, which is expected for efficient data structures and widget hierarchies.
 
-## Strategies implemented
-
 # Eventual Connectivity Solutions
 
 ![image](https://github.com/user-attachments/assets/4bf33b66-1e87-4514-95a5-0b1054b3c55f)
