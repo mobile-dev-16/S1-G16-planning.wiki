@@ -136,7 +136,6 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 ![image](https://github.com/user-attachments/assets/8cbbcdba-9edc-4a6c-8023-933ec4cf394b)
 ![image](https://github.com/user-attachments/assets/8bfea903-a82a-4b72-96c2-25dca1d2f075)
 
-
 ## Overdrawing
 
 ![image](https://github.com/user-attachments/assets/2c0a7bbd-0783-4f0e-92cb-c5fd9ee03d92)
@@ -151,51 +150,50 @@ Increases user engagement by providing a comprehensive list of nearby restaurant
 ![image](https://github.com/user-attachments/assets/091079ba-90f4-4f3f-9ec3-db4c97b948f9)
 ![image](https://github.com/user-attachments/assets/9399638d-5067-4ee7-85f4-0e27380d3f56)
 
-**1. Background and Base Layers**
-* Issue: Our app uses a consistent purple background across all screens. However, if this background is defined redundantly in multiple Container widgets or overlays, it leads to unnecessary overdraw.
-* Optimization:
-Use a single Scaffold with a global backgroundColor property to define the background for all screens instead of wrapping individual widgets with Container or Stack.
-Avoid stacking opaque elements over one another, especially if lower layers are fully covered and not visible to the user.
+Our app design is optimized to ensure smooth performance without unnecessary layering or rendering inefficiencies. Below are the key aspects of how we achieve this:
 
-**2. Text Elements and Widgets**
-* Issue: Text widgets like labels (e.g., "Submit Ticket" and "Choose your address") are potentially being layered over semi-transparent containers. While this creates a design effect, it may also lead to overdraw if multiple parent widgets with background colors are involved.
-* Optimization:
-Avoid wrapping text inside Container or Card widgets with background properties unless absolutely necessary.
-Instead of using semi-transparent backgrounds for labels, consider using a BoxDecoration with a color and opacity applied directly to the parent container. This eliminates the need for extra widgets.
+---
 
-**3. Interactive Elements (Buttons, Rating Sliders, and Dropdowns)**
-* Issue: Buttons and sliders often include shadows and borders, which can contribute to overdraw. In the "Rate this Restaurant" screen, the slider and text input fields may have unnecessary parent containers or overlapping elements.
-* Optimization:
-Use Material widgets directly without additional wrapping containers if the design doesn’t require it.
-Turn off elevation for buttons and cards when shadows are not visually important.
-Ensure sliders are rendered directly on the base layer, avoiding unnecessary Padding or Card widgets.
+**1. Background and Base Layers**  
+- The `backgroundColor` property in the global `Scaffold` is used across all screens, eliminating redundant containers or overlays.  
+- Opaque elements are structured efficiently without stacking unnecessary layers.
 
-**4. Images and Banners**
-* Issue: On the home screen, the promotional banner ("50% OFF") might be layered over multiple containers or backgrounds. Overdraw could also occur if the image itself is resized repeatedly or wrapped unnecessarily in widgets like Stack or ClipRRect.
-* Optimization:
-Place images in a single container with minimal nesting. Use BoxFit.cover or BoxFit.contain to scale the image efficiently instead of adding additional SizedBox or Padding layers.
-Avoid wrapping images in Card or Container unless it is visually essential.
+---
 
-**5. Address Selection Map**
-* Issue: The map widget in the "Choose your address" screen can cause significant overdraw because maps are inherently rendered as multiple layers (e.g., base tiles, markers, overlays).
-* Optimization:
-Ensure the map widget has a single parent container with no overlapping opaque layers.
-Use lazy loading for map elements such as markers or labels to avoid rendering unnecessary data points.
-If overlays are used (e.g., a semi-transparent panel at the bottom), ensure they are drawn directly over the map without additional nested containers.
+**2. Text Elements and Widgets**  
+- Text widgets, such as labels, are integrated seamlessly into layouts without additional wrapping or redundant background properties.  
+- Semi-transparent effects are achieved directly through parent containers with `BoxDecoration` and applied opacity.
 
-**6. Profile Screen - Image Picker**
-* Issue: The image picker in the "Profile" screen may cause overdraw if the overlay or modal dialog is rendered with multiple layers of background colors and shadows.
-* Optimization:
-Use a lightweight overlay by avoiding shadows and rounded corners in the dialog container.
-Set the background color of the dialog to transparent or minimal to reduce layered rendering.
+---
 
-**7. Support Request Screen**
-* Issue: The support request options are likely rendered as a ListView or Column with Card widgets for each category. Cards with shadows and elevated borders significantly increase overdraw.
-* Optimization:
-Use ListTile widgets without a Card or Container unless shadows are necessary.
-Turn off elevation for cards and replace them with Divider widgets to separate list items visually.
-Ensure each tile is drawn directly over the background without intermediate layers.
+**3. Interactive Elements (Buttons, Rating Sliders, and Dropdowns)**  
+- Material widgets are utilized directly, with shadows and elevation only where visually essential.  
+- Sliders and inputs are implemented without excessive wrapping, ensuring clean and efficient layering.
 
+---
+
+**4. Images and Banners**  
+- Images are rendered in single containers with efficient scaling methods like `BoxFit.cover` or `BoxFit.contain`.  
+- Layers like `Stack` or `ClipRRect` are only used where required for design elements.
+
+---
+
+**5. Address Selection Map**  
+- The map widget integrates seamlessly with a single parent container, minimizing overlapping layers.  
+- Lazy loading is applied for markers and overlays to optimize performance.
+
+---
+
+**6. Profile Screen - Image Picker**  
+- Lightweight dialog overlays are used, with minimal shadows and simple background properties to enhance efficiency.
+
+---
+
+**7. Support Request Screen**  
+- List items are designed using `ListTile` components without unnecessary elevation or shadows.  
+- Dividers are utilized for clear separation without additional layers.
+
+---
 
 ## UI
 
